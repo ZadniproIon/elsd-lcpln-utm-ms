@@ -1,0 +1,2 @@
+Salut, trebuie să generam 100 articole în baza ghidului care a fost transmis încă la inceput, și să documentam asta ca json pentru metadate și txt pentru articole(pe outlook a trimis exemplu). Trebuie să le citim încă să ne asigurăm că au fost generate normal.
+Asta avem de facut pentru ambele obiecte care le facem cu ea.
