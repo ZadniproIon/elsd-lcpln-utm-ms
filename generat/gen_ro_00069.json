@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00069",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Sociology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum gestionează consumul gospodăriile cu venituri fluctuante\n- terminologie de integrat firesc: buget gospodăresc, instabilitatea veniturilor, norme de consum\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 410,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Consumul gospodăriilor cu venituri fluctuante",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Sociology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "buget gospodăresc",
+      "instabilitatea veniturilor",
+      "norme de consum"
+    ],
+    "set_nr": 69,
+    "stare": "ok",
+    "raspuns_brut": "Consumul gospodăriilor cu venituri fluctuante\n\nGospodăriile ale căror venituri variază de la o lună la alta trebuie să coordoneze cheltuieli relativ stabile cu intrări de bani imprevizibile. Bugetul gospodăresc devine astfel un proces de prioritizare, nu doar o sumă fixă împărțită pe categorii. Instabilitatea veniturilor poate proveni din muncă sezonieră, ore fluctuante, activitate independentă sau schimbări în componența gospodăriei, iar efectele depind de rezerve și de accesul la sprijin.\n\nUnele gospodării amână achiziții, constituie economii în perioadele favorabile sau negociază termenele plăților. Aceste strategii cer resurse și flexibilitate, iar posibilitatea de a le folosi diferă între persoane. Cheltuielile pentru locuință și servicii esențiale lasă adesea mai puțin spațiu de ajustare decât consumul discreționar. În lipsa economiilor, un șoc modest poate impune împrumuturi, reducerea consumului sau apelul la rețele de rudenie și vecinătate.\n\nNormele de consum influențează ce cheltuieli sunt considerate necesare, acceptabile sau prioritare. Aceste norme se formează în familie și prin comparație cu grupurile sociale, dar pot fi negociate în funcție de constrângeri. De pildă, cheltuielile pentru educație ori participare comunitară pot fi menținute chiar când alte consumuri sunt reduse. O observație limitată la nivelul total al cheltuielilor nu surprinde întotdeauna renunțările și munca de organizare prin care gospodăria își păstrează activitățile importante.\n\nÎn perioade cu venituri fluctuante, planificarea depinde și de predictibilitatea plăților, de accesul la servicii financiare și de relațiile cu furnizorii. Ajutoarele din familie pot stabiliza temporar bugetul, însă pot crea obligații reciproce și nu sunt disponibile în mod egal. Studiile sociologice despre consum examinează deciziile în contextul structurii gospodăriei și al pieței muncii, nu ca simple preferințe individuale. Generalizările trebuie să țină seama de diferențele locale și de perioada observată.\n\nÎnțelegerea acestor practici poate informa politici de protecție care țin cont de calendarul real al veniturilor și cheltuielilor. Instrumentele de sprijin sunt mai accesibile când procedurile și termenele sunt previzibile, iar evaluarea nu confundă fluctuația temporară cu lipsa de planificare. Totuși, măsurile individuale de bugetare nu pot compensa venituri insuficiente sau muncă precară. Analiza gospodăriei arată cum constrângerile structurale și normele cotidiene se întâlnesc în deciziile concrete de consum. Calendarul încasărilor poate conta la fel de mult ca valoarea lor lunară: plata întârziată a unui venit prevăzut poate genera penalități sau decalarea altor obligații. Gospodăriile pot recurge la credit informal, dar această soluție depinde de relații și poate transmite presiunea către rude. Normele privind reciprocitatea influențează cine oferă ajutor și ce se așteaptă în schimb. Aceste practici arată că bugetul este ancorat în relații sociale, nu doar în calcule individuale."
+  }
+}

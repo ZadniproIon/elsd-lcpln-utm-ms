@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00089",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum sunt marcate și explicate regionalismele în dicționare\n- terminologie de integrat firesc: regionalism, marcă de uz, definiție lexicografică\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 340,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Regionalismele în descrierea lexicografică",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "regionalism",
+      "marcă de uz",
+      "definiție lexicografică"
+    ],
+    "set_nr": 89,
+    "stare": "ok",
+    "raspuns_brut": "Regionalismele în descrierea lexicografică\n\nUn regionalism este o unitate sau o utilizare lingvistică asociată unei anumite arii geografice. Dicționarele pot semnala această distribuție printr-o marcă de uz, oferind cititorului un indiciu despre condițiile în care termenul este atestat. Marcarea nu înseamnă că un cuvânt este folosit de toate persoanele dintr-o regiune sau că este necunoscut în afara ei. Circulația vorbitorilor, contactul dintre comunități și schimbarea generațiilor pot modifica distribuția. Descrierea lexicografică reflectă datele disponibile la momentul elaborării și poate necesita actualizare.\n\nSelectarea unui regionalism se bazează pe surse precum texte, înregistrări și anchete lingvistice. Fiecare tip de material are limite: o mărturie poate documenta un loc și o perioadă fără a stabili frecvența în întreaga regiune. Compararea surselor permite distingerea unei utilizări locale de una mai răspândită și verificarea sensului în context. Un cuvânt poate avea atât sensuri generale, cât și sensuri regionale, astfel încât marca trebuie asociată sensului potrivit. Variantele fonetice sau morfologice pot fi prezentate separat ori legate între ele, în funcție de politica dicționarului.\n\nO definiție lexicografică urmărește să explice sensul prin formulări accesibile și suficient de precise. Pentru termeni care denumesc obiecte sau practici locale, definiția poate necesita informații despre funcție, formă sau contextul de utilizare. Exemplele autentice, atunci când sunt disponibile și pot fi folosite, arată combinarea cuvântului cu alte elemente și completează definiția. Trimiterea la un echivalent mai răspândit este utilă, dar nu trebuie să ascundă diferențe de sens. Indicațiile geografice prea generale pot lăsa impresia unei distribuții mai omogene decât cea documentată.\n\nLiteratura de specialitate subliniază că mărcile lexicografice sunt instrumente descriptive, nu judecăți despre valoarea vorbitorilor. Alegerea lor depinde de scopul dicționarului, de public și de calitatea corpusului. O lucrare destinată unei comunități largi poate folosi convenții diferite de un dicționar dialectal, care urmărește distribuția în detaliu. Limitele geografice sunt adesea graduale, iar lipsa unei atestări nu dovedește inexistența unui cuvânt într-un loc. Explicarea convențiilor și actualizarea surselor ajută cititorul să interpreteze marca de uz în context."
+  }
+}

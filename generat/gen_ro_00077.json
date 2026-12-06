@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00077",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Psychology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum influențează etichetele verbale clasificarea imaginilor ambigue\n- terminologie de integrat firesc: categorizare, indiciu verbal, ambiguitate perceptivă\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 342,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Etichetele verbale și interpretarea imaginilor ambigue",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Psychology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "categorizare",
+      "indiciu verbal",
+      "ambiguitate perceptivă"
+    ],
+    "set_nr": 77,
+    "stare": "ok",
+    "raspuns_brut": "Etichetele verbale și interpretarea imaginilor ambigue\n\nO imagine ambiguă admite mai multe interpretări fără ca datele vizuale disponibile să impună una singură. În asemenea situații, un indiciu verbal poate orienta atenția spre anumite trăsături și poate face o categorie mai accesibilă. Un cuvânt auzit înaintea imaginii, de exemplu, poate sugera o formă familiară într-un contur incomplet. Categorizarea nu se reduce însă la aplicarea mecanică a unei denumiri: informația vizuală, experiența anterioară și scopul sarcinii contribuie împreună la interpretare. Eticheta poate schimba ceea ce persoana raportează, dar acest rezultat nu demonstrează singur că experiența perceptivă însăși s-a modificat.\n\nCuvintele activează cunoștințe despre proprietățile asociate unei categorii și pot influența căutarea vizuală. Dacă o formă este compatibilă cu mai multe obiecte, denumirea unuia poate favoriza selectarea detaliilor care susțin acea interpretare. În același timp, forța indiciului depinde de cât de bine corespunde el imaginii și de câtă încredere îi acordă persoana. O etichetă foarte nepotrivită poate fi ignorată, iar o imagine clară lasă, de regulă, mai puțin loc orientării prin limbaj. Prin urmare, ambiguitatea perceptivă este o condiție importantă pentru observarea influenței contextului verbal.\n\nLiteratura de specialitate distinge între efectele asupra percepției și cele asupra deciziei sau comunicării răspunsului. O persoană poate vedea aceleași elemente, dar poate alege denumirea sugerată pentru că presupune că aceasta este așteptată. Pentru a separa explicațiile, cercetările compară condiții cu indicii diferite și folosesc sarcini care nu solicită întotdeauna o etichetă explicită. Ordinea prezentării, familiaritatea cu termenii și posibilitatea repetării imaginilor trebuie de asemenea luate în considerare. Rezultatele obținute într-o sarcină nu se generalizează automat la toate tipurile de imagini sau la toate persoanele.\n\nInterpretarea depinde și de comunitatea lingvistică, deoarece categoriile învățate nu grupează întotdeauna experiențele în același fel. Diferențele dintre răspunsuri pot proveni din vocabular, din experiența vizuală sau din convențiile de comunicare, iar contribuțiile lor sunt dificil de separat. Etichetele verbale oferă astfel un cadru util pentru selectarea și descrierea informației, fără a determina în mod inevitabil ceea ce este perceput. Relația dintre limbaj și clasificare rămâne sensibilă la context și la metodele prin care este examinată."
+  }
+}

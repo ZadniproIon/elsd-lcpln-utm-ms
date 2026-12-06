@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00044",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Political Sciences\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum se verifică finanțarea campaniilor electorale\n- terminologie de integrat firesc: finanțare electorală, raportare, supraveghere independentă\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 369,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Verificarea finanțării campaniilor electorale",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Political Sciences"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "finanțare electorală",
+      "raportare",
+      "supraveghere independentă"
+    ],
+    "set_nr": 44,
+    "stare": "ok",
+    "raspuns_brut": "Verificarea finanțării campaniilor electorale\n\nFinanțarea campaniilor electorale se verifică pentru ca alegătorii să știe cine plătește pentru mesajele politice. Regulile cer partidelor și candidaților să declare veniturile și cheltuielile, iar documentele sunt puse la dispoziția unei autorități. Scopul este dublu: transparența în raportare și egalitatea condițiilor între concurenți. În practică, controlul depinde de exactitatea declarațiilor și de capacitatea de verificare a celor care le primesc. Alegerea perioadei de raportare și a pragurilor de declarare diferă de la un sistem la altul. Verificarea se face, de obicei, după alegeri, dar unele sisteme cer rapoarte și înainte de scrutin. Verificarea pornește, așadar, de la documente, nu de la declarații verbale. Pragurile de declarare exclud micile contribuții, dar deschid calea donațiilor fragmentate.\n\nRaportarea presupune că fiecare contribuție și fiecare cheltuială sunt înregistrate cu data, suma și sursa. Donațiile anonime sunt, în multe sisteme, interzise sau plafonate, pentru a limita influența ascunsă. Cheltuielile de publicitate, de tipărire și de evenimente trebuie justificate cu documente. Slăbiciunea obișnuită o reprezintă plafonul evitat prin intermediari sau prin donații în natură, greu de evaluat. Rapoartele incomplete sau întârziate slăbesc întregul mecanism, chiar dacă sancțiunile există pe hârtie. Unele sisteme limitează cheltuielile de publicitate, iar altele le urmăresc prin prețuri de piață.\n\nSupravegherea independentă înseamnă că verificarea nu este lăsată în totalitate partidelor implicate. Autoritățile electorale, curțile de conturi sau organismele de etică analizează declarațiile și pot solicita clarificări. Presa și societatea civilă completează această verificare, prin publicarea și compararea datelor. Când mandatele de control sunt limitate sau amânate, controlul devine formal, iar încrederea publică scade. Publicarea datelor în format deschis permite verificări automate și comparații între scrutine. Contestațiile pot fi depuse de competitori, ceea ce creează un control paralel, cu costuri procesuale.\n\nÎn concluzie, verificarea finanțării campaniilor se sprijină pe raportare și pe supraveghere independentă. Ambele părți trebuie să funcționeze: declarațiile fără control rămân promisiuni, iar controlul fără date este imposibil. Transparența creează presiune reputațională, dar nu înlocuiește sancțiunile. O evaluare prudentă urmărește și cheltuielile nedeclarate și efectele măsurilor asupra participării, fiindcă regulile prea stricte pot descuraja candidații independenți. Rezultatele diferă după țară și după ciclu electoral, fără o formulă unică. Rapoartele publicate permit compararea programelor cu promisiunile din campanie. Regulile de finanțare electorală diferă de la un stat la altul."
+  }
+}

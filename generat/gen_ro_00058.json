@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00058",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / History\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Rolul hărților istorice în documentarea schimbărilor de frontieră\n- terminologie de integrat firesc: cartografie istorică, delimitare, tratat\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 512,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Hărțile istorice și schimbarea frontierelor",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "History"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "cartografie istorică",
+      "delimitare",
+      "tratat"
+    ],
+    "set_nr": 58,
+    "stare": "ok",
+    "raspuns_brut": "Hărțile istorice și schimbarea frontierelor\n\nHărțile istorice oferă o reprezentare vizuală a spațiului așa cum a fost descris, măsurat sau revendicat într-o anumită perioadă. În cercetarea schimbărilor de frontieră, ele pot arăta trasee, localități și categorii teritoriale, dar nu sunt simple fotografii ale realității. O hartă reflectă scopul autorului, convențiile cartografice și informațiile disponibile, astfel încât documentarea cere examinarea atât a imaginii, cât și a contextului producerii ei.\n\nDelimitarea unei frontiere poate rezulta din negocieri, conflicte, tratate sau decizii administrative. Un tratat poate descrie linia prin repere geografice și denumiri locale, în timp ce harta anexată traduce acea descriere într-o formă vizuală. Dacă textul și reprezentarea par să nu coincidă, istoricul trebuie să verifice ediția documentului, scara, semnele convenționale și eventualele copii ulterioare. Discrepanța poate proveni dintr-o eroare de copiere, dintr-o schimbare ulterioară ori din interpretări concurente.\n\nScara și proiecția cartografică influențează nivelul de precizie. O hartă de ansamblu permite observarea relațiilor regionale, dar nu poate fixa cu aceeași exactitate un hotar local. Simbolurile și culorile trebuie citite potrivit legendei și practicilor epocii, nu după convențiile actuale. Uneori, o linie colorată marchează o zonă de control sau o propunere, nu o frontieră recunoscută. Cercetătorul evită astfel să atribuie hărții o certitudine pe care producătorii ei nu au intenționat-o.\n\nCartografia istorică se compară cu alte surse: acte diplomatice, registre administrative, descrieri de călătorie și documente locale. Convergența dintre surse poate consolida o interpretare, iar contradicțiile pot indica faptul că linia era disputată sau aplicată diferit pe teren. Proveniența hărții contează, deoarece o copie realizată ulterior poate păstra ori modifica informații. Catalogarea și analiza materialului original ajută la identificarea autorului, a datei, a publicului vizat și a scopului reprezentării.\n\nHărțile pot participa și la construirea revendicărilor teritoriale. Prin includerea unor nume, drumuri sau așezări într-un anumit cadru, ele ordonează spațiul și pot susține o narațiune politică. Această funcție nu anulează valoarea lor documentară, ci cere ca reprezentarea să fie tratată ca produs istoric. Literatura de specialitate examinează felul în care cunoașterea geografică și autoritatea politică s-au influențat reciproc, fără a presupune că fiecare hartă a fost creată exclusiv în scop propagandistic.\n\nAnaliza unei schimbări de frontieră beneficiază de georeferențiere și de compararea mai multor ediții, însă suprapunerea digitală nu elimină incertitudinile sursei. Denumirile vechi, măsurătorile aproximative și transformările peisajului pot produce abateri. Rezultatele trebuie prezentate cu limitele lor, distingând linia documentată de reconstrucția modernă. În acest fel, harta devine o mărturie despre cartografie, administrație și negocierea spațiului, nu o dovadă izolată care ar soluționa singură o dispută istorică. Unele hărți sunt realizate pentru uz diplomatic, altele pentru administrare sau informare publică, iar diferența de destinație poate explica nivelul de detaliu și selecția elementelor. Arhivele păstrează uneori corespondența tehnică ce însoțește planurile, inclusiv instrucțiuni pentru măsurători ori observații asupra terenului. Aceste documente ajută la urmărirea felului în care o linie abstractă a fost transpusă în repere recunoscute de comunități și autorități. Ele pot dezvălui și distanța dintre înțelegerea juridică a delimitării și practicile cotidiene ale locuitorilor din zonele de graniță. Prin urmare, comparația cartografică trebuie să specifice edițiile și criteriile folosite pentru alinierea reperelor, precum și marja de incertitudine rezultată."
+  }
+}

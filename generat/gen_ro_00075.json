@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00075",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Geography\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: De ce diferă forma parcelelor agricole între regiuni\n- terminologie de integrat firesc: parcelare, cadastru, structură agrară\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 410,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Forma parcelelor și structura agrară",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Geography"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "parcelare",
+      "cadastru",
+      "structură agrară"
+    ],
+    "set_nr": 75,
+    "stare": "ok",
+    "raspuns_brut": "Forma parcelelor și structura agrară\n\nForma parcelelor agricole diferă între regiuni deoarece structura agrară rezultă din interacțiunea dintre relief, istoria proprietății, tehnologie și reguli de împărțire a terenurilor. Unele zone au loturi alungite, altele parcele compacte sau forme neregulate, adaptate pantelor și cursurilor de apă. Aspectul observat pe hartă nu poate fi explicat numai prin condițiile naturale; cadastru și transformările juridice influențează la fel de mult configurația.\n\nParcelarea poate reflecta moșteniri succesive, reforme funciare și procese de comasare. Împărțirea unei proprietăți între moștenitori poate produce loturi mai mici și mai fragmentate, în timp ce reorganizarea agricolă poate reuni terenuri pentru utilizare mecanizată. Aceste schimbări au ritmuri și consecințe diferite în funcție de normele juridice și de relațiile locale. Hărțile cadastrale oferă date despre limite înregistrate, însă uneori nu arată clar practicile de folosire sau revendicările concurente.\n\nRelieful influențează accesul utilajelor, drenajul și orientarea parcelelor. Pe versanți, limitele pot urma curbe de nivel ori elemente naturale, iar în câmpii loturile pot adopta configurații potrivite căilor de acces și irigației. Tipul solului și apropierea de apă au putut influența valoarea terenului și modul de împărțire. Aceste relații nu sunt deterministe: practicile agricole și infrastructura pot modifica utilitatea aceleiași forme parcelare.\n\nAnaliza geografică compară hărți din perioade diferite, registre cadastrale și imagini ale terenului pentru a reconstrui schimbările. Alinierea surselor cere atenție la scări, unități de măsură și delimitări administrative, care pot să nu corespundă între ediții. Literatura despre structura agrară leagă morfologia parcelelor de regimurile de proprietate și de organizarea muncii, dar generalizările trebuie raportate la contextul regional. O formă similară poate avea istorii diferite.\n\nConfigurația parcelelor contează și pentru utilizarea contemporană, de la accesul la drum până la gestionarea apei și coordonarea lucrărilor. Fragmentarea poate crește costul operării, dar poate păstra diversitatea utilizării și autonomia proprietarilor. Comasarea poate facilita anumite investiții, însă ridică întrebări despre distribuirea beneficiilor și continuitatea comunităților rurale. Înțelegerea formei cere combinarea datelor cartografice cu istoria locală și cu observația practicilor actuale, fără a reduce structura agrară la geometrie. Limitele pot fi stabile juridic, dar modul în care sunt recunoscute pe teren se schimbă prin lucrări, abandon sau consolidarea unor drumuri agricole. Fotografiile aeriene și sistemele informatice geografice permit observarea configurației, însă clasificarea depinde de rezoluție și de data imaginilor. Cercetătorii pot compara forma cu dimensiunea loturilor și accesul la infrastructură pentru a explora relații regionale. Astfel de corelații nu demonstrează singure cauza, iar informațiile istorice despre proprietate rămân necesare. O analiză atentă leagă geometria parcelei de practicile și instituțiile care au produs-o."
+  }
+}

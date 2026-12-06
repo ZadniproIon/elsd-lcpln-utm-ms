@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00094",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Sociology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Ce rol au asociațiile de părinți în negocierea regulilor școlare\n- terminologie de integrat firesc: acțiune colectivă, reguli informale, participare parentală\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 510,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Asociațiile de părinți și regulile școlare",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Sociology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "acțiune colectivă",
+      "reguli informale",
+      "participare parentală"
+    ],
+    "set_nr": 94,
+    "stare": "ok",
+    "raspuns_brut": "Asociațiile de părinți și regulile școlare\n\nAsociațiile de părinți pot organiza participarea familiilor la discuțiile despre viața școlii și despre regulile care o structurează. Ele reunesc preocupări individuale și le pot transforma în propuneri adresate conducerii sau altor instituții competente. Acțiunea colectivă nu presupune însă că toți părinții au aceleași interese ori aceleași posibilități de implicare. Programul de lucru, accesul la informații și experiențele anterioare influențează cine participă. Rolul unei asociații depinde de mandatul său, de procedurile școlii și de relația cu celelalte persoane implicate în educație.\n\nRegulile școlare pot privi comunicarea, activitățile comune, folosirea spațiilor sau gestionarea unor situații de conflict. Unele sunt stabilite prin acte oficiale, în timp ce reguli informale se formează prin practici repetate și așteptări reciproce. O asociație poate aduce în atenție diferența dintre regula scrisă și modul în care este aplicată. Consultarea părinților poate evidenția efecte neașteptate asupra familiilor cu resurse sau programe diferite. În același timp, competența de a adopta ori modifica o regulă aparține instituțiilor prevăzute de cadrul aplicabil.\n\nNegocierea începe adesea prin colectarea punctelor de vedere și formularea unei probleme comune. Discuțiile structurate pot clarifica ce se urmărește, ce constrângeri există și care sunt alternativele. Reprezentanții părinților pot solicita explicații, pot propune ajustări și pot transmite înapoi comunității rezultatele întâlnirilor. Calitatea procesului depinde de accesul la informații și de posibilitatea de a exprima dezacorduri fără represalii. Un acord construit în jurul unor exemple concrete este mai ușor de urmărit decât o formulare generală care lasă responsabilitățile neclare.\n\nParticiparea parentală poate consolida comunicarea dintre familie și școală, dar reprezentativitatea asociației nu trebuie presupusă. Membrii activi pot proveni mai ales din grupuri care dispun de timp, mijloace și încredere pentru a vorbi în public. Modalitățile variate de consultare și traducerea informațiilor, acolo unde este necesară, pot lărgi participarea. Este utilă și ascultarea elevilor și a personalului școlar, deoarece regulile îi afectează direct. Divergențele dintre grupuri nu dispar prin simpla existență a unei organizații reprezentative.\n\nRelațiile de putere influențează ce teme ajung pe agendă și cum sunt interpretate soluțiile. O solicitare prezentată ca generală poate reflecta interesele unui grup restrâns, iar colectarea de resurse poate crea presiuni inegale asupra familiilor. Transparența privind deciziile și cheltuielile permite verificarea responsabilităților și poate preveni neînțelegerile. Regulile despre contribuții trebuie analizate în raport cu accesul egal al copiilor la activități. Asociația poate susține cooperarea atunci când distinge între participarea voluntară și obligațiile instituției.\n\nLiteratura de specialitate examinează asocierea parentală în raport cu guvernanța școlii, inegalitățile sociale și relațiile de încredere. Efectele depind de deschiderea instituțională și de capacitatea asociației de a asculta perspective diferite. Evaluarea nu se limitează la numărul întâlnirilor, ci privește și cine participă, ce propuneri sunt luate în seamă și ce schimbări urmează. Revizuirea periodică a regulilor oferă ocazia de a verifica dacă soluțiile funcționează pentru întreaga comunitate. Negocierea este astfel un proces continuu de reprezentare și responsabilizare."
+  }
+}

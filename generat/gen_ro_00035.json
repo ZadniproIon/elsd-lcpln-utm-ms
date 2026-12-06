@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00035",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Sociology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum schimbă comercializarea sărbătorilor locale participarea comunității\n- terminologie de integrat firesc: ritual colectiv, comercializare, apartenență\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 367,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Comercializarea sărbătorilor locale și participarea comunității",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Sociology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "ritual colectiv",
+      "comercializare",
+      "apartenență"
+    ],
+    "set_nr": 35,
+    "stare": "ok",
+    "raspuns_brut": "Comercializarea sărbătorilor locale și participarea comunității\n\nSărbătorile locale au fost multă vreme ritualuri colective, organizate de comunitate după un calendar comun. Fiecare sărbătoare era, astfel, un ritual colectiv al comunității. Comercializarea lor schimbă această logică: evenimentul devine și produs, cu bilete, comercianți și program gândit pentru publicul plătitor. Participarea nu dispare, dar se reorganizează în jurul consumului. Astfel, apartenența se exprimă prin prezență la un spectacol, nu doar prin împărtășirea unui obicei transmis de generații. Sociologia ritualurilor descrie această tranziție ca pe o trecere de la participare la asistență. Tinerii se raportează la sărbătoare prin imagini și rețele, ceea ce modifică felul în care se simt parte din ea.\n\nComercializarea aduce resurse și vizibilitate. Administrațiile locale și asociațiile găsesc în sponsorizări și vânzări o sursă de finanțare pentru evenimente care altfel nu s-ar ține. În paralel, formatele se adaptează cerințelor sponsorilor: program mai scurt, artiști mai cunoscuți, zone dedicate vânzărilor. Efectul poate fi dublu, fiindcă accesul larg coexistă cu presiunea de a produce mereu ceva vandabil. Comercianții locali profită de fluxul de vizitatori, ceea ce leagă sărbătoarea de economia zonei. Criticii semnalează că evenimentele care se auto-finanțează tind să se repete an de an în aceeași formă.\n\nApartenența nu se măsoară doar prin bani. Unii participanți consideră târgul comercial o trădare a sensului originar al sărbătorii, în timp ce alții îl văd ca pe o continuare firească. Între cele două poziții există forme de negociare, precum păstrarea unor momente rituale fără intrare sau includerea meșteșugarilor în locul comercianților de masă. Rezultatele diferă după comunitate, iar cercetările nu ajung la o concluzie generală. Istoria orală ajută la urmărirea schimbării percepției de la o generație la alta. Voluntarii locali rămân adesea cei care apără forma tradițională a evenimentului.\n\nÎn ansamblu, comercializarea sărbătorilor locale nu elimină participarea, ci îi schimbă condițiile. Ea aduce finanțare și vizibilitate, dar mută centrul de greutate spre consum și spre imagine. Comunitatea păstrează un nucleu de sens în momentele care nu se vând, iar apartenența se exprimă și prin grija pentru aceste momente. Comercianții și voluntarii primesc, prin participare, un sentiment de apartenență. O interpretare prudentă evită atât nostalgia unei epoci pure, cât și optimismul pieței. Evaluarea cere urmărirea atât a participării, cât și a modului în care se împart beneficiile."
+  }
+}

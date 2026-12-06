@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00091",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Medicine\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum se organizează accesul la îngrijirea sănătății mintale în asistența primară\n- terminologie de integrat firesc: asistență primară, sănătate mintală, referire\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 512,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Accesul la îngrijirea sănătății mintale în asistența primară",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Medicine"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "asistență primară",
+      "sănătate mintală",
+      "referire"
+    ],
+    "set_nr": 91,
+    "stare": "ok",
+    "raspuns_brut": "Accesul la îngrijirea sănătății mintale în asistența primară\n\nAsistența primară poate reprezenta un prim punct de contact pentru persoanele care întâmpină dificultăți legate de sănătatea mintală. Consultațiile obișnuite oferă posibilitatea de a discuta despre simptome, funcționarea zilnică și factorii care influențează starea persoanei. Organizarea accesului presupune disponibilitatea unei evaluări, a unor intervenții potrivite și a unei căi de referire către servicii specializate atunci când este necesar. Nevoile diferă în intensitate și durată, iar aceeași soluție nu este adecvată tuturor. Relația continuă cu echipa de îngrijire poate facilita observarea schimbărilor și discutarea preocupărilor în timp.\n\nIdentificarea dificultăților depinde de posibilitatea persoanei de a vorbi într-un cadru confidențial și de capacitatea echipei de a asculta fără judecăți. Manifestările psihice pot fi prezentate prin tulburări de somn, oboseală sau alte plângeri fizice, fără ca acestea să aibă o singură explicație. Evaluarea ia în considerare istoricul, contextul social și eventualele afecțiuni asociate. Instrumentele standardizate pot susține discuția, dar rezultatul lor nu înlocuiește aprecierea clinică. Este importantă și identificarea situațiilor care necesită evaluare urgentă, conform procedurilor locale și circumstanțelor concrete.\n\nDupă evaluare, persoana și profesionistul pot discuta opțiunile disponibile, preferințele și obstacolele practice. Sprijinul poate include intervenții psihologice, tratament medicamentos când este indicat sau legături cu alte servicii. Alegerea depinde de nevoi, dovezi, resurse și posibilitatea urmăririi efectelor. Explicarea beneficiilor și limitelor ajută la luarea unei decizii informate. Un plan util stabilește cine răspunde de urmărire și cum poate fi revizuit dacă starea se schimbă sau intervenția nu produce rezultatul așteptat.\n\nReferirea către un specialist este un proces, nu doar emiterea unei trimiteri. Ea presupune informații suficiente despre motivul solicitării, comunicarea cu serviciul destinatar și clarificarea modului în care persoana poate ajunge la consultație. Timpul de așteptare, distanța, costurile și disponibilitatea specialiștilor pot afecta accesul real. Cu acordul persoanei și în condițiile aplicabile de confidențialitate, schimbul de informații între servicii reduce riscul întreruperii îngrijirii. După consultația specializată, responsabilitățile privind continuarea tratamentului trebuie să fie clare pentru toate părțile.\n\nAccesul este influențat și de stigmatizare, bariere lingvistice, dizabilitate sau lipsa unor forme flexibile de programare. Integrarea serviciilor în asistența primară poate reduce unele obstacole, dar nu le elimină automat. Personalul are nevoie de pregătire, timp și sprijin pentru a recunoaște limitele propriei competențe și pentru a colabora cu specialiștii. Disponibilitatea consultațiilor la distanță poate ajuta unele persoane, în timp ce pentru altele accesul digital este dificil. Organizarea trebuie adaptată comunității și evaluată inclusiv din perspectiva celor care nu reușesc să folosească serviciile.\n\nLiteratura de specialitate examinează modele de îngrijire colaborativă și importanța urmăririi în timp a rezultatelor. Indicatorii despre acces, continuitate și experiența persoanelor pot arăta unde apar întârzieri sau abandonul îngrijirii. Rezultatele depind însă de calitatea datelor și de resursele contextului local. O rețea funcțională leagă evaluarea inițială de intervenții, referire și revenirea informației către echipa relevantă. Prin urmare, accesul nu înseamnă doar intrarea în sistem, ci și posibilitatea de a primi sprijin adecvat pe parcurs."
+  }
+}

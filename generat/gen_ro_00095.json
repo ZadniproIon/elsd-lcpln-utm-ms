@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00095",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Psychology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum afectează presiunea timpului acuratețea deciziilor\n- terminologie de integrat firesc: presiune temporală, acuratețe, strategie decizională\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 343,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Presiunea timpului și acuratețea deciziilor",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Psychology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "presiune temporală",
+      "acuratețe",
+      "strategie decizională"
+    ],
+    "set_nr": 95,
+    "stare": "ok",
+    "raspuns_brut": "Presiunea timpului și acuratețea deciziilor\n\nPresiunea temporală apare atunci când timpul perceput ca disponibil este mic în raport cu cerințele unei decizii. Ea poate modifica atât cantitatea de informație examinată, cât și modul în care sunt comparate opțiunile. Acuratețea depinde de sarcină și de criteriul ales pentru evaluarea răspunsului, astfel încât viteza nu are un efect identic în toate situațiile. O persoană poate lua o decizie rapidă și corectă într-un context familiar, dar poate omite indicii relevante într-o problemă nouă. Diferența dintre termenul obiectiv și timpul perceput este, de asemenea, importantă pentru înțelegerea comportamentului.\n\nSub constrângerea timpului, o strategie decizională poate acorda prioritate câtorva indicii considerate esențiale. Această selecție economisește resurse și poate funcționa bine când indiciile alese sunt informative. În alte condiții, simplificarea poate conduce la ignorarea unor consecințe sau alternative importante. Ordinea în care apare informația poate conta mai mult dacă nu există timp pentru o comparație completă. Experiența anterioară influențează selecția, dar familiaritatea poate produce și încredere excesivă atunci când situația actuală diferă de cele cunoscute.\n\nPresiunea poate afecta atenția și verificarea răspunsului, însă relația nu este neapărat liniară. Un termen clar poate ajuta la concentrarea efortului într-o sarcină simplă, în timp ce o limită prea strictă poate favoriza erorile. Complexitatea, oboseala, motivația și posibilitatea de corectare influențează rezultatul. În deciziile colective, timpul limitat poate reduce oportunitatea de a integra opinii diferite. Evaluarea calității trebuie să țină seama atât de rezultatul final, cât și de informațiile disponibile în momentul alegerii.\n\nLiteratura de specialitate studiază compromisul dintre rapiditate și precizie prin sarcini experimentale și observații în contexte reale. Generalizarea necesită prudență, deoarece miza, experiența și consecințele greșelilor diferă. Pregătirea prealabilă, organizarea informațiilor și procedurile de verificare pot ajuta la gestionarea timpului, dar eficiența lor depinde de împrejurări. Decizia rapidă nu este în mod necesar slabă, iar analiza îndelungată nu garantează corectitudinea. Importantă este potrivirea dintre strategie, termen și structura problemei."
+  }
+}

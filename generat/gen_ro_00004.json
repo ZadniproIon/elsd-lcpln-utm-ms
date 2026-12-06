@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00004",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philosophy\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Diferența dintre a avea o convingere și a putea să o justifici\n- terminologie de integrat firesc: justificare, credință, dovezi\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 377,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "A avea o convingere și a putea să o justifici",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philosophy"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "justificare",
+      "credință",
+      "dovezi"
+    ],
+    "set_nr": 4,
+    "stare": "ok",
+    "raspuns_brut": "A avea o convingere și a putea să o justifici\n\nA avea o convingere este o stare psihologică obișnuită: cineva consideră că o afirmație este adevărată și acționează în consecință. A putea să o justifici este însă altceva, pentru că presupune să oferi motive care să susțină acea convingere în fața altor persoane. Cele două nu merg întotdeauna împreună. O persoană poate fi ferm convinsă de ceva fără să poată explica de ce, iar o alta poate avea argumente solide fără să simtă aceeași certitudine interioară. Filosofia cunoașterii distinge tocmai această diferență dintre credință și justificare. Distincția nu este doar terminologică, ci are consecințe pentru felul în care evaluăm pe cineva.\n\nJustificarea cere dovezi sau, mai larg, motive care să facă afirmația plauzibilă. Nu orice motiv este suficient: o intuiție puternică sau o experiență personală pot susține o convingere, dar nu întotdeauna conving pe ceilalți. În schimb, un argument bazat pe observații repetate, pe documente sau pe un raționament coerent are o greutate mai mare. Totuși, standardul de dovezi variază în funcție de domeniu. În știință se cer date verificabile, în drept se cer probe admisibile, iar în viața cotidiană se acceptă adesea mărturia și bunul simț. Prin urmare, a cere justificare nu înseamnă a cere certitudine absolută.\n\nCredința fără justificare nu este automat irațională. Multe convingeri se formează prin educație, tradiție sau încredere în persoane considerate autorități. Un copil acceptă explicațiile părinților fără să le verifice, iar un adult se bazează pe specialiști în domenii pe care nu le stăpânește. Problema apare atunci când persoana nu recunoaște această dependență și confundă certitudinea subiectivă cu dovada. A putea justifica înseamnă, printre altele, să știi pe ce te bazezi și să accepți că justificarea poate fi revizuită. Educația poate reduce această confuzie, fără a elimina dependența de autoritate.\n\nDiferența dintre a avea o convingere și a o putea justifica are consecințe practice. În dezbaterile publice, este util să întrebăm nu doar ce crede cineva, ci și ce motive oferă. Această întrebare nu descalifică experiența personală, dar o așază în context. Literatura de specialitate arată că oamenii își supraestimează capacitatea de a explica propriile convingeri, fenomen uneori numit iluzie a profunzimii explicative. Recunoașterea acestei limite nu slăbește convingerile, ci le face mai oneste și mai deschise la corectare. În acest sens, modestia epistemică este o virtute, nu o slăbiciune."
+  }
+}

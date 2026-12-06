@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00031",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Pharmacology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum se leagă interacțiunea cu receptorii de efectul farmacologic\n- terminologie de integrat firesc: receptor, agonist, antagonist\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 537,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Interacțiunea cu receptorii și efectul farmacologic",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Pharmacology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "receptor",
+      "agonist",
+      "antagonist"
+    ],
+    "set_nr": 31,
+    "stare": "ok",
+    "raspuns_brut": "Interacțiunea cu receptorii și efectul farmacologic\n\nEfectul farmacologic al unui medicament depinde, în bună măsură, de felul în care substanța interacționează cu receptorii din țesuturi. Receptorul este o structură care recunoaște anumite molecule și transmite un semnal celulei. Când medicamentul se leagă de el, poate amplifica sau bloca răspunsul natural. Această legare explică de ce aceeași concentrație în sânge produce efecte diferite în organe cu receptori diferiți. Farmacologia descrie această relație ca pe baza mecanismului de acțiune, iar înțelegerea ei orientează alegerea dozei și a formei farmaceutice. Studiile de legare măsoară afinitatea și capacitatea de ocupare a receptorilor în condiții de laborator.\n\nAgonistul ocupă receptorul și imită efectul ligandului natural, producând un răspuns. Antagonistul se leagă în același loc, dar nu activează receptorul; prin prezența lui, semnalul natural este împiedicat. Un antagonist poate fi reversibil, desprinzându-se treptat, sau ireversibil, legându-se durabil. De aici provine diferența dintre medicamente care inhibă temporar o funcție și cele care o blochează pentru perioade lungi. Selectivitatea depinde de subtipurile receptorului, iar un medicament poate acționa asupra mai multor subtipuri deodată. Cercetările compară afinitatea pentru fiecare subtip înainte de a prevedea reacțiile nedorite.\n\nRelația dintre doză și efect nu este liniară. La concentrații mici, creșterea dozei aduce un efect mai mare, până când receptorii se saturează; după acest punct, adăugarea de substanță nu mai sporește răspunsul. Acesta este motivul pentru care unii pacienți nu răspund la creșteri succesive de doză. Pragul de eficacitate și plafonul de efect sunt noțiuni utile în practică, dar valoarea lor variază de la persoană la persoană. Variabilitatea interindividuală ține de expresia receptorilor, de metabolizare și de asocierile medicamentoase. Estimările rămân dependente de modelul folosit și de populația studiată.\n\nSensibilitatea receptorilor se schimbă în timp. Expunerea prelungită la un agonist poate reduce numărul de receptori disponibili, un fenomen numit desensibilizare; invers, blocarea cronică poate crește sensibilitatea. Practic, aceste ajustări explică de ce efectul unui tratament se poate modifica pe parcursul administrării. Același medicament poate astfel produce un răspuns mai puternic sau mai slab în funcție de durata terapiei și de istoricul expunerii. Literatura de specialitate leagă aceste schimbări de adaptarea sistemelor de semnalizare celulară. Consecințele clinice nu sunt încă pe deplin previzibile pentru toate clasele de substanțe.\n\nReceptorii nu lucrează izolat, ci în rețele care integrează mai multe semnale. Un agonist parțial produce un răspuns incomplet, chiar dacă ocupă receptorul, ceea ce poate limita efectele adverse. Unele substanțe acționează ca agonist într-un țesut și ca antagonist în altul, datorită diferențelor de proteine cuplante. Această specificitate contextuală complică interpretarea efectelor observate în studiile de farmacologie clinică. Cercetările încearcă să descrie aceste comportamente prin modele cu mai multe etape de legare. Rezultatele rămân, totuși, dependente de condițiile experimentale și de specia studiată.\n\nÎn ansamblu, legarea de receptori oferă cadrul prin care se explică efectul farmacologic al unui medicament. Agoniștii și antagoniștii pornesc de la același punct de contact, dar duc la consecințe opuse pentru celulă. Cunoașterea afinității, a selectivității și a dinamicii de ocupare ajută la anticiparea eficacității și a reacțiilor nedorite. Totuși, extrapolarea de la legarea in vitro la răspunsul pacientului cere prudență, fiindcă intervin și alți factori, de la metabolizare la respectarea tratamentului. Studiile clinice confirmă direcția generală, dar nu elimină incertitudinea privind răspunsul fiecărei persoane. Evaluarea continuă rămâne necesară după introducerea medicamentului în uz."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00074",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / History\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Ce ne spun gările vechi despre extinderea rețelelor feroviare\n- terminologie de integrat firesc: infrastructură feroviară, gară, mobilitate istorică\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 340,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Gările vechi și extinderea rețelei feroviare",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "History"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "infrastructură feroviară",
+      "gară",
+      "mobilitate istorică"
+    ],
+    "set_nr": 74,
+    "stare": "ok",
+    "raspuns_brut": "Gările vechi și extinderea rețelei feroviare\n\nGările vechi păstrează indicii despre extinderea infrastructurii feroviare și despre felul în care transportul a reorganizat legăturile dintre localități. Amplasarea, dimensiunea și materialele unei clădiri pot reflecta rolul ei într-o rețea și resursele investite într-o anumită perioadă. Totuși, arhitectura nu dovedește singură volumul traficului sau importanța economică; interpretarea cere compararea cu planuri, orare și documente administrative.\n\nConstrucția unei linii putea schimba mobilitatea istorică prin reducerea timpului de deplasare și conectarea unor centre comerciale, industriale sau administrative. Gara funcționa ca punct de transfer și ca spațiu de servicii, iar organizarea ei răspundea fluxurilor de pasageri și mărfuri. Unele stații au crescut odată cu localitatea, altele au rămas periferice sau au fost depășite de trasee noi. Evoluțiile depind de decizii economice și politice, nu doar de poziția geografică.\n\nArhivele feroviare și planurile de construcție pot documenta modificările traseelor și ale clădirilor. O fotografie de epocă surprinde utilizarea spațiului într-un anumit moment, însă perspectiva, selecția și datarea ei trebuie verificate. Compararea surselor poate arăta diferența dintre proiectul inițial și infrastructura realizată, precum și întreținerea ulterioară. Literatura de specialitate tratează rețeaua ca sistem tehnic și social, conectând istoria transporturilor cu urbanizarea și mobilitatea.\n\nGările pot deveni repere ale memoriei locale, dar conservarea lor ridică întrebări despre utilizare, acces și costuri. Unele clădiri își păstrează funcția, altele capătă întrebuințări noi sau dispar. Analiza istorică evită să transforme fiecare gară într-un simbol uniform al progresului și urmărește efectele diferențiate asupra comunităților. Astfel, infrastructura feroviară devine o sursă pentru studierea circulației oamenilor și bunurilor, dar și a schimbărilor în relația dintre centru și periferie. O rețea feroviară poate transforma o gară din punct de sosire într-un nod de legătură, dacă sunt construite ramificații sau conexiuni cu alte mijloace de transport. Această funcție se poate schimba odată cu traseele și cu organizarea serviciilor. Pentru localnici, prezența stației influențează accesul la piețe și instituții, dar beneficiile depind de frecvența curselor și de costul călătoriei. Documentele privind orarele ajută la distingerea infrastructurii existente de serviciul efectiv oferit. Astfel, clădirea și rețeaua sunt analizate împreună cu practicile de mobilitate. în timp."
+  }
+}

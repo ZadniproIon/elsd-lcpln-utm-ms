@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00062",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Political Sciences\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum sunt reprezentate statele mici în organizațiile internaționale\n- terminologie de integrat firesc: reprezentare multilaterală, regulă de vot, negociere\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 341,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Statele mici în negocierile multilaterale",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Political Sciences"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "reprezentare multilaterală",
+      "regulă de vot",
+      "negociere"
+    ],
+    "set_nr": 62,
+    "stare": "ok",
+    "raspuns_brut": "Statele mici în negocierile multilaterale\n\nStatele mici participă la organizații internaționale într-un cadru în care regulile de vot, distribuția resurselor și agenda negocierilor pot favoriza actori diferiți. Reprezentarea multilaterală le oferă acces la foruri comune și posibilitatea de a susține poziții prin coaliții. Totuși, prezența formală la masă nu garantează o influență egală asupra rezultatelor, deoarece capacitatea diplomatică și ponderea economică diferă între membri.\n\nRegula de vot stabilește cum se transformă pozițiile statelor în decizii. Unele instituții acordă fiecărui membru un vot, altele folosesc ponderi ori cer consens. O regulă bazată pe egalitate formală poate proteja vocea unui stat cu populație redusă, dar negocierea informală și accesul la experți pot rămâne inegale. În mecanismele ponderate, legitimitatea depinde de justificarea criteriilor și de acceptarea lor de către membrii cu influență diferită.\n\nStatele mici își pot spori capacitatea prin specializare pe domenii, cooperare regională și coordonare cu alte delegații. Coalițiile pot amplifica o poziție comună, însă presupun compromisuri și continuitate diplomatică. Participarea la negocieri cere și resurse administrative pentru urmărirea dosarelor, redactarea propunerilor și menținerea contactelor. Când aceste resurse sunt limitate, prioritizarea temelor devine esențială, iar implicarea poate varia de la un proces la altul.\n\nStudiile despre instituțiile multilaterale subliniază că influența se formează prin reguli oficiale și practici de negociere. Pentru a evalua reprezentarea, nu ajunge numărarea voturilor: sunt relevante accesul la informație, posibilitatea de a introduce teme și efectul acordurilor asupra politicilor naționale. Rezultatele depind de organizație și de subiect, iar noțiunea de stat mic nu surprinde singură toate diferențele. O analiză atentă examinează resursele, alianțele și procedurile care condiționează vocea fiecărei delegații. În plus, statele pot folosi expertiza tehnică drept resursă de negociere, oferind contribuții utile în dosare specializate. Continuitatea reprezentării permite acumularea cunoașterii procedurale și construirea încrederii între delegații. Aceste avantaje nu elimină asimetriile de resurse, iar rezultatele trebuie examinate în raport cu obiectivele fiecărui stat și cu regulile instituției. Uneori, câștigul constă în includerea unei chestiuni pe agendă, chiar dacă textul final reflectă un compromis. Capacitatea de a formula propuneri contează, așadar, alături de vot. Acest aspect influențează agenda comună. inclusiv în practică."
+  }
+}

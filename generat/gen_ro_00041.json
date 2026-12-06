@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00041",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Medicine\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Organizarea consultațiilor medicale la distanță\n- terminologie de integrat firesc: telemedicină, triaj, acces la servicii\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 384,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Organizarea consultațiilor medicale la distanță",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Medicine"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "telemedicină",
+      "triaj",
+      "acces la servicii"
+    ],
+    "set_nr": 41,
+    "stare": "ok",
+    "raspuns_brut": "Organizarea consultațiilor medicale la distanță\n\nOrganizarea consultațiilor medicale la distanță pornește de la o idee simplă: o parte dintre probleme pot fi rezolvate fără prezența fizică a pacientului. Telemedicină conectează medicul și pacientul prin telefon sau prin video, iar consultația urmează aceleași etape ca una clasică: anamneză, evaluare, decizie. Schimbarea constă în canalul de comunicare, nu în conținutul actului medical. Practicile s-au extins rapid în ultimii ani, dar reglementarea și rambursarea diferă de la un sistem la altul. Eficiența depinde de tipul afecțiunii și de calitatea legăturii tehnice. Etica telemedicinii pornește de la principiul că standardul îngrijirii nu scade odată cu distanța.\n\nTriajul este elementul care decide ce pacient este văzut la distanță și ce pacient este chemat la clinică. O întrebare greșită la început poate amâna o urgență, iar criteriile de triaj trebuie să fie clare și verificabile. Echipele folosesc protocoale care cer simptome, durată și factori de risc. Când semnalele sunt alarmante, consultația la distanță se încheie cu trimiterea imediată la spital. Triajul nu înlocuiește examenul clinic, ci îl pregătește și îl direcționează. Cercetările compară acuratețea acestor protocoale cu decizia medicului experimentat. Pacienții cu afecțiuni cronice beneficiază cel mai mult de reluarea consultului la distanță.\n\nAccesul la servicii nu crește automat odată cu tehnologia. Pacienții fără internet, fără dispozitive sau cu competențe digitale reduse rămân în afara sistemului, iar distanța față de clinică se traduce în bariere noi. Unele unități combină consultul la distanță cu asistența asistentului medical din localitate, ceea ce reduce decalajul. Evaluările trebuie să urmărească cine folosește efectiv serviciul, nu doar câte consultații sunt programate. Când programarea se face doar online, persoanele în vârstă pot fi excluse fără intenție. Învățarea personalului medical pentru utilizarea platformelor este o etapă adesea subestimată. Un acces la servicii egal cere măsuri compensatorii pentru zonele izolate.\n\nÎn concluzie, consultațiile la distanță funcționează ca un filtru suplimentar în fluxul de îngrijire, nu ca un substitut total. Organizarea lor cere triaj riguros, canale sigure și criterii clare de trimitere. Ele pot îmbunătăți accesul pentru unii pacienți, dar pot lăsa în urmă alții. Literatura de specialitate recomandă evaluarea combinată a rezultatelor clinice și a echității, iar deciziile rămân dependente de resursele și de contextul fiecărui sistem. Experiența acumulată recentă oferă date promițătoare, dar încă insuficiente pentru concluzii generale. Istoricul recent al serviciilor arată că utilizarea se stabilizează după perioada de entuziasm inițial."
+  }
+}

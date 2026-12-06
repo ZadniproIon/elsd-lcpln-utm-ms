@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00088",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philosophy\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Ce criterii fac echitabilă distribuirea unei resurse limitate\n- terminologie de integrat firesc: echitate, egalitate, nevoie\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 510,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Criterii de echitate în distribuirea resurselor limitate",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philosophy"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "echitate",
+      "egalitate",
+      "nevoie"
+    ],
+    "set_nr": 88,
+    "stare": "ok",
+    "raspuns_brut": "Criterii de echitate în distribuirea resurselor limitate\n\nDistribuirea unei resurse limitate ridică întrebarea despre modul în care revendicările mai multor persoane pot fi comparate și justificate. Echitatea nu desemnează o singură regulă universal acceptată, ci un ansamblu de preocupări privind tratamentul persoanelor și motivele diferențierii. În unele situații, distribuirea unor cote egale pare potrivită; în altele, diferențele de nevoie sau de contribuție sunt considerate relevante. Alegerea criteriului depinde de natura resursei, de scopul distribuției și de relațiile dintre participanți. O procedură echitabilă trebuie să explice de ce anumite diferențe contează și altele sunt ignorate.\n\nEgalitatea poate fi înțeleasă ca acordarea aceleiași cantități fiecărei persoane sau ca aplicarea acelorași reguli tuturor. Aceste forme nu coincid întotdeauna, deoarece o regulă uniformă poate produce efecte diferite în condiții inegale. Împărțirea egală are avantajul simplității și poate exprima respectul egal atunci când revendicările sunt comparabile. Totuși, aceeași cantitate nu satisface neapărat în aceeași măsură nevoile beneficiarilor. Evaluarea cere să se precizeze ce anume trebuie egalizat și de ce acel aspect este important pentru problema analizată.\n\nCriteriul de nevoie acordă prioritate persoanelor pentru care lipsa resursei are consecințe mai grave sau pentru care aceasta este mai necesară. El poate susține distribuiri inegale în cantitate, dar orientate spre reducerea unei vulnerabilități relevante. Aplicarea sa presupune definirea și evaluarea nevoilor, operațiuni care pot fi dificile și pot necesita informații personale. Dacă evaluarea este opacă sau arbitrară, chiar un obiectiv acceptat poate fi contestat. În plus, nevoile pot fi diferite ca natură și nu sunt întotdeauna ușor de comparat pe aceeași scară.\n\nAlte criterii includ meritul, contribuția, prioritatea temporală sau șansa egală prin tragere la sorți. Contribuția poate părea relevantă pentru distribuirea unui beneficiu rezultat dintr-un efort comun, dar măsurarea ei depinde de regulile stabilite anterior. Ordinea solicitărilor este ușor de aplicat, însă îi poate avantaja pe cei care au informații și timp. O procedură aleatorie poate fi justificată când revendicările sunt comparabile și resursa nu poate fi împărțită. Niciuna dintre aceste metode nu elimină necesitatea de a stabili cine este eligibil și ce se întâmplă când condițiile se schimbă.\n\nEchitatea privește și procedura prin care se ia decizia. Criteriile publice, posibilitatea de a prezenta informații și existența unei căi de contestare pot reduce riscul tratamentului arbitrar. Participarea celor afectați ajută la identificarea efectelor pe care decidenții le pot omite. Totuși, o procedură deschisă nu face automat echitabil orice rezultat, după cum un rezultat aparent bun nu justifică întotdeauna o procedură discriminatorie. Evaluarea trebuie să țină seama de ambele dimensiuni și de raportul dintre costul procedurii și importanța deciziei.\n\nLiteratura de specialitate compară principii distributive și analizează conflictele dintre ele în contexte concrete. O regulă poate fi potrivită pentru o resursă regenerabilă, dar mai greu de justificat pentru una care nu poate fi împărțită sau înlocuită. Schimbarea informațiilor despre nevoi și efecte poate necesita revizuirea criteriilor. Justificarea unei distribuții echitabile presupune, prin urmare, explicitarea scopului, examinarea alternativelor și explicarea compromisurilor. Nu orice dezacord poate fi eliminat, însă motivele deciziei pot fi formulate astfel încât să poată fi discutate și verificate."
+  }
+}

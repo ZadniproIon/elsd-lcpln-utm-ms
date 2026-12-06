@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00008",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / History\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Ce pot arăta registrele comerciale despre viața unui oraș în secolul al XIX-lea\n- terminologie de integrat firesc: arhivă, schimb comercial, sursă primară\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 444,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Ce pot arăta registrele comerciale despre viața unui oraș în secolul al XIX-lea",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "History"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "arhivă",
+      "schimb comercial",
+      "sursă primară"
+    ],
+    "set_nr": 8,
+    "stare": "ok",
+    "raspuns_brut": "Ce pot arăta registrele comerciale despre viața unui oraș în secolul al XIX-lea\n\nRegistrele comerciale sunt printre cele mai bogate surse primare pentru istoria urbană a secolului al XIX-lea. Ele consemnează tranzacții, datorii, livrări și nume de comercianți, dar și ritmul zilnic al unei economii locale. Pentru istoric, un astfel de registru nu este doar o evidență contabilă, ci o fereastră spre relațiile dintre oameni. Felul în care sunt notate intrările și ieșirile arată ce se vindea, cine cumpăra și ce credite circulau. Arhiva devine astfel un material de interpretare, nu doar un depozit de cifre. Prin urmare, registrul este o sursă care cere interpretare, nu doar extragere de date.\n\nSchimbul comercial lasă urme care depășesc sfera economică. Din registre se poate afla ce produse ajungeau în oraș, de unde veneau și cum se distribuiau. Prezența unor mărfuri importate sugerează legături cu piețe îndepărtate, iar repetarea unor nume indică relații de încredere între comercianți. De asemenea, frecvența tranzacțiilor poate arăta perioade de prosperitate sau de criză. Citite cu atenție, aceste date conturează o geografie a schimbului care nu apare întotdeauna în documentele oficiale. Aceste indicii rămân însă indirecte și trebuie citite cu prudență.\n\nRegistrele permit și o reconstituire a vieții cotidiene. Orele de deschidere, zilele de târg, sărbătorile care întrerup activitatea și sezonalitatea produselor apar indirect în note. Un istoric poate observa când se cumpărau provizii pentru iarnă sau când creștea cererea pentru anumite materiale. În plus, numele femeilor care apar ca vânzătoare sau cumpărătoare pot nuanța imaginea despre rolurile de gen. Desigur, absența unor categorii din registru nu înseamnă că ele nu existau, ci doar că nu au lăsat urme în acest tip de sursă. Astfel, contabilitatea devine o formă de memorie socială.\n\nInterpretarea cere prudență metodologică. Registrele comerciale au fost create pentru nevoi practice, nu pentru a descrie orașul, iar informația poate fi incompletă sau părtinitoare. Un comerciant putea omite anumite tranzacții ori putea folosi abrevieri greu de descifrat. Compararea cu alte surse primare, precum corespondența, presa locală sau actele notariale, sporește încrederea în concluzii. Studiile de specialitate subliniază că triangularea surselor este esențială atunci când se reconstituie viața urbană. Fără această verificare, concluziile pot fi mai sigure decât dovezile.\n\nÎn final, registrele comerciale arată un oraș în mișcare, cu legături economice și sociale mai complexe decât sugerează imaginea oficială. Ele nu oferă o fotografie completă, dar oferă indicii despre ritmuri, dependențe și schimbări. Istoricul care le citește cu răbdare poate formula întrebări noi despre consum, credit și relații de vecinătate. Literatura de specialitate confirmă că astfel de surse, deși modeste în aparență, pot schimba înțelegerea perioadei. Rămâne însă loc pentru incertitudine, pentru că fiecare registru păstrat este doar o parte dintr-un ansamblu pierdut. În acest sens, fiecare registru deschide o anchetă, nu o închide."
+  }
+}

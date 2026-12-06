@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00010",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Sociology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Transmiterea informațiilor despre locuri de muncă prin rețele informale\n- terminologie de integrat firesc: rețea socială, legături slabe, mobilitate ocupațională\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 423,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Transmiterea informațiilor despre locuri de muncă prin rețele informale",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Sociology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "rețea socială",
+      "legături slabe",
+      "mobilitate ocupațională"
+    ],
+    "set_nr": 10,
+    "stare": "ok",
+    "raspuns_brut": "Transmiterea informațiilor despre locuri de muncă prin rețele informale\n\nO parte importantă a informațiilor despre locuri de muncă circulă prin rețele informale, nu prin anunțuri oficiale. Prietenii, foștii colegi și cunoscuții transmit vești despre posturi disponibile, recomandă persoane și oferă detalii care nu apar în descrierea jobului. Aceste rețele sociale funcționează ca un canal paralel, uneori mai rapid decât instituțiile formale. Pentru cineva aflat în căutarea unui loc de muncă, o conversație întâmplătoare poate conta mai mult decât zeci de aplicații trimise online. Prin urmare, rețeaua personală funcționează ca o infrastructură informală a ocupării.\n\nSociologia distinge între legături puternice și legături slabe. Legăturile puternice unesc familia și prietenii apropiați, care oferă sprijin emoțional, dar tind să circule în aceleași cercuri de informație. Legăturile slabe, precum cunoscuții sau foștii colegi, aduc adesea noutăți din medii diferite. Tocmai de aceea, ele sunt valoroase în căutarea unui job: pot conecta persoana la oportunități pe care cercul apropiat nu le cunoaște. Studiile de specialitate au arătat că multe angajări se produc prin astfel de legături. Aceste legături nu înlocuiesc competența, dar o fac vizibilă.\n\nMobilitatea ocupațională este influențată de aceste canale. Cine are o rețea diversă află mai repede despre posturi, despre cerințele reale ale angajatorului și despre atmosfera de la locul de muncă. Informația informală poate reduce incertitudinea și poate ajuta la pregătirea candidaturii. În schimb, cine depinde exclusiv de anunțuri publice concurează cu un număr mare de candidați și primește mai puțin context. Astfel, rețeaua socială devine un factor de diferențiere în accesul la oportunități. Prin urmare, accesul la informație devine o resursă inegal distribuită.\n\nFuncționarea acestor rețele nu este însă neutră. Ele reproduc inegalități atunci când conectează în principal persoane cu profiluri similare. Cine provine dintr-un mediu cu acces limitat la rețele profesionale rămâne mai puțin vizibil pentru angajatori. Recomandările informale pot favoriza și apropiații, ridicând întrebări despre echitate. De aceea, canalele formale rămân necesare, chiar dacă sunt mai lente. Literatura de specialitate subliniază că transparența și criteriile clare completează, fără a elimina, rolul rețelelor. Politicile de ocupare pot completa aceste rețele prin servicii publice de consiliere.\n\nÎn practică, cele două canale se combină. O persoană poate afla despre un post prin intermediul unei cunoștințe, dar apoi aplică prin procedura oficială. Rețelele informale ajută la orientare, iar instituțiile asigură cadrul de selecție. Înțelegerea acestei complementarități este utilă pentru politicile de ocupare, care pot sprijini rețelele profesionale și consilierea carierei. Rămâne o zonă de incertitudine privind efectele pe termen lung, pentru că datele despre recomandări informale sunt greu de colectat și de comparat. În acest sens, înțelegerea rețelelor ajută la explicarea diferențelor de carieră."
+  }
+}

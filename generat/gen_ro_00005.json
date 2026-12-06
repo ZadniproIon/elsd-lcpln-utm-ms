@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00005",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Ce pot arăta variantele aceluiași text despre transmiterea lui\n- terminologie de integrat firesc: variantă textuală, manuscris, ediție critică\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 456,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Ce pot arăta variantele aceluiași text despre transmiterea lui",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "variantă textuală",
+      "manuscris",
+      "ediție critică"
+    ],
+    "set_nr": 5,
+    "stare": "ok",
+    "raspuns_brut": "Ce pot arăta variantele aceluiași text despre transmiterea lui\n\nUn text vechi ajunge la noi rareori într-o singură formă. De obicei, există mai multe copii, fiecare cu diferențe mici sau mari față de celelalte. Aceste diferențe se numesc variante textuale, iar studierea lor permite reconstituirea drumului parcurs de text de-a lungul timpului. O variantă textuală nu este neapărat o greșeală: poate reflecta o intervenție a copistului, o adaptare locală sau o schimbare intenționată a autorului. Tocmai de aceea, variantele sunt o sursă de informație, nu doar un inconvenient pentru editor. Astfel, fiecare copie este martorul unei etape de circulație.\n\nManuscrisele păstrate oferă indicii despre mediul în care textul a circulat. Felul în care este scrisă o copie, materialul folosit, corecturile de pe margine și chiar greșelile repetate pot arăta cine a lucrat și în ce condiții. Două manuscrise care împărtășesc aceleași erori sugerează o sursă comună, iar un manuscris care corectează sistematic un altul poate indica o intervenție editorială. Compararea atentă a acestor detalii permite filologului să construiască o schemă a transmiterii, chiar dacă originalul lipsește. Uneori, o simplă schimbare de ordine a cuvintelor trădează o intervenție.\n\nEdiția critică este instrumentul prin care aceste informații devin accesibile cititorului modern. Ea nu reproduce pur și simplu un manuscris, ci alege o formă de bază și consemnează în aparatul critic diferențele semnificative. Alegerea textului de bază nu este neutră: editorul poate prefera cel mai vechi manuscris, cel mai complet sau cel mai apropiat de intenția presupusă a autorului. Fiecare opțiune are justificări și limite, iar o ediție bună explică explicit criteriile folosite. Astfel, cititorul poate înțelege nu doar ce spune textul, ci și cât de sigur este fiecare pasaj. Prin urmare, ediția critică este și un argument, nu doar un text.\n\nVariantele pot dezvălui și schimbări de sens care nu se văd într-o lectură cursivă. O conjuncție modificată, un cuvânt înlocuit sau o frază mutată pot schimba accentul unei secțiuni întregi. În textele religioase, juridice sau literare, astfel de detalii au uneori consecințe importante pentru interpretare. Studiile de specialitate arată că editarea unui text vechi este un proces de reconstrucție argumentată, nu o simplă transcriere. Cu cât variantele sunt mai numeroase, cu atât concluziile trebuie formulate mai prudent. Aceste diferențe cer o lectură comparativă atentă.\n\nÎn final, variantele aceluiași text arată că transmiterea este un proces activ, cu pierderi și adaptări. Ele nu oferă o imagine completă, pentru că multe copii s-au pierdut, iar contextul unor intervenții rămâne necunoscut. Totuși, compararea manuscriselor și analiza edițiilor critice permit o înțelegere mai nuanțată a modului în care textele circulă. Literatura de specialitate subliniază că incertitudinea face parte din demers, iar onestitatea editorului constă în a o arăta, nu în a o ascunde sub o aparență de certitudine. În acest sens, filologia contribuie la o istorie mai onestă a textelor."
+  }
+}

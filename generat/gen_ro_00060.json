@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00060",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Sociology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum se formează normele de lucru în echipe multilingve\n- terminologie de integrat firesc: cultură organizațională, normă informală, repertoriu lingvistic\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 426,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Normele de lucru în echipe multilingve",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Sociology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "cultură organizațională",
+      "normă informală",
+      "repertoriu lingvistic"
+    ],
+    "set_nr": 60,
+    "stare": "ok",
+    "raspuns_brut": "Normele de lucru în echipe multilingve\n\nÎn echipele multilingve, colaborarea se desfășoară prin repertorii lingvistice care pot include mai multe limbi, registre și forme de comunicare profesională. Normele de lucru nu sunt întotdeauna stabilite prin regulament; multe apar informal, prin repetarea unor practici privind limba ședințelor, redactarea mesajelor și distribuirea sarcinilor. Aceste convenții devin parte a culturii organizaționale și influențează cine poate participa fără efort disproporționat.\n\nAlegerea unei limbi comune poate simplifica coordonarea, dar nivelul de competență diferă între colegi și între situații. Un angajat poate citi cu ușurință documente tehnice, însă poate ezita să intervină spontan într-o discuție rapidă. Dacă timpul de vorbire și accesul la informații se concentrează la cei mai fluenți, ierarhiile lingvistice se pot suprapune peste cele profesionale. Efectul nu este inevitabil: echipele pot distribui materialele din timp și pot clarifica termenii specializați.\n\nNormele informale se formează prin reacții cotidiene. O glumă explicată tuturor, o ședință rezumată ulterior sau acceptarea întrebărilor de clarificare pot semnala că participarea este încurajată. În schimb, corectarea publică a accentului ori trecerea repetată la o limbă inaccesibilă unor membri poate descuraja intervențiile. Aceste practici comunică statutul limbilor și al vorbitorilor fără să fie consemnate în politica organizației, iar membrii le învață prin observarea consecințelor sociale.\n\nRepertoriul lingvistic al echipei poate fi o resursă pentru explicarea conceptelor și relaționarea cu parteneri diverși. Alternarea limbilor, atunci când participanții o înțeleg, poate facilita nuanțarea sensului, dar poate exclude pe cei care nu cunosc limba folosită în acel moment. Prin urmare, flexibilitatea are nevoie de reguli de accesibilitate: traducerea ideilor esențiale, documentarea deciziilor și stabilirea unui canal comun pentru informația operațională. Astfel de măsuri pot păstra spontaneitatea fără a transforma competența lingvistică într-un criteriu ascuns de influență.\n\nStudiile despre comunicarea organizațională tratează normele drept rezultate ale interacțiunii și ale raporturilor de putere, nu doar ale preferințelor individuale. Evaluarea unei echipe trebuie să urmărească cine vorbește, cine este înțeles și cine contribuie la decizii, nu doar ce limbă este declarată oficială. Situațiile variază după sarcină, componență și istoria grupului, astfel încât o regulă eficientă într-un context poate fi inadecvată în altul. Reflecția periodică asupra practicilor permite ajustarea lor și susține cooperarea profesională. În echipele cu fluctuație de personal, aceste practici trebuie explicate celor nou-veniți, altfel convențiile rămân dependente de cunoaștere tacită. Conducerea poate clarifica așteptările prin reguli privind traducerea documentelor esențiale și prin distribuirea echilibrată a rolurilor de prezentare. Astfel de reguli devin utile când sunt negociate cu membrii echipei și revizuite după observarea efectelor. O normă impusă fără a lua în seamă sarcinile și competențele poate fi aplicată formal, dar poate lăsa neschimbate dificultățile concrete de participare."
+  }
+}

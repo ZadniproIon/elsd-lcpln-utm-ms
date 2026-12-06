@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00086",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Psychology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum contribuie schimbarea reprezentării la rezolvarea unei probleme\n- terminologie de integrat firesc: restructurare, reprezentare mentală, fixare funcțională\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 340,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Schimbarea reprezentării în rezolvarea problemelor",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Psychology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "restructurare",
+      "reprezentare mentală",
+      "fixare funcțională"
+    ],
+    "set_nr": 86,
+    "stare": "ok",
+    "raspuns_brut": "Schimbarea reprezentării în rezolvarea problemelor\n\nRezolvarea unei probleme depinde de felul în care sunt reprezentate datele, scopul și acțiunile disponibile. O reprezentare mentală poate pune în evidență anumite relații și le poate ascunde pe altele, chiar dacă informația rămâne aceeași. Când o abordare repetată nu conduce la rezultat, reorganizarea elementelor poate deschide o cale diferită. Această schimbare nu garantează succesul, dar permite examinarea unor posibilități anterior neglijate. Modul în care problema este formulată influențează atât ipotezele inițiale, cât și criteriile folosite pentru a aprecia progresul.\n\nRestructurarea presupune modificarea relațiilor atribuite elementelor sau a granițelor problemei. Un obiect poate fi privit în raport cu o proprietate fizică relevantă, nu doar cu utilizarea sa obișnuită. În alte situații, o constrângere presupusă este recunoscută ca fiind introdusă de persoană, nu de enunț. Reformularea poate apărea treptat prin încercări și comparații sau poate fi trăită ca o înțelegere bruscă. Experiența subiectivă a descoperirii nu arată singură dacă procesele pregătitoare au fost absente ori doar puțin accesibile conștiinței.\n\nFixarea funcțională descrie dificultatea de a atribui unui obiect o utilizare diferită de cea familiară. Experiența anterioară este utilă deoarece oferă soluții rapide, dar poate limita explorarea în situații noi. O sugestie care atrage atenția asupra proprietăților materialului poate ajuta, după cum o demonstrație prea specifică poate orienta spre o altă soluție rigidă. Efectul depinde de cunoștințele persoanei și de structura sarcinii. Încercările nereușite pot furniza informații utile dacă sunt analizate, însă repetarea lor fără schimbarea ipotezelor poate menține blocajul.\n\nLiteratura de specialitate examinează schimbarea reprezentării prin sarcini diverse și prin compararea strategiilor folosite înainte și după indicii. Rezultatele depind de familiaritatea problemei, de timpul disponibil și de modul în care este definită reușita. O pauză poate permite revenirea cu o perspectivă diferită, dar nu produce automat o soluție. Alternarea reprezentărilor verbale, grafice sau materiale poate evidenția relații noi atunci când aceste forme sunt potrivite pentru problemă. Capacitatea de restructurare se înțelege astfel prin interacțiunea dintre cunoștințele existente, caracteristicile sarcinii și oportunitățile de explorare."
+  }
+}

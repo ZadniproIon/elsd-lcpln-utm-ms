@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00043",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Geography\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum interacționează eroziunea litorală și utilizarea terenurilor de coastă\n- terminologie de integrat firesc: eroziune costieră, dinamică litorală, utilizarea terenurilor\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 562,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Eroziunea litorală și utilizarea terenurilor de coastă",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Geography"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "eroziune costieră",
+      "dinamică litorală",
+      "utilizarea terenurilor"
+    ],
+    "set_nr": 43,
+    "stare": "ok",
+    "raspuns_brut": "Eroziunea litorală și utilizarea terenurilor de coastă\n\nCoasta este un spațiu în care eroziunea și utilizarea terenurilor se influențează reciproc. Valurile, curentele și vântul îndepărtează material din plajă și din falii, în timp ce construcțiile, drumurile și digurile modifică circulația sedimentului. Rezultatul nu este liniar: o intervenție care protejează un segment poate grăbi pierderea altuia. Prin urmare, gestionarea coastei cere o imagine de ansamblu asupra dinamicii litorale, nu doar a terenului construit. Geografia litoralului descrie acest sistem ca pe unul cu memorie, în care fiecare intervenție lasă urme. Coastele cu sediment puțin reacționează mai repede la orice modificare a regimului valurilor. Prin eroziune costieră se înțeleg aceste pierderi de material de-a lungul traseului.\n\nDinamica litorală depinde de energia valurilor, de nivelul mării și de aportul de sedimente. Când un râu este barat în amonte, plajele primesc mai puțin nisip și se subțiază. Când un val puternic lovește malul, se formează scurgeri și alunecări de-a lungul falezei. Aceste procese se petrec pe scări de timp diferite, de la ore în timpul furtunilor, la decenii în cazul schimbărilor de nivel. Măsurătorile anuale de profil permit urmărirea acestor schimbări, dar necesită serii lungi de date. Furtunile de iarnă produc, de regulă, cele mai mari schimbări de profil într-un singur sezon. Studiul de dinamică litorală cere serii lungi de măsurători pe profil.\n\nUtilizarea terenurilor de coastă amplifică sau atenuează aceste procese. Construirea în prima linie împiedică retragerea naturală a plajei și dirijează energia valurilor către zone mai puțin protejate. Zonele turistice cer plaje late, ceea ce determină adesea alimentări cu nisip, o soluție costisitoare și temporară. În paralel, porturile și digurile schimbă curenții litorali, iar efectele lor se propagă pe distanțe mari. Planificarea coastală trebuie să evalueze aceste efecte transfrontaliere ale intervențiilor. Plajele artificiale necesită întreținere la fiecare câțiva ani, cost care rar apare în bugetele inițiale.\n\nMăsurile de protecție au costuri și limite. Digurile și zidurile reduc eroziunea imediată, dar pot accelera pierderea plajei din vecinătate. Reconstituirea plajelor prin adăugare de material readuce spațiu, însă necesită reluare periodică. Alternativele blânde, precum restabilirea dunei și a vegetației, funcționează mai bine pe coaste cu energie redusă. Alegerea depinde de valoarea terenului, de populația expusă și de orizontul de planificare. Evaluările comparate arată că nicio metodă nu este valabilă pe toate tipurile de coastă. Protecția prin zone de plajă administrată limitează accesul, dar nu oprește pierderea de material.\n\nSchimbările climatice adaugă incertitudine prin nivelul mării și prin intensitatea furtunilor. Proiecțiile diferă între modele, iar zonele joase sunt cele mai vulnerabile. În acest context, utilizarea terenurilor devine un factor de risc: cu cât se construiește mai mult în zonele expuse, cu atât costul ajustării este mai mare. O planificare prudentă rezervă spații pentru retragerea naturală și limitează infrastructura nouă în benzi cu risc ridicat. Datele de coastă rămân însă incomplete în multe regiuni, ceea ce limitează predicțiile. Planurile de adaptare includ scenarii diferite, pentru a evita investițiile fixate pe un singur rezultat.\n\nÎn concluzie, eroziunea litorală și utilizarea terenurilor formează un cuplu în care fiecare decizie modifică cealaltă. Dinamica litoralului impune limite fizice, iar investițiile decid ce se pierde și ce se apără. Cele mai bune soluții combină protecția cu adaptarea, ținând cont de incertitudinea proiecțiilor. Literatura de specialitate recomandă gestionarea integrată a coastei, cu monitorizare continuă și cu implicarea comunităților locale. Concluziile rămân locale, fiindcă fiecare traseu de coastă are regimul și valorile sale. Monitorizarea prin satelit completează inspecțiile de teren și acoperă segmente îndepărtate."
+  }
+}

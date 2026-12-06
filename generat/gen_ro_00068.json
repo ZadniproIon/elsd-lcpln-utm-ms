@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00068",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Geography\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Relația dintre utilizarea terenurilor și scurgerea apei într-un bazin hidrografic\n- terminologie de integrat firesc: bazin hidrografic, scurgere de suprafață, infiltrație\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 340,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Utilizarea terenului și scurgerea apei",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Geography"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "bazin hidrografic",
+      "scurgere de suprafață",
+      "infiltrație"
+    ],
+    "set_nr": 68,
+    "stare": "ok",
+    "raspuns_brut": "Utilizarea terenului și scurgerea apei\n\nUn bazin hidrografic este aria din care apa se deplasează către un curs de apă sau un punct comun de evacuare. Modul în care terenurile sunt utilizate influențează ce parte din precipitații se infiltrează, se evaporă ori devine scurgere de suprafață. Suprafețele impermeabile, solurile compactate și modificările vegetației pot schimba viteza și volumul cu care apa ajunge în rețeaua de drenaj.\n\nVegetația interceptează o parte din ploaie și favorizează infiltrarea prin rădăcini și structura solului. În zonele agricole, practicile de cultivare pot menține porozitatea sau, dimpotrivă, pot favoriza compactarea și eroziunea. Terenurile construite generează adesea scurgere mai rapidă prin acoperișuri și drumuri, dar efectul depinde de drenaj, pante și prezența spațiilor permeabile. Relația nu poate fi dedusă numai din categoria de utilizare înscrisă pe hartă.\n\nSchimbarea scurgerii influențează debitele din aval și transportul sedimentelor, nutrienților sau poluanților. Un răspuns hidrologic rapid poate intensifica vârfurile de debit după ploi, în timp ce infiltrarea susține rezervele de apă din sol. Mărimea efectului depinde și de geologie, forma bazinului, precipitații și starea solului înaintea evenimentului. Literatura de specialitate combină observații de teren, date meteorologice și modele, fiecare cu incertitudini proprii.\n\nPlanificarea poate integra menținerea zonelor umede, protejarea solurilor și gestionarea apelor pluviale în proiectarea localităților. Măsurile trebuie adaptate la particularitățile bazinului și evaluate în timp, deoarece intervențiile într-un sector pot transfera efecte în altul. Hărțile de utilizare oferă o bază pentru analiză, nu o predicție completă a debitelor. Înțelegerea legăturii dintre teren și apă cere observarea proceselor la scări diferite, de la parcelă până la întregul bazin hidrografic. În zonele cu soluri saturate, infiltrația poate fi limitată, iar o proporție mai mare din apă se deplasează la suprafață. Pe soluri uscate sau cu structură favorabilă, aceeași cantitate de precipitații poate produce un răspuns diferit. În consecință, hărțile trebuie citite împreună cu măsurători și observații despre sezonalitate. Această analiză oferă autorităților o bază mai solidă pentru a identifica punctele unde scurgerea se poate concentra și pentru a planifica intervenții adecvate. Efectele pot fi urmărite și prin măsurarea debitului în puncte diferite ale rețelei hidrografice."
+  }
+}

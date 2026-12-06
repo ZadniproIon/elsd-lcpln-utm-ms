@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00046",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Funcția metaforelor timpului în proza narativă\n- terminologie de integrat firesc: metaforă, temporalitate, perspectivă narativă\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 580,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Metaforele timpului în proza narativă",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "metaforă",
+      "temporalitate",
+      "perspectivă narativă"
+    ],
+    "set_nr": 46,
+    "stare": "ok",
+    "raspuns_brut": "Metaforele timpului în proza narativă\n\nMetaforele timpului organizează felul în care proza narativă face cititorul să simtă durata. Ele transformă o abstractizare, timpul, în imagini concrete: drumul, râul, anotimpul, ora. Prin aceste imagini, narațiunea dă direcție evenimentelor și sugerează dacă trecutul se îndepărtează sau se apropie. Temporalitatea nu se reduce la ordinea cronologică, ci capătă ton și ritm. Cercetările de stilistică arată că frecvența anumitor metafore variază după gen și perioadă. Analiza lor cere atenție la context, fiindcă aceeași imagine poate avea sensuri diferite. Studiile de receptare arată că cititorii rețin mai ușor evenimentele legate de imagini temporale. În proza modernă, imaginea orei a devenit dominantă față de cea a anotimpului.\n\nMetafora drumului sugerează progresul liniar: personajul înaintează, iar viitorul apare ca destinație. Metafora râului aduce o temporalitate mai puțin controlabilă, în care evenimentele curg și se amestecă. Ciclurile anotimpurilor marchează reveniri, iar imaginea orei introduce urgența. Într-un singur text pot coexistă mai multe scheme, iar conflictele dintre ele produc efecte de sens. Traducerea lor în limbi diferite schimbă parțial aceste asociații, fiindcă imaginile nu se transferă identic. Compararea variantelor traduse arată unde se pierde și unde se păstrează ritmul. Metafora oglinzii introduce o temporalitate statică, în care trecutul rămâne disponibil privirii. Când schemele se contrazic, narațiunea poate sugera dezorientarea personajului.\n\nPerspectiva narativă decide ce metafore ajung la cititor. Un narator omniscient poate descrie timpul ca pe o forță; un narator limitat la un personaj îl trăiește prin așteptări și amânări. Focalizarea strânsă produce temporalitatea subiectivă, în care o zi poate dura pagini întregi, iar o perioadă poate fi rezumată într-un rând. Astfel, structura propozițiilor participă la construcția timpului, nu doar la descrierea evenimentelor. Cercetările naratologice compară aceste efecte între proza clasică și cea contemporană. Un narator retrospectiv plasează evenimentele deja știute, ceea ce schimbă tensiunea poveștii. Dialogul comprimă timpul, în timp ce descrierea îl dilată. O perspectivă narativă nouă cere alte scheme temporale.\n\nRepetiția și variația marchează temporalitatea. Propozițiile scurte accelerează, cele subordonate încetinesc, iar revenirea unei imagini creează senzația de ciclu. Proza narativă folosește aceste mijloade fără să le numească, însă cititorul percepe diferența. Literatura de specialitate leagă ritmul propozițiilor de percepția duratei, deși rezultatele experimentale rămân dependente de textele alese. Marcajele explicite, precum anii sau anotimpurile, fixează repere în jurul cărora se organizează imaginile. Capitolele scurte marchează sărituri, iar paragrafele lungi sugerează prelungirea unui moment. Marcatorii de sezon apar mai ales în proza rurală.\n\nMetaforele timpului pot și să mascheze asociațiile culturale. Imaginea progresului liniar este asociată modernității, în timp ce ciclurile și repetiția apar în narațiuni tradiționale. Când un autor alege metafora potrivită, el plasează textul într-un registru mai larg. Această alegere influențează cum se citesc evenimentele: ca spre o țintă sau ca reveniri. Interpretarea prudentă evită să deducă o ideologie direct dintr-o singură imagine recurentă. Analiza cantitativă ajută, dar nu înlocuiește lectura contextuală. Istoria literaturii asociază anumite imagini cu curente și epoci, nu doar cu autori. O metaforă nouă apare când cele vechi nu mai explică experiența.\n\nÎn ansamblu, metaforele timpului dau formă simțului temporal din proză. Ele leagă evenimentele, marchează ritmul și orientează așteptările cititorului. Temporalitatea care rezultă este o construcție a limbajului și a perspectivei narative, nu doar o reflectare a faptelor. Studiile comparate confirmă diversitatea schemelor folosite, iar concluziile rămân dependente de corpusul analizat. O lectură atentă urmărește cum se schimbă imaginea dominantă pe parcursul textului și ce consecințe are această schimbare. Traducerile păstrează parțial aceste efecte, iar cititorul le primește în alt registru cultural. Analiza contextuală rămâne necesară pentru orice concluzie despre schimbarea temporalității în proză."
+  }
+}

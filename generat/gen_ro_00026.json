@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00026",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Sociology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum apar inegalitățile de acces la activități extrașcolare\n- terminologie de integrat firesc: stratificare socială, resurse familiale, participare\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 383,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Inegalitățile de acces la activități extrașcolare",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Sociology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "stratificare socială",
+      "resurse familiale",
+      "participare"
+    ],
+    "set_nr": 26,
+    "stare": "ok",
+    "raspuns_brut": "Inegalitățile de acces la activități extrașcolare\n\nAccesul la activitățile extrașcolare nu se distribuie uniform în rândul copiilor și tinerilor, deși ofertele școlare și comunitare par deschise tuturor. Familiile cu resurse materiale și culturale mai bogate reușesc să înscrie copiii la cursuri, ateliere și competiții, în timp ce alte gospodării amână sau renunță din cauza costurilor directe și a transportului. Astfel, o activitate considerată opțională devine un filtru timpuriu prin care inegalitățile sociale se reînnoiesc de la o generație la alta. Aceasta este o formă de stratificare socială aplicată timpului liber. Studiile de specialitate descriu acest mecanism ca pe un efect al stratificării sociale aplicat spațiului de după ore.\n\nResursele familiale decisive nu se limitează la banii disponibili pentru taxe. Părinții cu program de lucru fix nu pot asigura transportul de la ore, iar cei cu studii mai puține cunosc mai greu criteriile de selecție sau termenele de înscriere. În plus, rețelele informale de recomandare favorizează familiile deja conectate la cadre didactice și la cluburi. Astfel, participarea depinde de combinația dintre venit, timp liber, capital cultural și relații, nu doar de talentul copilului. Cercetările în sociologia educației observă că aceste condiții se acumulează, iar efectele lor se văd mai târziu în opțiunile școlare.\n\nȘcoala și comunitatea pot reduce decalajele prin măsuri simple, dar nu toate localitățile dispun de ele. Transportul organizat, bursele parțiale și programul prelungit cresc șansa de participare pentru copiii din familii cu venituri mici. Când ofertele depind exclusiv de asociațiile private, accesul se subțiază în satele și cartierele periferice. Literatura de specialitate sugerează că rezultatele diferă după modul de finanțare și după felul în care școlile comunică oportunitățile către părinți. Evaluarea acestor politici trebuie să compare participarea înainte și după măsură, ținând cont de condițiile de start ale fiecărei familii.\n\nInegalitățile de acces se observă cel mai bine când se urmărește traseul unui copil, nu doar momentul înscrierii. Un curs plătit abandonat după câteva luni lasă mai puține urme decât o participare constantă de mai mulți ani. Prin urmare, statisticile simple despre numărul de activități pot ascunde diferențe de continuitate și de calitate. O interpretare prudentă leagă participarea de resurse familiale, de contextul local și de relațiile din comunitate, fără să reducă totul la voința individuală a părinților. Datele administrative pot indica unde apar întreruperi, iar interviurile cu familiile ajută la înțelegerea motivelor pentru care participarea încetează."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00045",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philosophy\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Ce obligații apar când o persoană face o promisiune\n- terminologie de integrat firesc: promisiune, obligație morală, încredere\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 432,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Obligațiile care apar dintr-o promisiune",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philosophy"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "promisiune",
+      "obligație morală",
+      "încredere"
+    ],
+    "set_nr": 45,
+    "stare": "ok",
+    "raspuns_brut": "Obligațiile care apar dintr-o promisiune\n\nCând o persoană face o promisiune, apare o obligație morală față de cel care așteaptă îndeplinirea ei. Promisiunea creează un drept de așteptare: cel care primește cuvântul își planifică acțiunile în jurul lui. De aceea, o promisiune nu este doar o previziune despre viitor, ci un angajament asumat. Filosofia morală analizează ce condiții trebuie îndeplinite pentru ca angajamentul să fie valabil. Condițiile obișnuite includ libertatea de a alege, sinceritatea și capacitatea de a îndeplini. Formularea prin care cineva își asumă deschis angajamentul nu este obligatorie, dar îl marchează limpede.\n\nObligația morală nu depinde doar de conținut, ci și de context. O promisiune dată sub presiune sau în necunoștință de cauză poate fi considerată mai slabă. Promisiunile repetate sau cele făcute unor persoane vulnerabile cer o responsabilitate sporită. În plus, promisiunea se poate referi la un lucru pe care promițătorul nu îl poate controla, iar atunci angajamentul se năruie fără vinovăție. Literatura de specialitate distinge între obligații asumate și obligații care rezultă doar din situație. Promisiunile făcute copiilor sau persoanelor aflate sub tutelă cer protecție sporită.\n\nÎncrederea este efectul social al promisiunilor ținute. Când cuvântul dat este respectat, cooperarea devine mai ieftină: oamenii nu verifică fiecare pas. Când promisiunile sunt încălcate, partenerii cer garanții, contracte și monitorizare, iar costul crește. Astfel, o promisiune ratată nu afectează doar relația directă, ci și disponibilitatea de a mai fi crezut în viitor. Capacitatea de a repara greșeala prin explicație și compensare influențează recuperarea încrederii. Încrederea se măsoară mai ușor prin comportament decât prin declarații, iar cercetările folosesc sarcini de cooperare.\n\nExistă și situații în care promisiunea trebuie abandonată. Dacă îndeplinirea ar provoca un rău mai mare sau dacă premisele inițiale s-au schimbat radical, retragerea poate fi justificată. Chiar și atunci, obligația de a anunța și de a compensa rămâne. Alegerea nu este însă ușoară, fiindcă două obligații pot intra în conflict, iar evaluarea depinde de consecințe și de relațiile implicate. Etica aplicată oferă cadre de comparație, dar nu elimină îndoiala în cazuri particulare. Refuzul de a promite ceva imposibil este, el însuși, o formă de respect față de celălalt.\n\nÎn concluzie, o promisiune creează o obligație morală proporțională cu claritatea angajamentului și cu dauna posibilă în cazul neîndeplinirii. Încrederea socială se construiește pe repetiția acestor angajamente respectate. Nu orice promisiune are aceeași greutate, iar evaluarea ei ține de context, de relație și de puterea de a interveni asupra rezultatului. O poziție prudentă cere onestitate la asumare și responsabilitate la retragere. Cercetările în psihologia morală arată că oamenii judecă mai aspru încălcările intenționate. Istoria ideilor morale urmărește cum s-a trecut de la onoarea personală la responsabilitatea argumentată."
+  }
+}

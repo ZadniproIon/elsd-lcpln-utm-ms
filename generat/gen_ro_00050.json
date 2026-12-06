@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00050",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Geography\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum se reprezintă diferențele de densitate a populației pe hărți\n- terminologie de integrat firesc: densitate demografică, hartă coropletă, unitate teritorială\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 396,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Reprezentarea densității populației pe hărți",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Geography"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "densitate demografică",
+      "hartă coropletă",
+      "unitate teritorială"
+    ],
+    "set_nr": 50,
+    "stare": "ok",
+    "raspuns_brut": "Reprezentarea densității populației pe hărți\n\nHarta coropletă este harta pe care valorile se colorează în unități teritoriale, cum ar fi comunele, raioanele sau orașele. Pentru densitatea populației, fiecare unitate primește o nuanță proporțională cu valoarea. Acest tip de hartă face vizibile deosebirile dintre zone, dar depinde de delimitarea aleasă. O schimbare a granițelor unităților poate modifica percepția fără să se schimbe populația. Când unitățile au suprafețe foarte diferite, comparația vizuală devine mai dificilă. Cercetările de cartografie descriu acest efect ca pe o problemă de agregare. Culoarea se alege dintr-o paletă, iar ordinea nuanțelor trebuie să fie logică. Hărțile mici nu permit multe clase, ceea ce limitează detaliul. O hartă coropletă bine făcută are legendă și surse clare.\n\nAlegerea unității teritoriale este decizia centrală. Unitățile mici arată detaliu, dar produc valori instabile în zone slab populate; unitățile mari netezesc diferențele și ascund cartierele cu densitate extremă. Prin urmare, densitatea demografică se raportează mereu la o bază, iar compararea hărților cere aceeași bază. Pentru densitate demografică se alege de obicei unitatea administrativă. Legenda trebuie să indice clar scara și intervalele folosite. Clasificarea valorilor în intervale influențează puternic câte nuanțe distinge cititorul. Întreaga populație împărțită la suprafață dă o medie care poate induce în eroare. Zonele industriale sau de agrement goale scad artificial densitatea calculată. Aceeași unitate teritorială poate ascunde cartiere diferite.\n\nHărțile de densitate se pot construi și pe grilă, fără granițe administrative. Această metodă reduce efectul granițelor, dar cere date la o rezoluție fină, care nu sunt întotdeauna disponibile. O altă soluție este cartograma, care deformează suprafața unităților proporțional cu populația. Fiecare variantă păstrează ceva și renunță la altceva, iar alegerea depinde de mesajul hărții. Publicarea datelor deschise a ușurat comparația între regiuni și recalcularea indicatorilor. Grila păstrează comparația, dar pierde identitatea administrativă a locurilor. Cartogramele sunt utile pentru mesaje simple, dar greu de citit exact.\n\nInterpretarea corectă cere prudență. O nuanță închisă nu înseamnă neapărat aglomerare, ci valoare mare raportată la suprafața unității. Suprafețele urbane mari pot avea densitate medie, iar satele mici pot apărea extreme. Literatura de specialitate recomandă completarea hărții cu valori absolute și cu note despre sursă. Comparațiile între perioade cer aceleași unități și aceeași sursă de date. Utilizatorii neantrenați confundă adesea culoarea cu numărul absolut de locuitori. Legendele clare și notele metodice reduc citirile greșite. Hărțile interactive permit comutarea între metode și afișarea valorilor exacte. Etichetele și notele de subsol completează imaginea, mai ales în publicațiile tipărite."
+  }
+}

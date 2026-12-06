@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00097",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philosophy\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum apare paradoxul vagului în clasificarea obiectelor cotidiene\n- terminologie de integrat firesc: vaguitate, caz-limită, paradoxul grămezii\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 510,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Vaguitatea și clasificarea obiectelor cotidiene",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philosophy"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "vaguitate",
+      "caz-limită",
+      "paradoxul grămezii"
+    ],
+    "set_nr": 97,
+    "stare": "ok",
+    "raspuns_brut": "Vaguitatea și clasificarea obiectelor cotidiene\n\nMulte categorii folosite în viața cotidiană nu au granițe perfect precise. Un obiect poate fi descris drept mare, un grup drept numeros sau o suprafață drept netedă fără ca limbajul obișnuit să stabilească un prag valabil în toate situațiile. Această vaguitate nu face cuvintele inutile: ele permit comunicarea eficientă în contexte unde o precizie suplimentară nu este necesară. Dificultatea apare când trebuie decis dacă un caz apropiat de graniță aparține sau nu categoriei. În astfel de situații, vorbitorii pot avea motive rezonabile să ezite ori să formuleze judecăți diferite.\n\nUn caz-limită este un exemplu pentru care aplicarea unui termen nu pare nici clar corectă, nici clar greșită. O masă poate fi evident mare într-o încăpere mică și obișnuită într-o sală spațioasă. Contextul contribuie la interpretare, dar schimbarea contextului nu rezolvă neapărat toate cazurile. Chiar și atunci când sunt cunoscute dimensiunile exacte ale obiectului, poate rămâne neclar dacă termenul ales se aplică. Imprecizia nu provine întotdeauna din lipsa măsurătorilor, ci poate ține de modul în care funcționează categoria lingvistică.\n\nParadoxul grămezii evidențiază tensiunea dintre judecățile despre cazurile clare și despre schimbările foarte mici. O acumulare suficient de mare de boabe este recunoscută ca grămadă, iar îndepărtarea unui singur bob pare insuficientă pentru a schimba această descriere. Repetarea operației duce însă la o situație în care rămân foarte puține boabe. Dacă fiecare pas ar păstra fără excepție categoria, concluzia ar contrazice judecata despre cazul final. Paradoxul arată dificultatea de a combina toleranța la schimbări mici cu existența unor cazuri evident diferite.\n\nO abordare consideră că există totuși o limită precisă, chiar dacă nu poate fi cunoscută. Alta pune accentul pe posibilitatea mai multor moduri admisibile de a preciza termenul, fără a alege unul singur ca sens obligatoriu. Există și perspective care modifică felul în care sunt tratate valorile de adevăr sau gradele de apartenență. Fiecare soluție trebuie să explice de ce vorbitorii acceptă schimbările mici și de ce disting cazurile clare. Alegerea unei abordări implică presupuneri despre limbaj, cunoaștere și criteriile unei explicații satisfăcătoare.\n\nÎn practică, instituțiile pot introduce praguri pentru a lua decizii consecvente, de exemplu în clasificarea unor obiecte sau în aplicarea unei reguli. Stabilirea unei limite convenționale nu dovedește că termenul obișnuit avea deja acea limită exactă. Pragul poate fi justificat prin scopul procedurii și poate fi revizuit dacă produce efecte nedorite. Totodată, cazurile aflate foarte aproape de limită pot părea tratate diferit în pofida asemănării lor. Această dificultate nu dispare prin măsurare, ci devine o problemă de justificare a regulii alese.\n\nLiteratura de specialitate discută paradoxul atât ca problemă logică, cât și ca problemă privind utilizarea limbajului. Distincția dintre neclaritatea termenului și necunoașterea faptelor este centrală, dar aplicarea ei este disputată. Exemplele cotidiene arată că vaguitatea poate fi compatibilă cu o comunicare reușită și, în același timp, poate crea dificultăți în contexte care cer decizii ferme. Nu rezultă că toate clasificările sunt arbitrare. Rezultă că precizarea scopului, a contextului și a regulilor de aplicare contează pentru evaluarea lor."
+  }
+}

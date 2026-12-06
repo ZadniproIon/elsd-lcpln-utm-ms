@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00085",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Sociology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Ce modele de locuire urmează tinerii după plecarea din casa părintească\n- terminologie de integrat firesc: tranziție la maturitate, autonomie rezidențială, ciclu de viață\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 512,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Locuirea tinerilor după plecarea din casa părintească",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Sociology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "tranziție la maturitate",
+      "autonomie rezidențială",
+      "ciclu de viață"
+    ],
+    "set_nr": 85,
+    "stare": "ok",
+    "raspuns_brut": "Locuirea tinerilor după plecarea din casa părintească\n\nPlecarea din casa părintească este una dintre schimbările asociate cu tranziția la maturitate, dar nu urmează un traseu unic. Tinerii pot închiria o locuință singuri, pot împărți cheltuielile cu alte persoane sau se pot muta împreună cu un partener. Unii revin temporar în gospodăria de origine, iar alții alternează între mai multe locuri în funcție de studii și muncă. Aceste opțiuni reflectă atât preferințe, cât și posibilități materiale și relaționale. Momentul plecării nu indică, de unul singur, gradul de independență economică sau calitatea relațiilor familiale.\n\nAutonomia rezidențială privește capacitatea de a decide unde și cu cine se locuiește, precum și de a organiza viața cotidiană. Ea poate exista în grade diferite: o persoană care locuiește separat poate primi ajutor financiar, în timp ce alta contribuie la cheltuielile familiei fără a se muta. Veniturile, costul locuințelor și condițiile de pe piața muncii influențează opțiunile disponibile. Contractele temporare și veniturile fluctuante pot face dificilă asumarea unor cheltuieli fixe. Accesul la locuințe adecvate depinde și de amplasare, transport și criteriile proprietarilor.\n\nStudiile și ocuparea forței de muncă pot determina mutarea spre alte localități, însă mobilitatea nu produce automat stabilitate. Căminul, locuința închiriată și găzduirea la rude presupun niveluri diferite de cost, intimitate și control asupra spațiului. Împărțirea locuinței poate reduce cheltuielile, dar cere negocierea regulilor privind folosirea camerelor, vizitele și responsabilitățile comune. Posibilitatea schimbării acestor aranjamente depinde de resursele individuale și de relațiile dintre colocatari. Experiența locuirii este modelată astfel atât de condițiile materiale, cât și de interacțiunile zilnice.\n\nFamilia poate oferi sprijin prin bani, găzduire, informații sau participare la îngrijire. Acest ajutor nu are aceeași semnificație în toate gospodăriile și poate coexista cu obligații reciproce. Normele culturale influențează așteptările despre momentul mutării, despre căsătorie și despre responsabilitățile față de părinți. Totuși, interpretarea diferențelor exclusiv prin cultură poate ascunde efectele inegalității economice. Posibilitatea de a alege între mai multe forme de locuire este ea însăși distribuită inegal.\n\nPerspectiva de ciclu de viață urmărește legăturile dintre locuire, educație, muncă și relațiile familiale de-a lungul timpului. Evenimentele din aceste domenii nu au o ordine obligatorie, iar schimbarea unuia poate modifica celelalte opțiuni. O mutare asociată cu un loc de muncă poate preceda formarea unui cuplu sau poate fi urmată de revenirea în locuința părintească. Schimbările economice și condițiile instituționale influențează resursele disponibile pentru fiecare generație. Analiza traseelor permite observarea acestor legături fără a trata un singur model ca normă universală.\n\nLiteratura de specialitate subliniază diversitatea parcursurilor și importanța datelor urmărite în timp. O observație la un singur moment poate confunda o situație temporară cu o alegere stabilă. Cercetările pot combina informații despre venituri și locuințe cu relatări despre motivele și experiențele persoanelor. Interpretarea rămâne dependentă de contextul economic și de accesul la forme diferite de sprijin. Locuirea după plecare este, prin urmare, un proces negociat, în care autonomia se construiește prin resurse și relații, nu prin simpla schimbare a adresei."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00047",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Pharmacology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum se interpretează răspunsul placebo în evaluarea unui medicament\n- terminologie de integrat firesc: placebo, grup de control, efect terapeutic\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 402,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Interpretarea răspunsului placebo în evaluarea unui medicament",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Pharmacology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "placebo",
+      "grup de control",
+      "efect terapeutic"
+    ],
+    "set_nr": 47,
+    "stare": "ok",
+    "raspuns_brut": "Interpretarea răspunsului placebo în evaluarea unui medicament\n\nRăspunsul placebo apare când o persoană resimte o îmbunătățire după administrarea unei substanțe fără efect farmacologic direct. Explicațiile includ așteptările, condiționarea și atenția acordată simptomelor. În evaluarea unui medicament, placebo nu este un artefact de eliminat, ci o referință de comparat. Fără el, nu se poate separa efectul specific al substanței de schimbările care apar oricum. Cercetările descriu placebo ca pe un fenomen contextual, a cărui mărime variază după boală și așteptări. În practică, răspunsul placebo nu explică toate schimbările observate, dar trebuie cantificat. Măsurarea se face prin scale de simptom, comparate înainte și după intervenție. Efectul variază între afecțiuni, fiind mai vizibil în dureri și în oboseală decât în leziuni.\n\nGrupul de control cu placebo permite această separare. Participanții sunt repartizați aleator între tratament și placebo, iar diferența dintre medii dă o estimare a efectului terapeutic. Designul reduce influența diferențelor de start, dar cere eșantioane suficiente și respectarea protocolului. Când separarea este posibilă, nici participanții, nici evaluatorii nu știu ce tratament primesc. Această tehnică, numită dublu-orb, este standardul în studiile pivotale. Repartiția aleatorie se verifică prin caracteristicile de start ale grupurilor. Pierderea din urmărire poate distorsiona estimarea, mai ales în studiile lungi.\n\nInterpretarea rezultatelor cere atenție la dimensiunea efectului placebo. Dacă și grupul placebo se îmbunătățește mult, diferența poate rămâne mică, deși simptomele s-au ameliorat pentru toți. În plus, efectul terapeutic total al tratamentului include și răspunsul placebo, care nu este imaginar. Literatura de specialitate recomandă raportarea ambelor valori: schimbarea din grupul activ și diferența față de control. Studiile observaționale nu pot separa aceste componente, deoarece nu există repartiție aleatorie. Cititorii de articole pot confunda o diferență mică dar constantă cu una mare. Alegerea punctului final influențează cât de vizibil apare efectul. Studiile bune compară activul cu un grup de control identic ca structură.\n\nÎn concluzie, placebo este parte din logica evaluării medicamentelor, nu o eroare de măsurat. Grupul de control cu placebo face vizibilă contribuția specifică a substanței, iar efectul terapeutic se citește ca diferență. Rezultatele depind de boală, de măsurători și de calitatea designului. O prezentare prudentă arată ambele schimbări și evită concluziile care confundă ameliorarea cu eficiența substanței. Comparațiile între studii cer aceleași criterii de includere și aceleași puncte finale. Pacienții și clinicienii interpretează diferit un rezultat aproape semnificativ. Un efect terapeutic real se menține și după oprirea tratamentului. Experiența clinică arată că așteptările pacienților modifică raportarea simptomelor. Un design bine descris permite altor cercetători să repete evaluarea."
+  }
+}

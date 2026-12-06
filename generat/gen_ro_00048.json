@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00048",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Medicine\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Rolul reabilitării funcționale după o perioadă de imobilizare\n- terminologie de integrat firesc: reabilitare, mobilitate funcțională, autonomie\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 459,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Reabilitarea funcțională după o perioadă de imobilizare",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Medicine"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "reabilitare",
+      "mobilitate funcțională",
+      "autonomie"
+    ],
+    "set_nr": 48,
+    "stare": "ok",
+    "raspuns_brut": "Reabilitarea funcțională după o perioadă de imobilizare\n\nReabilitarea funcțională începe în perioada de imobilizare și continuă după reluarea mișcării. Scopul nu este doar refacerea forței, ci revenirea la activitățile cotidiene. Echipa urmărește mobilitatea articulară, echilibrul, rezistența și capacitatea de a efectua gesturi simple. Un program bine plasat în timp scurtează perioada de dependență și reduce riscul complicațiilor. Imobilizarea prelungită produce pierderi musculare și de coordonare, vizibile după câteva săptămâni. Cercetările compară diferite scheme de început, dar răspunsurile variază după vârstă și patologie. Echipa include kinoterapeut, medic de recuperare și, uneori, psiholog. După fracturi și intervenții chirurgicale, reluarea se face sub supraveghere.\n\nReabilitarea pornește de la o evaluare inițială: ce poate persoana să facă, ce doare și ce își dorește să reia. Programul se stabilește apoi prin etape, cu obiective verificabile. Exercițiile sunt gradate, iar progresul se notează periodic. Când obiectivele sunt realiste, cooperarea crește; când sunt prea ambițioase, abandonul devine probabil. Autonomia este un obiectiv în sine, nu doar un rezultat secundar al terapiei. Implicarea familiei în exerciții sporește continuarea programului acasă. Fiecare etapă se încheie cu o verificare a obiectivelor. Jurnalele de exerciții ajută la urmărirea respectării programului acasă.\n\nMobilitatea funcțională se măsoară prin sarcini, nu prin amplitudini izolate. Urcatul scărilor, îmbrăcarea sau gătitul cer coordonare și rezervă de efort. Un genunchi cu amplitudine bună poate totuși bloca urcarea scărilor dacă mușchii nu au rezistență. De aceea, evaluarea include teste funcționale și auto-raportarea pacientului. Scalele valide permit compararea progresului între vizite și între unități. Interpretarea lor cere contextul bolii și al vârstei. Testele funcționale sunt standardizate, dar interpretarea lor ține de boală. Pacienții raportează adesea progres înainte ca măsurile obiective să se schimbe. Prin mobilitate funcțională se înțeleg sarcinile cotidiene, nu amplitudinea.\n\nContinuitatea dintre spital și domiciliu decide adesea rezultatul. Fără instruire și fără echipament minim, programul se oprește la externare. Unii pacienți primesc planul în scris, alții doar indicații verbale, iar reținerea diferă. Coordonarea cu medicul de familie și controalele programate susțin reluarea, mai ales la persoanele cu mai multe afecțiuni. Accesul la servicii de reabilitare rămâne inegal între regiuni, ceea ce limitează rezultatele. Instruirea la externare durează, în practică, câteva minute. Telefonul de urmărire reduce vizitele inutile și depistează problemele timpuriu.\n\nÎn ansamblu, reabilitarea după imobilizare este un proces planificat, care cere evaluare, etape și urmărire. Ea susține autonomia prin exerciții adaptate și prin sprijin social. Rezultatele diferă după durata imobilizării, vârstă și complicații. Literatura de specialitate recomandă programe personalizate și monitorizare, iar evaluarea prudentă urmărește atât măsurile clinice, cât și revenirea la rolurile cotidiene. Studiile recente includ și oboseala și starea psihică printre factorii de prognostic. Programele scurte dau rezultate bune la persoanele active, iar cele lungi, la cele cu multiple afecțiuni. Studiile de cost nu sunt încă concludente pentru toate situațiile. Câștigarea autonomiei depinde și de încrederea persoanei în propria capacitate."
+  }
+}

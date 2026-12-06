@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00067",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / History\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum funcționau societățile de ajutor reciproc înaintea sistemelor moderne de asigurări\n- terminologie de integrat firesc: mutualitate, cotizație, protecție socială\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 510,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Societățile de ajutor reciproc și protecția socială",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "History"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "mutualitate",
+      "cotizație",
+      "protecție socială"
+    ],
+    "set_nr": 67,
+    "stare": "ok",
+    "raspuns_brut": "Societățile de ajutor reciproc și protecția socială\n\nSocietățile de ajutor reciproc au oferit forme organizate de sprijin într-o perioadă în care protecția socială publică era limitată sau distribuită inegal. Membrii contribuiau prin cotizație la un fond comun, din care puteau fi susținuți în caz de boală, accident, deces sau dificultate materială, potrivit regulilor grupului. Aceste asociații combinau solidaritatea cu obligații reciproce și proceduri de administrare, iar funcționarea lor varia în funcție de comunitate și epocă.\n\nMutualitatea presupunea participarea la un sistem în care contribuția fiecăruia susținea riscurile întâmpinate de unii membri. Regulamentele stabileau cuantumul cotizației, condițiile de acordare și responsabilitățile conducerii. Unele societăți limitau sprijinul la anumite categorii profesionale sau locale, ceea ce consolida încrederea internă, dar excludea persoanele din afara grupului. Capacitatea fondului depindea de numărul membrilor, regularitatea plăților și amploarea solicitărilor, astfel că beneficiile nu erau întotdeauna uniforme.\n\nArhivele acestor asociații pot include statute, registre de cotizații, procese-verbale și corespondență. Împreună, ele arată cum erau definite nevoile legitime și cum se lua o decizie de ajutor. Totuși, documentele administrative reflectă mai ales activitatea consemnată, nu neapărat toate formele informale de sprijin. Absența unei cereri din registru nu demonstrează că o persoană nu avea nevoie; ea poate indica neeligibilitate, necunoașterea regulilor sau reticență față de instituție.\n\nAceste organizații funcționau într-un spațiu între inițiativa comunitară, autorități și forme emergente de asigurare. Ele puteau răspunde prompt la nevoi locale, dar resursele lor erau vulnerabile la șomaj, epidemii sau alte șocuri care afectau simultan mulți membri. Încrederea și reputația administratorilor aveau rol practic, iar controlul intern putea include aprobarea cheltuielilor și raportarea periodică. Relațiile dintre membri susțineau cooperarea, însă puteau genera și tensiuni privind contribuțiile și distribuirea sprijinului.\n\nCompararea societăților de ajutor reciproc cu sistemele moderne de asigurări evidențiază atât continuități, cât și diferențe. Principiul împărțirii riscului persistă, dar instituțiile contemporane operează la o scară mai largă și în cadre juridice distincte. Nu este potrivit să fie descrise retrospectiv ca echivalente complete ale sistemelor publice actuale. Literatura istorică le analizează în contextul urbanizării, al organizării profesionale și al schimbărilor în ideea de protecție socială.\n\nIstoria mutualității pune în lumină felul în care comunitățile au formulat obligații, au colectat resurse și au negociat criterii de apartenență. Sursele trebuie interpretate ținând seama de limbajul normativ al epocii și de diferențele dintre statut și practică. Unele societăți au lăsat urme ample, altele apar fragmentar în arhive, ceea ce limitează generalizările. Studiul lor contribuie la înțelegerea formelor istorice de solidaritate fără a presupune că ele au oferit protecție egală tuturor. Societățile puteau organiza și ajutor în natură ori vizite la membrii aflați în dificultate, deși asemenea practici sunt mai greu de urmărit în registrele financiare. Participarea la întruniri și la administrare crea legături care depășeau plata contribuției. În anumite contexte, apartenența oferea recunoaștere și sprijin comunitar, în altele regulile stricte puteau limita accesul celor cu venituri mici. Diversitatea acestor experiențe face importantă examinarea documentelor locale, fără generalizări pentru toate asociațiile. Cotizațiile puteau fi diferențiate după statut ori capacitate, dar asemenea reguli necesitau justificare și administrare consecventă. Ele ilustrează modul în care solidaritatea era organizată prin norme concrete. Aceste diferențe documentare sunt semnificative. comunitare."
+  }
+}

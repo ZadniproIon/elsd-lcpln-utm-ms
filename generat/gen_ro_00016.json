@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00016",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Medicine\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Diferența dintre depistarea precoce într-o populație și stabilirea unui diagnostic individual\n- terminologie de integrat firesc: screening, diagnostic, populație-țintă\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 423,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Depistarea precoce în populație și diagnosticul individual",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Medicine"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "screening",
+      "diagnostic",
+      "populație-țintă"
+    ],
+    "set_nr": 16,
+    "stare": "ok",
+    "raspuns_brut": "Depistarea precoce în populație și diagnosticul individual\n\nDepistarea precoce într-o populație și stabilirea unui diagnostic individual sunt activități diferite, deși ambele urmăresc identificarea unei boli. Screeningul se aplică unor persoane aparent sănătoase, alese după vârstă, sex sau factori de risc, pentru a descoperi o afecțiune înainte de apariția simptomelor. Diagnosticul individual se stabilește la o persoană care prezintă deja semne sau rezultate anormale. Confundarea celor două poate duce la așteptări nerealiste și la decizii clinice pripite. Confuzia dintre ele poate genera așteptări greu de gestionat. De aceea, trecerea de la un test de screening la un diagnostic cere pași bine stabiliți.\n\nPopulația-țintă a unui program de screening este definită prin criterii epidemiologice. Boala trebuie să fie suficient de frecventă, să aibă o fază precoce detectabilă și să existe un tratament care să schimbe evoluția. Testul folosit trebuie să fie acceptabil, repetabil și cu un raport rezonabil între beneficii și riscuri. Un test prea sensibil produce multe rezultate fals pozitive, iar unul prea specific poate rata cazuri. Alegerea pragului de decizie depinde de obiectivul programului și de resursele disponibile. Orice prag are costuri și beneficii care trebuie cântărite explicit.\n\nDiagnosticul individual cere o evaluare completă, nu doar un rezultat de test. Medicul ia în considerare istoricul, examenul clinic, investigațiile imagistice și analizele de laborator. Un rezultat pozitiv la screening este o indicație pentru investigații suplimentare, nu o confirmare automată. Această etapă de verificare este esențială pentru a evita diagnosticarea excesivă și tratamentele inutile. În același timp, întârzierea confirmării poate crea anxietate, ceea ce impune o comunicare clară și un parcurs bine organizat. Această etapă protejează pacientul de intervenții bazate pe un singur rezultat.\n\nBeneficiile screeningului nu sunt întotdeauna evidente la nivel individual. Unele persoane detectate precoce beneficiază clar, în timp ce altele ar fi avut o evoluție favorabilă și fără intervenție. De asemenea, supradiagnosticul poate duce la tratamente cu efecte secundare pentru afecțiuni care nu ar fi cauzat probleme. Studiile de specialitate subliniază că evaluarea unui program trebuie să urmărească mortalitatea, calitatea vieții și echitatea accesului, nu doar numărul de cazuri descoperite. Prin urmare, evaluarea trebuie să fie independentă de entuziasmul inițial.\n\nÎn practică, screeningul și diagnosticul se completează. Programele bine organizate au protocoale clare, laboratoare verificate și un sistem de urmărire a rezultatelor. Ele informează participanții despre limitele testului și despre pașii următori. Diagnosticul individual rămâne responsabilitatea clinicianului, care interpretează datele în context. Literatura de specialitate arată că succesul depinde de coordonarea dintre sănătatea publică și serviciile clinice. Fără această coordonare, depistarea precoce poate genera mai multă confuzie decât beneficii. În acest sens, comunicarea dintre program și clinică este esențială."
+  }
+}

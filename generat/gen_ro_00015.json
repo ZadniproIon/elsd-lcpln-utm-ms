@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00015",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Pharmacology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Ce urmărește farmacovigilența după introducerea unui medicament pe piață\n- terminologie de integrat firesc: farmacovigilență, reacție adversă, semnal de siguranță\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 341,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Ce urmărește farmacovigilența după introducerea unui medicament pe piață",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Pharmacology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "farmacovigilență",
+      "reacție adversă",
+      "semnal de siguranță"
+    ],
+    "set_nr": 15,
+    "stare": "ok",
+    "raspuns_brut": "Ce urmărește farmacovigilența după introducerea unui medicament pe piață\n\nFarmacovigilența este activitatea de monitorizare a siguranței medicamentelor după autorizare și după introducerea lor pe piață. Studiile clinice dinaintea aprobării includ un număr limitat de participanți, selectați după criterii stricte. De aceea, efectele rare, cele care apar după utilizare îndelungată sau cele specifice unor grupuri particulare pot rămâne nedetectate. Farmacovigilența completează aceste cunoștințe prin colectarea și analiza informațiilor din practica reală. Ea presupune colaborare între autorități, profesioniști și pacienți. Prin urmare, farmacovigilența este o etapă obligatorie, nu un apendice al autorizării.\n\nO reacție adversă este orice efect nedorit asociat cu utilizarea unui medicament. Ea poate fi ușoară, precum o erupție cutanată, sau gravă, punând viața în pericol. Raportarea reacțiilor adverse de către medici, farmaciști și pacienți constituie o sursă esențială de date. Nu orice raport demonstrează o relație cauzală, dar acumularea mai multor cazuri similare poate indica o problemă. Tocmai de aceea, analiza trebuie să fie atentă și să țină cont de contextul clinic. Datele incomplete limitează interpretarea, dar nu trebuie ignorate. Prudența este necesară mai ales când numărul raportărilor este mic.\n\nUn semnal de siguranță apare atunci când datele sugerează o asociere nouă între un medicament și un eveniment nedorit. Semnalul nu este o dovadă definitivă, ci o ipoteză care cere verificare. Autoritățile pot solicita studii suplimentare, pot modifica prospectul, pot restricționa utilizarea sau, în cazuri grave, pot retrage produsul. Fiecare decizie implică un echilibru între beneficiile demonstrate și riscurile identificate. Incertitudinea rămâne prezentă, mai ales când datele provin din raportări spontane. Prin urmare, fiecare semnal este evaluat în contextul beneficiilor și al alternativelor.\n\nFarmacovigilența nu se limitează la reacțiile adverse. Ea urmărește și erorile de medicație, problemele de calitate, utilizarea în afara indicațiilor și efectele la populații speciale, precum femeile însărcinate sau vârstnicii. Comunicarea cu profesioniștii și cu publicul este parte a procesului, pentru că informarea corectă poate preveni riscuri. Literatura de specialitate subliniază că un sistem de farmacovigilență eficient depinde de raportare, de transparență și de evaluare independentă. Fără aceste elemente, siguranța medicamentelor rămâne incomplet cunoscută. În acest sens, cultura raportării contează la fel de mult ca reglementările."
+  }
+}

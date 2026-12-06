@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00002",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Psychology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Efectul întreruperilor asupra menținerii atenției în sarcini cotidiene\n- terminologie de integrat firesc: atenție susținută, memorie de lucru, comutarea sarcinilor\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 416,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Efectul întreruperilor asupra atenției susținute în sarcinile cotidiene",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Psychology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "atenție susținută",
+      "memorie de lucru",
+      "comutarea sarcinilor"
+    ],
+    "set_nr": 2,
+    "stare": "ok",
+    "raspuns_brut": "Efectul întreruperilor asupra atenției susținute în sarcinile cotidiene\n\nÎntreruperile sunt o prezență constantă în activitatea de zi cu zi, de la notificările telefonului până la întrebările colegilor. Atunci când o persoană este nevoită să întrerupă o sarcină, atenția susținută se fragmentează, iar revenirea la firul inițial cere timp și efort. Efectul nu se limitează la secundele pierdute: memoria de lucru trebuie să păstreze informația despre locul unde s-a oprit activitatea, în timp ce mintea se ocupă de noul stimul. Cu cât întreruperile sunt mai frecvente, cu atât acest cost de reluare devine mai vizibil.\n\nCercetările din psihologia cognitivă descriu atenția susținută ca o resursă limitată, care se consumă atunci când trebuie menținută asupra unui obiect timp îndelungat. O întrerupere nu doar oprește temporar concentrarea, ci poate lăsa în urmă o urmă de incertitudine: persoana nu mai este sigură ce a citit sau ce a scris. Memoria de lucru, responsabilă pentru păstrarea și manipularea informației pe termen scurt, este solicitată suplimentar pentru a reconstrui contextul. De aici apare senzația că sarcina simplă devine obositoare după doar câteva întreruperi.\n\nComutarea sarcinilor adaugă un al doilea nivel de cost. Chiar dacă persoana revine rapid la activitatea inițială, mintea rămâne parțial orientată spre stimulul anterior, fenomen descris uneori ca reziduu atențional. Această tranziție nu este instantanee, iar performanța scade în primele momente după revenire. În plus, comutarea repetată împiedică intrarea în starea de implicare profundă, în care erorile scad și viteza crește. Astfel, sarcinile care par scurte se lungesc, iar calitatea rezultatului poate avea de suferit.\n\nNu toate întreruperile au același efect. Cele care cer un răspuns imediat și implică o decizie consumă mai mult decât un zgomot de fundal ignorat. De asemenea, întreruperile auto-provocate, precum verificarea mesajelor din proprie inițiativă, pot fi la fel de costisitoare, deoarece fragmentează ritmul fără a aduce o urgență reală. Studiile de specialitate sugerează că persoanele își subestimează sistematic timpul necesar pentru a reveni la sarcină. Această subestimare explică de ce planificarea zilei pare rezonabilă dimineața și devine nerealistă spre seară.\n\nReducerea efectelor întreruperilor nu presupune izolarea completă, ci o organizare mai atentă. Blocurile de lucru fără notificări, notarea rapidă a punctului de reluare și gruparea sarcinilor similare pot proteja atenția susținută. La nivel de echipă, regulile clare despre momentele în care se poate interveni contează la fel de mult. Literatura de specialitate atrage atenția că soluțiile trebuie adaptate contextului: ceea ce funcționează într-un birou liniștit poate fi inaplicabil într-un mediu cu contact direct cu publicul. Evaluarea atentă a acestor condiții rămâne esențială pentru a înțelege când întreruperea devine o povară reală."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00049",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / History\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Rolul societăților de lectură în circulația ideilor la începutul secolului al XX-lea\n- terminologie de integrat firesc: societate de lectură, viață asociativă, circulația ideilor\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 577,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Societățile de lectură și circulația ideilor la începutul secolului al XX-lea",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "History"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "societate de lectură",
+      "viață asociativă",
+      "circulația ideilor"
+    ],
+    "set_nr": 49,
+    "stare": "ok",
+    "raspuns_brut": "Societățile de lectură și circulația ideilor la începutul secolului al XX-lea\n\nSocietățile de lectură au fost asociații prin care membrii se întâlneau pentru a citi, comenta și dezbate texte. La începutul secolului al XX-lea, ele au devenit un instrument de răspândire a ideilor în orașe mici și în comunități urbane. Prin citirea comună, un text circulă din mână în mână, iar interpretarea se formează în grup. Viața asociativă oferea astfel un cadru pentru învățare fără școală. Membrii puteau fi profesori, clerici, tineri studenți sau muncitori calificați, după nivelul de instruire. Arhivele asociațiilor păstrează liste, procese-verbale și cataloage de împrumut. Taxele de înscriere erau mici, iar bibliotecile se completau prin donații. Întâlnirile aveau loc săptămânal sau lunar, după posibilitățile membrilor.\n\nMetoda de lucru varia: unul citea, alții ascultau, apoi urma discuția. Unele societăți urmau un program anual, altele alegeau textul după interesul momentului. Lectura cu voce tare prelungea expunerea la text și permitea celor fără carte să participe. Prin urmare, societatea de lectură funcționa ca un mediu de circulație a ideilor, nu doar ca un club de carte. Dezbaterea în grup filtra ideile și le adapta la contextul local. Cronologia întâlnirilor permite urmărirea intereselor succesive ale comunității. Prin comparație, o societate de lectură mică rămânea mai flexibilă. Notițele luate în timpul lecturii circulau apoi între membri. Unele societăți tipăreau propriul buletin cu rezumate ale dezbaterilor.\n\nCirculația ideilor se sprijinea și pe rețele. Membrii împrumutau cărți, trimiteau liste de titluri și scriau recenzii pentru reviste locale. Un eseu citit într-o societate putea fi relatat în alta, iar ideile circulau pe trasee personale. Presa locală relata adesea dezbaterile, ceea ce le dădea vizibilitate dincolo de membri. Istoria culturală reconstruiește aceste trasee din anunțuri, din corespondență și din amintirile participanților. Datele sunt însă incomplete pentru perioadele mai vechi. Colaborarea cu tipografiile locale reducea costul cărților citite. Deplasările membrilor duceau ideile în satele din jur.\n\nRolul lor nu se reduce la divertisment. Într-o epocă în care accesul la universitate era limitat, societățile ofereau un spațiu de dezbatere publică. Temelor politice, morale sau științifice li se dedicate serii de întâlniri, iar literatura de specialitate le consideră elemente ale modernizării culturale. Importanța lor varia însă după regiune, după componența socială și după toleranța autorităților. Unele societăți au fost tolerate, altele au fost desființate din motive politice. Întâlnirile publice atrăgeau și non-membri, ceea ce extindea audiența. Discuțiile despre reforma agrară sau despre școală se regăsesc în procesele-verbale.\n\nFemeile au avut un rol aparte în aceste asociații. Societățile mixte sau exclusiv feminin au creat spații de lectură și de exprimare în care accesul la alte forumuri era redus. Prin organizarea întâlnirilor și a abonamentelor la ziare, ele au contribuit la răspândirea ideilor de reformă. Cercetările recente acordă acestui rol mai multă atenție decât istoriografia mai veche. Membrii alegeau texte cu subiecte practice, de la igienă la drepturile femeii. Bibliotecile lor au precedat adesea bibliotecile comunale. Prin corespondența cu asociațiile din alte orașe, ideile ajungeau mai departe.\n\nÎn concluzie, societățile de lectură au accelerat circulația ideilor prin formate simple: întâlnirea periodică, lectura comună și discuția. Ele au legat viața asociativă de cultura tipărită și au oferit acces la dezbateri unor publicuri largi. Rezultatele lor diferă după context, iar sursele sunt inegale. O evaluare prudentă le tratează ca pe un canal al modernizării, alături de școală, presă și biblioteci. Studiile locale completează imaginea generală, dar nu permit încă generalizări. Memoria orală completează arhivele, dar introduce și nuanțe reconstruite. Istoria lecturii folosește aceste surse pentru a înțelege publicurile orașelor mici. Succesul lor ține de viață asociativă, nu doar de cărți."
+  }
+}

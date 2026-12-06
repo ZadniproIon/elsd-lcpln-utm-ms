@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00092",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / History\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Ce arată petițiile despre litigiile de proprietate după reformele agrare\n- terminologie de integrat firesc: petiție, proprietate funciară, reformă agrară\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 340,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Petițiile și litigiile funciare după reformele agrare",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "History"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "petiție",
+      "proprietate funciară",
+      "reformă agrară"
+    ],
+    "set_nr": 92,
+    "stare": "ok",
+    "raspuns_brut": "Petițiile și litigiile funciare după reformele agrare\n\nPetițiile referitoare la proprietate funciară oferă istoricului acces la revendicările și dificultățile exprimate în urma unei reforme agrare. Autorii lor pot solicita recunoașterea unui drept, corectarea unei delimitări sau examinarea modului în care au fost aplicate noile reguli. O petiție nu este o înregistrare neutră a faptelor, ci un document redactat pentru a convinge o autoritate să acționeze. Alegerea argumentelor depinde de procedurile cunoscute și de ceea ce petiționarul crede că poate fi acceptat. Documentul arată astfel atât o versiune a conflictului, cât și limbajul în care revendicarea este formulată.\n\nReformele pot schimba condițiile de acces la pământ, dar aplicarea lor presupune măsurători, acte și decizii administrative. Neconcordanțele dintre evidențe și folosirea efectivă a terenurilor pot genera dispute. Petițiile pot menționa hotare, moșteniri, drepturi anterioare sau obligații considerate neîndeplinite. Aceste referiri ajută la reconstituirea modului în care oamenii interpretau schimbarea instituțională. Totuși, prezența unui argument într-un document nu dovedește automat validitatea juridică ori exactitatea lui factuală; aceasta trebuie examinată prin alte surse.\n\nDosarele administrative, registrele funciare, hărțile și răspunsurile autorităților pot completa perspectiva petiționarului. Compararea documentelor arată dacă solicitarea a fost înregistrată, cum a fost examinată și ce soluție a fost comunicată. Unele conflicte pot rămâne invizibile din cauza pierderii dosarelor, a dificultății de a depune o cerere sau a soluționării informale. Cine putea scrie, cine avea acces la sprijin și cine cunoștea procedurile influențează corpusul păstrat. Tăcerea arhivei nu poate fi interpretată simplu ca absență a litigiilor.\n\nLiteratura de specialitate tratează petițiile ca surse situate la intersecția dintre experiența locală și instituțiile statului. Studierea formulărilor poate arăta cum sunt invocate dreptatea, posesia sau promisiunile reformei, fără a presupune că toți participanții înțelegeau aceste noțiuni identic. Analiza unui caz capătă profunzime când este legată de cadrul juridic și de condițiile sociale ale locului. Concluziile despre amploarea unui fenomen necesită însă un ansamblu de documente și o evaluare a lacunelor. Petițiile permit astfel examinarea negocierii drepturilor, nu doar a regulilor formulate oficial."
+  }
+}

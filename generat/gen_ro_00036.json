@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00036",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Psychology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum își explică oamenii reușitele și eșecurile personale\n- terminologie de integrat firesc: atribuire cauzală, control perceput, autoevaluare\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 446,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Atribuirea cauzală a reușitelor și eșecurilor",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Psychology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "atribuire cauzală",
+      "control perceput",
+      "autoevaluare"
+    ],
+    "set_nr": 36,
+    "stare": "ok",
+    "raspuns_brut": "Atribuirea cauzală a reușitelor și eșecurilor\n\nOamenii își explică reușitele și eșecurile prin cauze diferite, iar alegerea explicației influențează felul în care se raportează la viitor. Cine atribuie un eșec lipsei de efort își păstrează mai ușor încrederea în schimbare; cine îl atribuie lipsei de capacitate trage concluzii mai durabile despre sine. Atribuirea cauzală nu descrie realitatea obiectivă, ci oferă un cadru prin care persoana își ordonează experiența. Studiile de psihologie socială arată că aceleași evenimente primesc explicații diferite după context și după istoricul persoanei. Interpretarea se formează rapid, înainte ca persoana să verifice toate alternativele. Modelul de atribuire cauzală se învață din reacțiile celorlalți.\n\nControlul perceput se referă la convingerea că acțiunile proprii pot influența rezultatele. Când este ridicat, un eșec este tratat ca un semnal de ajustare; când este scăzut, el confirmă ideea că efortul nu contează. Diferența se vede în persistență: oamenii care se consideră capabili să intervină revin mai repede la sarcină. Totuși, controlul perceput poate fi exagerat, iar atunci eșecul este negat sau atribuit factorilor externi. Cercetările nu sunt de acord asupra pragului peste care încrederea devine nepotrivită situației. Măsurarea lui depinde de formularea întrebărilor și de domeniul în care este aplicată. Un control perceput realist se construiește prin experiențe de reușită.\n\nAutoevaluarea compară rezultatul cu un standard intern. Standardul poate fi coborât după un eșec, pentru a proteja stima de sine, sau ridicat, pentru a justifica amânarea unei noi încercări. În ambele cazuri, persoana ajustează nu doar explicația, ci și așteptările. Literatura de specialitate descrie aceste mecanisme ca pe forme de protecție psihologică, a căror frecvență variază după importanța sarcinii și după sprijinul social disponibil. Efectele lor se văd în alegerea dificultăților următoare și în toleranța față de repetiție.\n\nExplicațiile nu se produc în vid. Apropiții, cadrele didactice și colegii oferă modele de atribuire pe care persoana le preia fără să le examineze mereu. Când un mediu pune accentul pe talent, eșecul devine rapid o dovadă de lipsă de talent. Când accentul cade pe practică, același eșec este citit ca informație despre metode. Aceste cadre culturale explică de ce aceleași rezultate primesc interpretări diferite în comunități distincte. Intervențiile care schimbă explicația, nu doar performanța, dau rezultate mai stabile în unele cercetări.\n\nÎn practică, o explicație utilă combină responsabilitatea cu realismul. Persoana își recunoaște contribuția, ține cont de condițiile de start și formulează un pas următor verificabil. Acest tip de autoevaluare reduce amânarea și păstrează controlul perceput la un nivel adecvat. Nu orice eșec se datorează efortului, iar o analiză prudentă acceptă și factorii independenți de voință. Studiile longitudinale sugerează că persoanele care își revizuiesc explicațiile își mențin mai bine participarea pe termen lung. Concluziile rămân dependente de domeniu și de felul în care sunt măsurate reușitele."
+  }
+}

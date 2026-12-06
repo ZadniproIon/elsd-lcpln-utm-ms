@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00012",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Political Sciences\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum transformă partidele revendicările locale în priorități politice\n- terminologie de integrat firesc: agregarea intereselor, agendă politică, organizație de partid\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 358,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Cum transformă partidele revendicările locale în priorități politice",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Political Sciences"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "agregarea intereselor",
+      "agendă politică",
+      "organizație de partid"
+    ],
+    "set_nr": 12,
+    "stare": "ok",
+    "raspuns_brut": "Cum transformă partidele revendicările locale în priorități politice\n\nRevendicările locale apar adesea ca probleme concrete: o școală deteriorată, un drum impracticabil sau lipsa unui serviciu medical. Partidele politice au rolul de a transforma aceste cereri dispersate în priorități mai largi. Procesul se numește agregarea intereselor și presupune selectarea, combinarea și ierarhizarea cererilor venite din comunități diferite. Nu toate revendicările ajung pe agendă, iar selecția depinde de resurse, de context și de calculele electorale. Astfel, o problemă locală poate deveni o temă națională sau poate rămâne fără ecou. Selecția nu este neutră, chiar dacă pare tehnică. Prin urmare, partidul nu doar reflectă cererile, ci le și transformă în funcție de propriile priorități.\n\nOrganizația de partid joacă un rol central în acest proces. Filialele locale culeg nemulțumirile, le transmit către nivelurile superioare și încearcă să obțină sprijin pentru soluții. Consilierii locali și activiștii funcționează ca intermediari între cetățeni și decidenți. Când organizația este slabă, revendicările se pierd pe drum, iar comunitatea nu se simte reprezentată. Când este puternică, ea poate transforma o cerere izolată într-o poziție coerentă, susținută public. Această funcție de intermediere este esențială, dar greu de evaluat din exterior.\n\nAgenda politică nu este o listă neutră de probleme. Ea reflectă prioritățile celor care au puterea de a decide ce merită atenție. Un partid aflat la guvernare poate promova mai ușor anumite teme, în timp ce un partid de opoziție caută subiecte care să mobilizeze electoratul. De asemenea, presa și rețelele sociale influențează vizibilitatea unei revendicări. O problemă locală poate deveni prioritară dacă reușește să atragă atenția publică, chiar dacă nu este cea mai urgentă din punct de vedere tehnic. Astfel, agenda devine un teren de competiție între probleme și interese.\n\nTransformarea revendicărilor în priorități are limite și riscuri. Partidele pot promite mult în campanie și pot uita angajamentele după alegeri, ceea ce slăbește încrederea. De asemenea, agregarea intereselor poate dilua cererile specifice până când acestea nu mai răspund nevoilor locale. Literatura de specialitate arată că legătura dintre cetățeni și partide depinde de transparența criteriilor și de responsabilitatea pentru rezultate. Fără aceste condiții, revendicările locale rămân un material electoral, nu o bază reală pentru politici publice. În acest sens, responsabilitatea pentru rezultate este testul real al reprezentării."
+  }
+}

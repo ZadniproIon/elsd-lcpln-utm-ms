@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00082",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Medicine\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Rolul anamnezei în structurarea unei consultații\n- terminologie de integrat firesc: anamneză, antecedente medicale, simptom\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 510,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Anamneza în organizarea consultației medicale",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Medicine"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "anamneză",
+      "antecedente medicale",
+      "simptom"
+    ],
+    "set_nr": 82,
+    "stare": "ok",
+    "raspuns_brut": "Anamneza în organizarea consultației medicale\n\nAnamneza este procesul prin care clinicianul obține și organizează informații despre experiența și istoricul persoanei care solicită îngrijire. Ea oferă un punct de plecare pentru înțelegerea motivului consultației și pentru stabilirea întrebărilor relevante. Un simptom este explorat prin caracteristicile sale, evoluție și context, dar și prin efectele asupra activităților cotidiene. Informațiile nu sunt simple date izolate: semnificația lor depinde de relațiile dintre ele și de perspectiva pacientului. O discuție structurată poate orienta examenul clinic fără a reduce consultația la o listă prestabilită de întrebări.\n\nDescrierea problemei actuale include, după caz, debutul, durata, schimbările în timp și factorii care agravează sau ameliorează manifestările. Cronologia poate distinge o problemă recentă de una persistentă sau recurentă. Întrebările deschise permit persoanei să își prezinte preocupările înainte ca discuția să se concentreze asupra unor detalii specifice. Ulterior, clarificările pot preciza sensul unor termeni utilizați diferit de pacient și clinician. De exemplu, descrierea unei senzații în propriile cuvinte poate fi mai informativă decât acceptarea unei etichete insuficient explicate.\n\nAntecedentele medicale, tratamentele și reacțiile cunoscute la medicamente contribuie la interpretarea problemei actuale. Pot fi relevante intervențiile anterioare, afecțiunile familiale și condițiile de viață sau de muncă, în măsura în care au legătură cu întrebarea clinică. Informațiile despre tratamente includ și produsele pe care persoana nu le consideră neapărat medicamente. Importanța fiecărui element diferă după context, iar colectarea detaliată trebuie echilibrată cu timpul disponibil și cu nevoia de a respecta intimitatea. Clarificarea scopului întrebărilor poate facilita o discuție mai deschisă.\n\nAnamneza sprijină formularea și revizuirea ipotezelor, dar nu stabilește întotdeauna singură un diagnostic. Unele manifestări apar în mai multe afecțiuni, iar absența unei informații nu dovedește neapărat absența fenomenului. Examenul clinic și investigațiile sunt alese în raport cu întrebările rămase, beneficiile așteptate și limitele lor. Pe parcurs, datele noi pot impune revenirea asupra istoricului inițial. Un raționament atent evită atât fixarea prematură asupra unei explicații, cât și acumularea de informații fără o legătură cu problema persoanei.\n\nCalitatea informației depinde și de comunicare. Barierele lingvistice, dificultățile senzoriale, stresul sau experiențele anterioare cu serviciile pot influența ceea ce este relatat. Adaptarea limbajului, acordarea timpului pentru răspuns și verificarea înțelegerii pot reduce neînțelegerile. Atunci când este necesar și acceptat, informațiile pot fi completate prin documente sau prin contribuția unei persoane apropiate. Confidențialitatea și acordul pacientului rămân importante pentru stabilirea unei relații de încredere și pentru obținerea unei imagini cât mai complete.\n\nLiteratura de specialitate descrie anamneza ca pe un proces clinic și relațional, în care ascultarea și raționamentul se susțin reciproc. Rezumarea celor înțelese îi oferă pacientului ocazia să corecteze omisiunile și să confirme prioritățile. La final, informațiile relevante pot fi consemnate astfel încât să sprijine continuitatea îngrijirii și evaluarea ulterioară. Structura nu este identică în toate consultațiile: urgența, complexitatea și scopul întâlnirii determină adaptarea ei. Valoarea anamnezei constă în integrarea informațiilor într-o decizie explicată și revizuibilă."
+  }
+}

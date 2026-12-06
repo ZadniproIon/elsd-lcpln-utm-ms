@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00042",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / History\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum se pot reconstitui misiunile diplomatice din corespondența oficială\n- terminologie de integrat firesc: corespondență diplomatică, misiune, protocol\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 434,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Reconstituirea misiunilor diplomatice din corespondența oficială",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "History"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "corespondență diplomatică",
+      "misiune",
+      "protocol"
+    ],
+    "set_nr": 42,
+    "stare": "ok",
+    "raspuns_brut": "Reconstituirea misiunilor diplomatice din corespondența oficială\n\nMisiunile diplomatice lasă în arhivă o corespondență oficială din care se pot reconstitui activități, priorități și relații. Scrisorile de creditare, rapoartele periodice și notele verbale formează un circuit al informației între sediu și reprezentanța din teritoriu. Citite în serie, ele arată ce știa un trimis despre evenimentele locale și ce transmitea mai departe. Prin urmare, arhiva diplomatică este o sursă pentru istoria relațiilor externe și pentru istoria politică internă. Păstrarea documentelor depinde de politica de arhivare a fiecărei cancilerii. Numirile și revocările apar în scrisori separate, care fixează limitele mandatului trimisului. Fondurile de arhivă conțin corespondență diplomatică din perioade diferite.\n\nReconstituirea începe cu stabilirea seriilor documentare. Fiecare misiune folosește tipuri de documente, ștampile și numerotări proprii, iar identificarea lor permite reconstruirea ordinii. Documentele lipsesc adesea, prin urmare cercetătorii folosesc indicii interne: trimiteri la scrisori anterioare, mențiuni de numere de înregistrare sau aluzii la evenimente cunoscute. Metoda de triangulare compară astfel corespondența cu presa vremii și cu documentele din alte fonduri. Comparația între cancelarii reduce riscul interpretării unui singur punct de vedere. Cercetătorii construiesc baze de date cu documente pentru a urmări rețelele de corespondență.\n\nProtocolul oferă regulile prin care se produce și se citește corespondența. Ordinea adresării, formulele de curtoazie, modul de transmitere și nivelul de secretizare indică relația de putere dintre emițător și destinatar. O schimbare de formulă poate marca o răcire a relațiilor, iar un grad mai ridicat de confidențialitate sugerează un subiect sensibil. Prin urmare, forma documentului poartă informație, nu doar conținutul lui. Cercetările de istoria diplomației au dezvoltat ghiduri de citire a acestor convenții. Traducerea documentelor ridică și ea probleme, fiindcă formulările nu au echivalente exacte.\n\nLimitările sursei trebuie spuse clar. Rapoartele sunt selectate, scrise pentru un destinatar și uneori corectate politic. Un trimis poate exagera succesul sau ascunde un eșec, iar absența unei informații nu dovedește ignorarea ei. Contextul intern al cancelariei influențează ce ajunge în raport. Literatura de specialitate recomandă citirea critică, alături de surse produse în afara canalelor oficiale. Corespondența privată a diplomaților completează imaginea, dar nu o înlocuiește. Găurile din arhivă pot fi completate parțial prin corespondența altor state păstrate în străinătate.\n\nÎn ansamblu, corespondența oficială permite reconstruirea misiunilor diplomatice cu un grad rezonabil de precizie. Metoda combină ordonarea documentelor, citirea protocolului și triangularea cu surse independente. Rezultatul rămâne parțial, fiindcă arhivele sunt incomplete și informația, filtrată. O prezentare prudentă separă ceea ce documentele demonstrează de ceea ce sugerează. Studiile bine construite își limitează afirmațiile la ce pot susține sursele păstrate. Arhivarea digitală a extins accesul, dar a introdus și noi probleme de autenticitate. Proiectele de digitalizare extind accesul, dar cer verificarea reproducerilor față de originale."
+  }
+}

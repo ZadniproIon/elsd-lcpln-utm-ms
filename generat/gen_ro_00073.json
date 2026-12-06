@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00073",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Medicine\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum se completează examenul clinic și investigația imagistică\n- terminologie de integrat firesc: examen clinic, imagistică, diagnostic diferențial\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 512,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Examenul clinic și investigația imagistică",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Medicine"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "examen clinic",
+      "imagistică",
+      "diagnostic diferențial"
+    ],
+    "set_nr": 73,
+    "stare": "ok",
+    "raspuns_brut": "Examenul clinic și investigația imagistică\n\nExamenul clinic și investigația imagistică oferă tipuri diferite de informație, care pot fi integrate în evaluarea unei probleme de sănătate. Examenul clinic reunește istoricul relatat, observarea și manevrele fizice, conturând ipoteze despre localizarea și natura simptomelor. Imagistica vizualizează structuri interne prin metode adecvate întrebării clinice. Niciuna dintre surse nu furnizează singură, în toate situațiile, un diagnostic complet.\n\nDiscuția clinică stabilește debutul, evoluția și contextul simptomelor, precum și factorii care le agravează ori le ameliorează. Examinarea fizică poate orienta către un sistem sau o regiune, dar rezultatul depinde de tehnică și de manifestările prezente la momentul consultației. Pe baza acestor date, clinicianul formulează un diagnostic diferențial: un set de explicații posibile, ordonate potrivit probabilității și consecințelor unei omisiuni.\n\nInvestigația imagistică poate testa anumite ipoteze și poate descrie modificări anatomice, însă constatarea unei anomalii nu dovedește automat că aceasta explică simptomele. Unele modificări pot fi incidentale, iar unele boli nu sunt vizibile prin metoda aleasă sau în etapa examinată. Alegerea investigației ține de întrebarea clinică, de beneficiile așteptate și de limitările tehnice. Interpretarea raportului trebuie corelată cu tabloul clinic și cu calitatea imaginilor.\n\nComplementaritatea apare când fiecare sursă răspunde la o parte diferită a problemei. Un semn clinic poate justifica o examinare orientată, iar rezultatul imagistic poate rafina ipotezele și planul de evaluare. Dacă rezultatul nu corespunde simptomelor, clinicienii pot revizui ipotezele, pot solicita o metodă diferită sau pot urmări evoluția. Această revizuire nu indică neapărat că prima evaluare a fost greșită; informația se acumulează gradual și poate rămâne incertă.\n\nComunicarea dintre clinician și specialistul în imagistică ajută la alegerea protocolului și la interpretarea constatărilor relevante. Solicitarea ar trebui să precizeze contextul și întrebarea, în timp ce raportul trebuie să distingă observațiile de concluziile probabile. Literatura de specialitate privind diagnosticul subliniază integrarea dovezilor și conștientizarea erorilor, inclusiv rezultatele fals pozitive sau fals negative. Explicarea limitelor către pacient susține decizii informate și reduce riscul unei certitudini nejustificate.\n\nUtilizarea responsabilă a imagisticii ia în calcul și expunerea, disponibilitatea, costul și posibilitatea ca rezultatul să nu schimbe conduita. Aceste elemente nu anulează valoarea investigației atunci când este indicată, ci susțin alegerea proporțională. Examenul clinic rămâne important și după obținerea imaginilor, deoarece starea persoanei și funcția nu se reduc la reprezentarea unei structuri. Integrarea celor două forme de evaluare permite un diagnostic diferențial mai bine argumentat, cu precizarea incertitudinilor care persistă. Rezultatele pot fi neconcludente atunci când simptomele sunt nespecifice sau când metoda are sensibilitate limitată pentru întrebarea examinată. În asemenea situații, clinicianul explică ce poate și ce nu poate exclude investigația, evitând concluzii absolute dintr-un rezultat normal. Evoluția în timp poate aduce informații noi, iar reevaluarea se face dacă tabloul se schimbă. Decizia de a repeta o examinare sau de a folosi o altă modalitate depinde de beneficiul clinic anticipat și de riscurile asociate. Pacientul poate contribui prin relatarea schimbărilor și prin clarificarea preocupărilor sale, ceea ce susține o interpretare mai apropiată de experiența trăită. Documentarea motivelor pentru alegerea investigației ajută la continuitatea îngrijirii și la evitarea repetării inutile a procedurilor. Nici imaginea, nici examenul nu înlocuiesc dialogul clinic, ci se completează într-un proces de raționament revizuibil."
+  }
+}

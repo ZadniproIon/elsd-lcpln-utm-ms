@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00009",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Geography\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Legătura dintre extinderea zonelor rezidențiale și traseele de navetă\n- terminologie de integrat firesc: suburbanizare, mobilitate, accesibilitate\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 519,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Extinderea zonelor rezidențiale și traseele de navetă",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Geography"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "suburbanizare",
+      "mobilitate",
+      "accesibilitate"
+    ],
+    "set_nr": 9,
+    "stare": "ok",
+    "raspuns_brut": "Extinderea zonelor rezidențiale și traseele de navetă\n\nExtinderea zonelor rezidențiale la periferia orașelor a schimbat felul în care oamenii se deplasează zilnic. Familiile care se mută în afara centrului caută spațiu, liniște și prețuri mai mici, dar continuă să lucreze, să învețe și să folosească serviciile din oraș. Apare astfel o navetă regulată între locuință și locurile de activitate. Acest fenomen, numit suburbanizare, nu este doar o schimbare a hărții, ci o reorganizare a timpului cotidian și a rețelelor de transport. Prin urmare, naveta devine o experiență centrală pentru locuitorii noilor cartiere.\n\nMobilitatea locuitorilor depinde de distanță, de rețeaua de drumuri și de existența transportului public. În lipsa unor legături eficiente, naveta devine lungă și costisitoare, iar accesul la locuri de muncă se reduce. Zonele rezidențiale noi sunt adesea proiectate pentru automobil, cu străzi largi și puține trotuare, ceea ce descurajează mersul pe jos și cu bicicleta. Când transportul public nu acoperă aceste cartiere, dependența de mașină crește, iar diferențele dintre locuitori se adâncesc. Această dependență afectează bugetul familiei și timpul disponibil pentru alte activități.\n\nAccesibilitatea nu se măsoară doar în kilometri. Ea ține de timpul necesar pentru a ajunge la destinație, de frecvența mijloacelor de transport și de confortul călătoriei. O stație aflată la douăzeci de minute de mers pe jos poate fi, în practică, inaccesibilă pentru o persoană vârstnică sau pentru un părinte cu copii mici. De aceea, planificarea traseelor de navetă trebuie să ia în calcul nu doar distanța, ci și condițiile reale ale deplasării. Studiile de specialitate arată că accesibilitatea influențează direct șansele de angajare și calitatea vieții. Prin urmare, planificarea trebuie să pornească de la experiența cotidiană a călătorilor.\n\nSuburbanizarea are și efecte asupra orașului central. Pe măsură ce locuitorii se mută la periferie, cererea pentru servicii se dispersează, iar infrastructura existentă poate deveni insuficientă. Traficul de navetă aglomerează drumurile de acces, iar poluarea și zgomotul se extind. În același timp, centrul poate pierde populație stabilă, ceea ce afectează școlile, magazinele și viața comunitară. Aceste efecte nu sunt uniforme: ele depind de mărimea orașului, de politicile locale și de investițiile în transport. Suprapuse, ele pot accentua segregarea spațială.\n\nPoliticile de transport pot corecta o parte dintre aceste dezechilibre. Extinderea liniilor de autobuz sau de tren, parcările de transfer și tarifele integrate încurajează folosirea transportului public. Investițiile în piste de biciclete și trotuare pot face deplasările scurte mai sigure. Totuși, soluțiile trebuie adaptate contextului: ceea ce funcționează într-o metropolă nu se potrivește neapărat unei localități mici. Literatura de specialitate subliniază importanța coordonării dintre planificarea urbană și cea a transportului. În același timp, investițiile trebuie evaluate după accesibilitatea reală, nu doar după lungimea traseelor.\n\nRelația dintre zonele rezidențiale și traseele de navetă rămâne, așadar, o problemă de echilibru. Dezvoltarea fără transport adecvat creează izolare, iar transportul fără locuințe accesibile nu rezolvă nevoile oamenilor. O abordare integrată ar urmări simultan densitatea, mixitatea funcțiunilor și conectivitatea. Rezultatele exacte depind de comportamente, de venituri și de decizii politice greu de prevăzut. Cu toate acestea, orientarea generală este clară: accesibilitatea trebuie tratată ca o condiție a dezvoltării, nu ca un efect secundar al ei. Prin urmare, deciziile trebuie luate împreună cu locuitorii și cu operatorii de transport."
+  }
+}

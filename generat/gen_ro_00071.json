@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00071",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philosophy\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Ce înseamnă că două copii ale unui fișier sunt același obiect digital\n- terminologie de integrat firesc: identitate, exemplar, tip\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 355,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Identitatea copiilor digitale",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philosophy"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "identitate",
+      "exemplar",
+      "tip"
+    ],
+    "set_nr": 71,
+    "stare": "ok",
+    "raspuns_brut": "Identitatea copiilor digitale\n\nDouă fișiere pot avea același conținut vizibil și totuși să fie păstrate în locuri diferite, cu istorii și metadate distincte. Întrebarea dacă ele sunt același obiect digital depinde de criteriul de identitate folosit. Filosofia distinge adesea între tip, ca structură sau conținut repetabil, și exemplar, ca instanță particulară produsă ori stocată într-un context determinat.\n\nDacă identitatea este definită prin succesiunea exactă de biți, orice modificare, chiar și una greu de observat, poate produce un fișier diferit. Dacă se urmărește conținutul semantic, două formate sau codificări distincte pot exprima același text. Criteriile servesc scopuri diferite: arhivarea cere adesea păstrarea exactă a exemplarului, în timp ce citirea urmărește accesul la conținut. Nu există un singur răspuns potrivit tuturor practicilor.\n\nMetadatele, numele și locul de stocare contribuie la identificarea practică, dar nu sunt neapărat constitutive ale obiectului. Un fișier redenumit poate rămâne același exemplar din perspectiva conținutului, iar două fișiere cu nume identic pot avea conținut diferit. Operațiile de copiere complică distincția, deoarece creează o instanță nouă cu aceleași date la momentul copierii. Istoria transformărilor poate fi relevantă pentru integritate și proveniență.\n\nDezbaterile despre identitatea obiectelor digitale arată că răspunsul este legat de utilizare, reguli tehnice și scopul descrierii. Literatura de specialitate discută persistența, reproducerea și relația dintre structura abstractă și instanțele sale. Într-un sistem de arhivare, identificatorii și verificările de integritate pot stabili dacă un exemplar a fost alterat, dar nu rezolvă singure întrebarea metafizică despre identitate. Clarificarea criteriului permite o comunicare mai precisă despre copii, versiuni și același conținut. În dezvoltarea software, aceste criterii apar practic atunci când se compară o copie de rezervă cu versiunea de lucru. O verificare criptografică poate confirma identitatea secvenței de biți, dar două fișiere cu structură internă diferită pot reda același document pentru utilizator. Sistemele de control al versiunilor păstrează relațiile dintre revizii și permit urmărirea provenienței, fără a presupune că fiecare revizie este același exemplar. Pentru un catalog, identificatorul persistent poate desemna opera, în timp ce identificatorii de fișier urmăresc instanțele stocate. Distincția dintre niveluri este utilă în arhivare, colaborare și stabilirea responsabilității pentru modificări. Ea arată că identitatea digitală se construiește prin criterii explicite legate de scopul înregistrării."
+  }
+}

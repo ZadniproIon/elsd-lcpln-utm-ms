@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00059",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Geography\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum influențează caracteristicile versanților riscul de alunecări de teren\n- terminologie de integrat firesc: pantă, stabilitatea versantului, precipitații\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 342,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Versanții și condițiile alunecărilor de teren",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Geography"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "pantă",
+      "stabilitatea versantului",
+      "precipitații"
+    ],
+    "set_nr": 59,
+    "stare": "ok",
+    "raspuns_brut": "Versanții și condițiile alunecărilor de teren\n\nAlunecările de teren apar când materialul de pe un versant se deplasează sub acțiunea gravitației, iar rezistența lui nu mai echilibrează forțele care îl mobilizează. Riscul depinde de panta terenului, structura geologică, umiditate și intervențiile umane. O pantă accentuată poate favoriza mișcarea, dar nu determină singură producerea unei alunecări; stabilitatea versantului rezultă din interacțiunea mai multor condiții locale.\n\nPrecipitațiile pot crește conținutul de apă al solului și presiunea din pori, reducând frecarea dintre particule. Efectul depinde de durata ploilor, de permeabilitatea straturilor și de capacitatea apei de a se infiltra sau de a se scurge. Alternanța dintre perioade umede și uscate poate influența fisurarea și coeziunea materialelor. De aceea, același episod de precipitații poate avea consecințe diferite pe versanți cu geologie și acoperire vegetală distincte.\n\nTăierea vegetației, excavațiile la baza pantei și încărcarea terenului în partea superioară pot modifica echilibrul. Drumurile și construcțiile schimbă drenajul, iar scurgerile concentrate pot eroda local suprafața. Cartarea acestor intervenții alături de forma reliefului ajută la identificarea sectoarelor vulnerabile, însă evaluarea cere date geotehnice și observații repetate. Literatura de specialitate distinge pericolul fizic de riscul social, care include expunerea oamenilor și a infrastructurii.\n\nMonitorizarea fisurilor, a deformărilor și a izvoarelor poate semnala schimbări, dar interpretarea acestor indicii trebuie raportată la context. Hărțile de susceptibilitate indică zone unde condițiile favorizează alunecările, nu prezic cu certitudine momentul unui eveniment. Măsurile de reducere a riscului pot include gestionarea apei și planificarea utilizării terenului, în funcție de evaluări specializate. O comunicare prudentă evită atât minimalizarea incertitudinii, cât și prezentarea fiecărei pante ca amenințare iminentă. Componentele geologice contează la fel de mult ca geometria pantei: straturile permeabile deasupra unor niveluri impermeabile pot favoriza acumularea apei și deplasarea materialului. Cutremurele sau vibrațiile produse de lucrări pot funcționa ca factori declanșatori acolo unde stabilitatea este deja redusă. Totuși, prezența unui singur factor nu dovedește că o alunecare este inevitabilă. Evaluările combină observații de teren, hărți geologice și informații meteorologice pentru a descrie condițiile și incertitudinea lor. Datele trebuie actualizate când se schimbă drenajul ori când apar noi intervenții asupra terenului. local după ploi abundente."
+  }
+}

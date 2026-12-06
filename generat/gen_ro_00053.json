@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00053",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Political Sciences\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum controlează legislativul activitatea executivului\n- terminologie de integrat firesc: control parlamentar, interpelare, răspundere politică\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 346,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Controlul parlamentar asupra executivului",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Political Sciences"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "control parlamentar",
+      "interpelare",
+      "răspundere politică"
+    ],
+    "set_nr": 53,
+    "stare": "ok",
+    "raspuns_brut": "Controlul parlamentar asupra executivului\n\nÎntr-un sistem reprezentativ, executivul aplică politici și administrează instituții, în timp ce legislativul dispune de instrumente pentru a examina această activitate. Controlul parlamentar leagă deciziile guvernării de dezbaterea publică și de răspunderea politică. El nu înseamnă că parlamentarii conduc operațional administrația, ci că pot cere explicații, verifica angajamente și evalua dacă acțiunile corespund mandatului și cadrului legal.\n\nInterpelarea este unul dintre mijloacele prin care un parlamentar solicită unui membru al executivului să explice o decizie sau o problemă de politică publică. Întrebarea poate scoate la iveală motivele unei măsuri, calendarul implementării și datele pe care se bazează ministerul. Eficiența ei depinde de calitatea răspunsului, de posibilitatea unor întrebări suplimentare și de interesul public acordat discuției. Un răspuns formal, fără informații verificabile, limitează capacitatea de control chiar dacă procedura a fost respectată.\n\nControlul include și examinarea rapoartelor, activitatea comisiilor și dezbaterile asupra bugetului. Aceste mecanisme pot identifica întârzieri ori inconsecvențe, însă presupun acces la informații suficient de detaliate și timp pentru analiză. Răspunderea politică se exprimă prin critică publică, solicitarea unor măsuri corective și, în anumite sisteme, consecințe parlamentare asupra guvernului sau miniștrilor. Intensitatea acestor consecințe variază potrivit constituției, regulilor parlamentare și configurației majorității.\n\nLiteratura despre relațiile dintre puteri subliniază că instrumentele formale nu garantează singure supraveghere substanțială. Capacitatea legislativului depinde de expertiza membrilor și a personalului, de cooperarea instituțională și de posibilitatea opoziției de a obține audieri reale. Un control echilibrat păstrează distincția dintre verificare și administrare, iar concluziile lui trebuie sprijinite pe probe și făcute inteligibile publicului. În funcție de context, aceeași interpelare poate funcționa ca mecanism de informare, confruntare politică sau ambele. Comisiile pot aprofunda domenii tehnice și pot compara explicațiile executivului cu informațiile transmise de alte instituții. Acest proces nu substituie verificarea independentă și nici nu rezolvă automat divergențele dintre majoritate și opoziție. Valoarea sa depinde de accesul efectiv la documente, de timpul disponibil și de publicarea concluziilor într-o formă care permite urmărirea lor. În plus, consecințele politice ale unei constatări țin de normele constituționale și de raportul de forțe din legislativ. O examinare consecventă a acestor aspecte poate face guvernarea mai transparentă."
+  }
+}

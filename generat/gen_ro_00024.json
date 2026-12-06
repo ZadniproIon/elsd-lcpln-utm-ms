@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00024",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / History\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Folosirea fotografiilor de epocă pentru a documenta transformarea spațiului public\n- terminologie de integrat firesc: sursă vizuală, context istoric, urbanizare\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 348,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Fotografiile de epocă și documentarea transformării spațiului public",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "History"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "sursă vizuală",
+      "context istoric",
+      "urbanizare"
+    ],
+    "set_nr": 24,
+    "stare": "ok",
+    "raspuns_brut": "Fotografiile de epocă și documentarea transformării spațiului public\n\nFotografiile de epocă sunt o sursă vizuală valoroasă pentru istoria urbană. Ele surprind clădiri, străzi, piețe și oameni în momente concrete, oferind detalii pe care textele le omit. O imagine poate arăta felul în care era amenajată o piață, ce magazine existau sau cum circulau oamenii. Totuși, fotografia nu este o oglindă neutră a realității. Ea este produsul unor alegeri: cadrul, momentul, unghiul și subiectul ales. Contextul de producere contează. Imaginea surprinde un moment, nu întreaga realitate a epocii. Prin urmare, fotografia este o sursă care cere interpretare.\n\nContextul istoric este esențial pentru interpretarea unei fotografii. Aceeași clădire poate arăta diferit în funcție de anotimp, de evenimentul surprins sau de intenția fotografului. O imagine realizată pentru promovarea unui proiect urban nu are același statut ca una făcută pentru documentare. De asemenea, absența unor elemente poate fi semnificativă: lipsa oamenilor, a vehiculelor sau a reclamei poate indica o anumită oră sau o anumită etapă a lucrărilor. Data exactă ajută la ordonarea evenimentelor. Fotograful alege ce intră în cadru și ce rămâne afară. Un element lipsă poate fi la fel de informativ ca unul prezent.\n\nUrbanizarea lasă urme vizibile în fotografiile de epocă. Compararea imaginilor din perioade diferite arată extinderea străzilor, înlocuirea clădirilor și apariția infrastructurii. Aceste transformări nu sunt doar estetice, ci reflectă decizii economice și politice. O piață transformată în parc sau o stradă lărgită pentru trafic spun ceva despre prioritățile autorităților. Fotografiile ajută la formularea întrebărilor, dar nu oferă singure explicația. Urbanizarea se citește în detalii aparent minore. Prin urmare, compararea seriilor de imagini este mai utilă decât o singură fotografie.\n\nFolosirea surselor vizuale cere prudență metodologică. Data și autorul imaginii trebuie verificate, iar lipsa acestor informații limitează interpretarea. Compararea cu alte surse, precum planuri, presă sau mărturii, sporește încrederea în concluzii. Studiile de specialitate subliniază că fotografia este un document construit, nu o copie fidelă a trecutului. În final, imaginile de epocă pot documenta transformarea spațiului public, cu condiția să fie citite critic și integrate într-un context mai larg. Interpretarea cere răbdare și comparare. În acest sens, sursa vizuală completează documentele scrise, fără a le înlocui."
+  }
+}

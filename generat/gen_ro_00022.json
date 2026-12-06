@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00022",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Ce indică împrumuturile lexicale despre contactul dintre comunități lingvistice\n- terminologie de integrat firesc: împrumut lexical, adaptare fonetică, contact lingvistic\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 345,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Ce indică împrumuturile lexicale despre contactul dintre comunități",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "împrumut lexical",
+      "adaptare fonetică",
+      "contact lingvistic"
+    ],
+    "set_nr": 22,
+    "stare": "ok",
+    "raspuns_brut": "Ce indică împrumuturile lexicale despre contactul dintre comunități\n\nÎmprumutul lexical apare atunci când o limbă preia un cuvânt din alta și îl integrează în propriul sistem. Prezența unor astfel de cuvinte este o urmă a contactului lingvistic dintre comunități. Comerțul, migrația, dominația politică și schimburile culturale favorizează transferul de termeni. Împrumuturile nu sunt simple copii: ele se adaptează la pronunția, la morfologia și la ortografia limbii receptoare. Studiul lor oferă indicii despre cine a interacționat cu cine și în ce domenii. Ele nu spun totul, dar arată direcțiile principale ale contactului. Prin urmare, vocabularul păstrează memoria unor relații altfel uitate.\n\nAdaptarea fonetică arată felul în care cuvântul străin este modelat de sistemul sonor al limbii gazdă. Sunetele inexistente pot fi înlocuite, accentul poate fi mutat, iar grupurile de consoane pot fi simplificate. Aceste modificări nu sunt aleatorii: ele urmează tendințele limbii care preia cuvântul. Uneori, forma adaptată conviețuiește cu forma apropiată de original, iar una dintre ele se specializează. Diferențele de pronunție pot indica și vechimea împrumutului. În alte cazuri, două forme coexistă cu sensuri diferite. Această adaptare arată că limba receptoare are propriile reguli.\n\nContactul lingvistic nu se limitează la vocabular. El poate influența sintaxa, formarea cuvintelor sau expresiile idiomatice. Totuși, lexicul este stratul cel mai vizibil și mai ușor de documentat. Dicționarele și atestările scrise permit urmărirea momentului în care un cuvânt apare și se răspândește. Absența unei atestări timpurii nu dovedește însă că împrumutul nu exista în limbajul vorbit. Interpretarea cere prudență și compararea mai multor surse. Extinderea comparației la mai multe limbi întărește concluziile. Prin urmare, absența dovezilor scrise nu înseamnă absența contactului.\n\nÎmprumuturile pot stârni dezbateri despre puritate și identitate lingvistică. Unii vorbitori le consideră o îmbogățire, alții o amenințare. Din perspectivă științifică, însă, contactul dintre limbi este un fenomen normal, iar împrumutul este o consecință previzibilă. Literatura de specialitate subliniază că valoarea unui cuvânt nu depinde de originea lui, ci de felul în care este folosit. În final, împrumuturile lexicale rămân o sursă prețioasă pentru istoria relațiilor dintre comunități. Interpretarea lor cere prudență și context. În acest sens, împrumuturile pot fi citite ca o istorie a schimburilor."
+  }
+}

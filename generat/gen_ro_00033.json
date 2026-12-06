@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00033",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / History\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Ce pot arăta regulamentele școlare despre educația din secolul al XIX-lea\n- terminologie de integrat firesc: regulament școlar, disciplină, programă\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 446,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Regulamentele școlare și educația din secolul al XIX-lea",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "History"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "regulament școlar",
+      "disciplină",
+      "programă"
+    ],
+    "set_nr": 33,
+    "stare": "ok",
+    "raspuns_brut": "Regulamentele școlare și educația din secolul al XIX-lea\n\nRegulamentele școlare din secolul al XIX-lea sunt documente prin care statele și comunitățile locale ordonau viața din școli. Ele stabileau programă, orar, obligații ale elevilor și ale profesorilor, precum și sancțiunile pentru abateri. Fiind redactate ca acte administrative, ele păstrează mai puțin vocea elevilor și mai mult intenția autorității. Citite atent, oferă însă o imagine concretă despre ce se considera normal în educația epocii. Actele se adresau în egală măsură directorilor, profesorilor și părinților, care aveau obligații distincte. Documentele s-au păstrat în arhivele școlare și în colecțiile locale, cu grad diferit de completitudine.\n\nDisciplina domină paginile acestor regulamente. Textele descriu pedepse corporale, excluderi temporare, notații în condică și pedepse colective, alături de reguli de comportament în clasă și în curte. Frecvența cu care se menționează ordinea sugerează că școala era gândită ca un spațiu de supraveghere, nu doar de învățare. Comparația dintre regiuni arată diferențe, însă direcția generală rămâne aceeași: formarea elevului prin repetiție și control. Regulile de disciplină ocupă, prin urmare, cea mai mare parte a textului. Istoria educației leagă acest registru de proiectele de construire a unui cetățean disciplinat.\n\nPrograma ocupă un loc mai puțin vizibil, dar la fel de semnificativ. Regulamentele enumără materiile, numărul de ore săptămânal și ordinea lecțiilor, uneori cu detalii despre manuale și examene. Se observă o ierarhie clară: limba și religia ocupă primele poziții, iar desenul și muzica apar târziu, ca materii complementare. Istoria comparată a curriculumului pornește de la asemenea liste pentru a urmări ce cunoștințe se considerau esențiale. Varierea programelor între ani și provincii face din aceste surse repere datate, nu unitare.\n\nSursa are limitele ei. Regulamentul descrie ce se dorea, nu neapărat ce se întâmpla efectiv în clase. Abaterile, grevele profesorilor și absenteismul se văd mai bine în alte categorii de documente. Prin urmare, cercetătorii corelează regulamentele cu inspecțiile, cu cataloagele de note și cu memoria orală. Această triangulare reduce riscul de a confunda norma cu practica și de a citi un text normativ ca pe o descriere fidelă. Textele tipărite rămân totuși cea mai sigură bază pentru reconstruirea cadrului instituțional. Un regulament școlar din acea perioadă descrie cadrul, nu practica.\n\nÎn ansamblu, regulamentele școlare arată cum se organizau disciplina și programa în secolul al XIX-lea. Ele relevă așteptările autorităților despre comportament, ritm de lucru și ierarhia materiilor. Valoarea lor crește când sunt citite împreună cu surse care înregistrează efectele lor. Istoria educației folosește acest material pentru a urmări tranziția de la școala confesională la cea de stat, deși concluziile diferă după contextul național și perioadă. Fișele de inspecție completează tabloul, oferind exemple de aplicare și de abatere de la normă. Studiile regionale confirmă tendințe comune, dar și persistențe locale greu de încadrat în tipare generale."
+  }
+}

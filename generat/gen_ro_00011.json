@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00011",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Psychology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Rolul indiciilor de context în reamintirea informațiilor\n- terminologie de integrat firesc: memorie episodică, recuperare, indiciu contextual\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 523,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Rolul indiciilor de context în reamintirea informațiilor",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Psychology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "memorie episodică",
+      "recuperare",
+      "indiciu contextual"
+    ],
+    "set_nr": 11,
+    "stare": "ok",
+    "raspuns_brut": "Rolul indiciilor de context în reamintirea informațiilor\n\nReamintirea unei informații nu este un act pur interior, independent de mediul în care se produce. Memoria episodică păstrează evenimente legate de un timp și un loc, iar accesul la ele depinde adesea de indiciile disponibile. Un miros, o melodie sau un obiect familiar pot declanșa brusc o amintire aparent uitată. Aceste indicii contextuale acționează ca niște chei care deschid o urmă mnestică. Când indiciile lipsesc, informația poate rămâne inaccesibilă, chiar dacă nu a dispărut definitiv. Prin urmare, memoria nu este doar o arhivă, ci și o capacitate de a regăsi.\n\nRecuperarea informației este procesul prin care o urmă de memorie este adusă în starea conștientă. Ea nu copiază pur și simplu o înregistrare, ci reconstruiește amintirea din fragmente. Indiciul contextual ajută la această reconstrucție pentru că readuce în prim-plan elemente ale situației inițiale. De aceea, oamenii își amintesc mai bine materialul învățat în același loc sau în aceeași stare afectivă. Efectul nu este absolut, dar apare cu regularitate în studiile experimentale. Această reconstrucție explică de ce amintirile se schimbă de la o relatare la alta.\n\nMemoria episodică diferă de memoria semantică, care păstrează cunoștințe generale, fără legătură cu un moment anume. Amintirea unei discuții purtate într-o cafenea este episodică, în timp ce cunoașterea faptului că Pământul se rotește este semantică. Indiciile contextuale acționează mai puternic asupra memoriei episodice, pentru că aceasta este legată de circumstanțe concrete. Totuși, granița dintre cele două nu este rigidă: evenimente repetate pot deveni cunoștințe generale, iar cunoștințele generale pot fi asociate cu momente în care au fost învățate. Distincția este utilă, dar nu trebuie absolutizată.\n\nContextul nu înseamnă doar spațiul fizic. El cuprinde starea emoțională, sarcina în curs, limbajul folosit și chiar expectanțele persoanei. Un student care a învățat pentru un examen într-o sală anume poate recupera mai ușor informația dacă examenul are loc în aceeași sală, deși efectul este modest. Mai importantă este potrivirea dintre tipul de indiciu și tipul de informație. Un indiciu semantic ajută la recuperarea unor concepte, iar un indiciu senzorial ajută la recuperarea unor episoade. Prin urmare, indiciile trebuie alese în funcție de informația pe care vor să o readucă.\n\nÎn viața cotidiană, indiciile contextuale pot fi folosite deliberat. Notele plasate în locuri vizibile, rutinele stabile și organizarea materialelor pe categorii reduc efortul de recuperare. Persoanele cu dificultăți de memorie beneficiază de medii previzibile, în care obiectele au locuri fixe. Pe de altă parte, dependența excesivă de un singur context poate îngreuna transferul cunoștințelor în situații noi. Literatura de specialitate subliniază echilibrul dintre sprijinul oferit de indicii și flexibilitatea necesară. În acest sens, mediul poate fi organizat pentru a sprijini memoria fără a o suprasolicita.\n\nRămâne deschisă întrebarea cât de mult pot fi generalizate rezultatele de laborator la viața reală. În experimente, contextul este controlat riguros, în timp ce mediul cotidian este mult mai complex. Efectele indiciilor depind de vârstă, de atenția acordată în momentul învățării și de semnificația personală a informației. Cercetările viitoare ar putea clarifica aceste variații. Deocamdată, concluzia prudentă este că reamintirea este situată, iar contextul merită tratat ca parte a procesului, nu ca un simplu decor. Prin urmare, concluziile trebuie formulate cu prudență și verificate în contexte diferite."
+  }
+}

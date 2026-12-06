@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00007",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Medicine\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum influențează comunicarea dintre servicii continuitatea îngrijirii\n- terminologie de integrat firesc: continuitatea îngrijirii, trimitere, echipă multidisciplinară\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 365,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Comunicarea dintre servicii și continuitatea îngrijirii",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Medicine"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "continuitatea îngrijirii",
+      "trimitere",
+      "echipă multidisciplinară"
+    ],
+    "set_nr": 7,
+    "stare": "ok",
+    "raspuns_brut": "Comunicarea dintre servicii și continuitatea îngrijirii\n\nContinuitatea îngrijirii descrie felul în care un pacient trece de la un serviciu medical la altul fără ca informația și responsabilitatea să se piardă. Ea nu depinde doar de competența fiecărui medic în parte, ci de calitatea comunicării dintre ei. Atunci când o trimitere este însoțită de date clare despre motive, investigații și tratament, medicul care preia cazul poate continua îngrijirea fără repetări inutile. În lipsa acestor informații, pacientul devine purtătorul unei povești pe care fiecare serviciu o reconstituie parțial. Continuitatea depinde de încrederea că informația transmisă este completă și corectă. Prin urmare, comunicarea nu este un accesoriu al actului medical, ci o condiție a continuității lui.\n\nTrimiterea nu este doar un document administrativ, ci un instrument clinic. O trimitere bine redactată precizează întrebarea la care se așteaptă un răspuns, rezultatele relevante și tratamentele deja încercate. Ea ajută specialistul să prioritizeze cazul și să evite investigațiile redundante. În schimb, o trimitere vagă, fără context, consumă timp și poate întârzia decizia. Studiile de specialitate arată că lipsa unui limbaj comun între servicii crește riscul de erori și de întreruperi în traseul pacientului. Un limbaj standardizat reduce ambiguitatea, fără a înlocui judecata clinică.\n\nEchipa multidisciplinară oferă un cadru mai stabil pentru comunicare. Când medicul de familie, specialistul, asistenta și kinetoterapeutul lucrează cu obiective clar împărțite, informația circulă mai ușor și responsabilitățile nu se suprapun. Întâlnirile periodice, dosarele partajate și protocoalele simple pot reduce decalajele dintre servicii. Totuși, colaborarea nu apare automat: ea cere timp, încredere și reguli acceptate de toți. Fără aceste condiții, echipa rămâne o sumă de profesioniști care comunică sporadic. Rolurile trebuie revizuite periodic, mai ales când componența echipei se schimbă.\n\nContinuitatea îngrijirii rămâne o țintă dificilă, mai ales în sistemele cu resurse limitate. Distanțele, listele de așteptare și schimbările frecvente de personal fragilizează legăturile dintre servicii. Literatura de specialitate subliniază că soluțiile tehnice, precum dosarul electronic, ajută, dar nu înlocuiesc comunicarea directă. În final, calitatea traseului pacientului depinde de o combinație de instrumente, cultură profesională și atenție la detalii. Incertitudinea rămâne acolo unde datele lipsesc, iar prudența cere ca fiecare etapă să fie documentată suficient pentru a putea fi reluată. În acest sens, continuitatea este un rezultat al cooperării, nu al unui singur serviciu."
+  }
+}

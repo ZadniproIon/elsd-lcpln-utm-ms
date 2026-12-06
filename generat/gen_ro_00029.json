@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00029",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philosophy\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum se schimbă identitatea personală odată cu pierderea unor amintiri\n- terminologie de integrat firesc: identitate personală, continuitate, memorie autobiografică\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 398,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Identitatea personală și pierderea amintirilor",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philosophy"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "identitate personală",
+      "continuitate",
+      "memorie autobiografică"
+    ],
+    "set_nr": 29,
+    "stare": "ok",
+    "raspuns_brut": "Identitatea personală și pierderea amintirilor\n\nPierderea unor amintiri nu șterge deodată identitatea personală, dar o obligă să se reorganizeze în jurul a ceea ce mai rămâne. Oamenii se recunosc prin continuitatea poveștii pe care o spun despre sine, iar golurile din memorie schimbă legătura dintre evenimente. Când lipsesc episoade din copilărie sau din perioade recente, persoana completează uneori cu informații primite de la alții. Astfel, autobiografia devine o construcție comună, nu un simplu depozit al trecutului. Psihologia identității consideră memoria autobiografică firul care leagă experiențele disparate într-un singur traseu personal. Când memoria se subțiază, persoana își reia mai des povestea pentru a verifica dacă se potrivește.\n\nContinuitatea identitară nu depine de o evidență completă a trecutului. Persoanele își păstrează identitatea și când detalii lipsesc, pentru că se sprijină pe valori, relații și obiceiuri recurente. Amintirile fragmentare pot fi reconciliate cu povestea generală, iar contradicțiile mici sunt adesea tolerate. Problemele apar când golurile ating evenimente considerate definitorii, cum ar fi mutările importante sau pierderea unor relații, fiindcă atunci persoana resimte o ruptură în explicația pe care și-o dă sieși. Cercetările arată că intensitatea acestei tensiuni variază după sprijinul social disponibil. Termenul de identitate personală acoperă și aceste ajustări.\n\nRolul memoriei autobiografice în această situație este ambivalent. Pe de o parte, ea oferă materialul din care se țese povestea personală; pe de alta, poate fi reconstruită după informații externe, fotografii sau mărturii ale rudelor. Reconstrucția nu este neapărat incorectă, dar introduce detalii pe care persoana nu le-a trăit direct. Literatura de specialitate descrie acest proces ca pe o negociare între dovada internă și cea publică, iar concluziile depind de contextul familial și cultural. Familiile care discută deschis trecutul oferă, de regulă, repere mai stabile. Fotografiile pot susține o amintire, dar nu spun singure ce însemna evenimentul pentru persoană.\n\nÎn practică, adaptarea la pierderile de memorie se sprijină pe rutine și pe relații care compensează golurile. Când persoana primește confirmări constante din partea celor apropiați, sentimentul de continuitate se menține mai ușor. Intervențiile care încurajează reconstituirea unor momente cheie, prin fotografii sau obiecte, pot reduce confuzia, deși nu refac evenimentele. O poziție prudentă evită atât negarea schimbării, cât și concluzia că identitatea s-ar reduce la totalitatea amintirilor păstrate. Identitatea rămâne, astfel, un proiect în curs, susținut de sensul pe care persoana îl dă experienței curente. Sprijinul profesionist este util mai ales când confuzia afectează activitățile curente. Golurile de memorie autobiografică se completează parțial cu ajutorul altora."
+  }
+}

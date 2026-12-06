@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00063",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philosophy\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Dacă și în ce sens avem obligații față de generațiile viitoare\n- terminologie de integrat firesc: justiție intergenerațională, responsabilitate, obligație morală\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 413,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Responsabilitatea față de generațiile viitoare",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philosophy"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "justiție intergenerațională",
+      "responsabilitate",
+      "obligație morală"
+    ],
+    "set_nr": 63,
+    "stare": "ok",
+    "raspuns_brut": "Responsabilitatea față de generațiile viitoare\n\nDeciziile luate în prezent pot modifica mediul, instituțiile și resursele de care vor depinde oameni care încă nu s-au născut. Filosofia morală întreabă dacă aceste efecte generează o obligație față de generațiile viitoare și ce formă ar putea avea ea. Problema este dificilă deoarece beneficiarii nu pot participa la deliberare, iar preferințele și numărul lor depind uneori de deciziile actuale.\n\nIdeea de justiție intergenerațională privește modul în care sunt distribuite avantajele, riscurile și posibilitățile de-a lungul timpului. O generație poate folosi resurse neregenerabile sau poate lăsa în urmă datorii și infrastructuri costisitoare, dar poate transmite și cunoaștere, instituții și capacități productive. Evaluarea nu se reduce la păstrarea neschimbată a fiecărui bun. Contează ce condiții permit oamenilor viitori să-și urmărească propriile scopuri, chiar dacă aceste scopuri nu pot fi cunoscute în detaliu.\n\nO justificare a obligației poate porni de la responsabilitatea pentru consecințe previzibile. Dacă o decizie creează riscuri grave și evitabile pentru persoane absente, lipsa unui acord direct nu înlătură automat obligația de a le lua în calcul. Totuși, previzibilitatea este limitată, iar estimările despre efecte îndepărtate includ incertitudine. Măsurile pot fi justificate prin reducerea vulnerabilității și păstrarea unor opțiuni, fără a pretinde că viitorul este cunoscut cu exactitate.\n\nRămâne întrebarea cum se compară bunăstarea oamenilor din perioade diferite. Unele abordări accentuează obligația de a nu impune prejudicii, altele urmăresc instituții echitabile sau conservarea unor resurse esențiale. În orice caz, evaluarea trebuie să evite atât privilegierea automată a prezentului, cât și impunerea unei concepții rigide asupra modului de viață viitor. Reprezentarea intereselor celor care nu pot vorbi poate fi susținută prin proceduri publice, expertiză și justificarea transparentă a riscurilor acceptate.\n\nLiteratura despre responsabilitate și justiție intergenerațională propune argumente concurente, iar concluziile depind de teoria morală și de tipul consecinței examinate. În dezbaterile publice, obligația poate fi tradusă în principii de precauție, planificare pe termen lung sau distribuirea echitabilă a costurilor. Aceste instrumente nu rezolvă toate conflictele dintre nevoile prezente și cele viitoare. Ele oferă însă criterii pentru a cere motive, a face vizibile consecințele și a evita transferul neexaminat al unor riscuri către persoane fără reprezentare politică directă. În plus, unele obligații pot privi menținerea unor instituții capabile să corecteze decizii viitoare, nu conservarea unei stări unice. Această idee pune accent pe transmiterea capacității de adaptare și pe accesul la informație, educație și participare. Totuși, nu orice risc poate fi prevenit, iar resursele disponibile sunt finite. Deliberarea publică devine relevantă pentru stabilirea priorităților și pentru explicarea motivelor care justifică distribuția costurilor între generații."
+  }
+}

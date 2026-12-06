@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00038",
+  "model": "MiMo V2.6 Flash",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philosophy\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum se raportează utilitatea unui obiect la valoarea lui estetică\n- terminologie de integrat firesc: utilitate, valoare estetică, judecată de gust\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 385,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Utilitatea și valoarea estetică a unui obiect",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philosophy"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "utilitate",
+      "valoare estetică",
+      "judecată de gust"
+    ],
+    "set_nr": 38,
+    "stare": "ok",
+    "raspuns_brut": "Utilitatea și valoarea estetică a unui obiect\n\nUtilitatea și valoarea estetică a unui obiect se raportează una la alta fără să se reducă reciproc. Un obiect util își îndeplinește scopul, iar unul estetic provoacă o apreciere independentă de folosință. Obiectele de zi cu zi însă combină adesea ambele trăsături: o cană este folositoare, dar poate fi și plăcută la vedere. Problema apare când cele două evaluări intră în conflict, iar alegerea depinde de contextul utilizării. Filosofia esteticii descrie această tensiune ca pe o chestiune de pondere, nu de ierarhie fixă. Istoria obiectelor arată că ponderea s-a schimbat odată cu tehnologia și cu moda.\n\nCând utilitatea domină, forma urmează funcția, iar detaliile decorative sunt reduse la minimum. Acest criteriu explică succesul obiectelor proiectate pentru eficiență, dar și critica adusă lor pentru sărăcie vizuală. Când esteticul domină, obiectul poate deveni dificil de folosit sau fragil. În practică, proiectanții caută un punct în care ambele cerințe sunt satisfăcute, iar piața decide cât de mult contează fiecare. Evaluările consumatorilor arată că preferințele diferă după contextul de utilizare și după experiența anterioară. Un obiect poate fi, astfel, funcțional fără să fie agreabil și invers. Producătorii de masă optimizează, prin urmare, raportul dintre cost și plăcere.\n\nJudecata de gust intervine atunci când aprecierea nu se poate sprijini pe o regulă explicită. Ea cere o anumită distanță față de folosință imediată: privim un obiect ca să îl judecăm, nu ca să îl folosim. În această pauză, aspectele estetice pot cântări mai mult. Totuși, judecata rămâne negociabilă, fiindcă nu există un criteriu unic prin care două aprecieri să fie comparate direct. Literatura de specialitate leagă această dificultate de lipsa unei măsuri obiective a plăcerii. Discuțiile de critică folosesc adesea exemple împărțite, ceea ce pune în discuție criteriul însuși. Fără judecată de gust, comparația dintre obiecte ar fi doar tehnică.\n\nRelația dintre utilitate și valoare estetică se reconfigurează în timp. Un obiect strict funcțional poate deveni admirat ca formă, iar unul decorativ poate căpăta prestigiu prin eficiență. Muzeul, colecția și moda intervin ca filtre care reetichetează obiectele. Prin urmare, valoarea estetică nu este o proprietate fixă, ci o poziție într-un context cultural. O interpretare prudentă urmărește atât criteriile de folosință, cât și istoria aprecierii, fără să reducă una la cealaltă. Comparațiile între culturi arată că aceleași obiecte primesc evaluări diferite. Eticheta de design bine cotat poate schimba percepția unui obiect obișnuit."
+  }
+}

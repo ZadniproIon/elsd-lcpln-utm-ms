@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00100",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Geography\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: De ce variază etajele de vegetație odată cu altitudinea\n- terminologie de integrat firesc: etajare altitudinală, microclimat, expoziția versantului\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 511,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Etajarea vegetației în raport cu altitudinea",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Geography"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "etajare altitudinală",
+      "microclimat",
+      "expoziția versantului"
+    ],
+    "set_nr": 100,
+    "stare": "ok",
+    "raspuns_brut": "Etajarea vegetației în raport cu altitudinea\n\nVegetația montană se schimbă odată cu altitudinea deoarece condițiile de viață ale plantelor se modifică de-a lungul versanților. Etajarea altitudinală descrie succesiunea unor ansambluri de vegetație asociate acestor schimbări, fără a presupune granițe perfect uniforme. Temperatura, durata perioadei de vegetație, disponibilitatea apei și caracteristicile solului influențează speciile care pot crește într-un loc. La aceeași altitudine, comunitățile pot fi diferite din cauza reliefului și a istoricului utilizării terenurilor. Etajele sunt, prin urmare, modele generale care trebuie interpretate în raport cu condițiile locale.\n\nTemperatura tinde să scadă odată cu creșterea altitudinii, dar ritmul schimbării variază în funcție de vreme și de caracteristicile locului. Sezonul favorabil creșterii plantelor poate deveni mai scurt, iar expunerea la îngheț sau vânt poate crește. Speciile diferă prin toleranța la aceste condiții și prin capacitatea de a-și încheia ciclul de dezvoltare. Precipitațiile și forma în care acestea ajung la sol pot influența disponibilitatea apei. Relația dintre altitudine și vegetație nu este directă în toate cazurile, deoarece mai mulți factori se schimbă împreună.\n\nExpoziția versantului modifică durata și intensitatea radiației solare primite. În funcție de regiune și sezon, versanții orientați diferit pot avea temperaturi, umiditate și durată a stratului de zăpadă diferite. Aceste contraste pot deplasa local limitele comunităților vegetale. În plus, panta și forma reliefului influențează scurgerea apei și acumularea solului. O vale adăpostită și o creastă expusă pot oferi condiții distincte chiar la altitudini apropiate. Descrierea unui etaj trebuie astfel completată cu informații despre configurația terenului.\n\nMicroclimatul desemnează condițiile atmosferice la scară locală, care pot diferi de valorile generale ale regiunii. Umbra, apropierea stâncilor, circulația aerului și menținerea zăpezii pot crea locuri favorabile unor specii în afara intervalului lor obișnuit. Solurile diferă prin adâncime, structură și capacitatea de a reține apă, influențând rădăcinile și disponibilitatea nutrienților. Interacțiunile dintre plante, inclusiv competiția sau protecția oferită de alte specii, pot modifica răspunsul la mediu. Niciun factor izolat nu explică întreaga distribuție observată.\n\nActivitățile umane pot transforma succesiunea vegetației prin pășunat, exploatarea pădurilor sau schimbarea folosirii terenurilor. Limita actuală a pădurii poate reflecta atât condiții climatice, cât și intervenții istorice. Pentru a distinge contribuțiile lor sunt necesare observații repetate și informații despre trecutul peisajului. Schimbarea climei poate modifica condițiile favorabile unor specii, însă deplasarea efectivă depinde și de sol, dispersare și bariere. Predicțiile trebuie formulate cu prudență, deoarece comunitățile nu se mută întotdeauna ca un ansamblu compact.\n\nLiteratura de specialitate combină observații de teren, date climatice și hărți pentru a analiza distribuția vegetației. Compararea versanților și a intervalelor altitudinale ajută la separarea unor influențe, deși multe condiții rămân corelate. Monitorizarea în timp poate arăta schimbări care nu sunt vizibile într-o singură observație. Etajarea oferă un cadru pentru descriere și cercetare, nu o schemă rigidă aplicabilă identic tuturor munților. Înțelegerea ei cere atenție atât la tendințele generale, cât și la variația locală a mediului."
+  }
+}

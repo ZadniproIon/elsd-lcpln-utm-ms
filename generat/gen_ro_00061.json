@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00061",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Psychology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: De ce pierderile și câștigurile echivalente pot fi evaluate diferit\n- terminologie de integrat firesc: aversiune față de pierdere, punct de referință, încadrare\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 512,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Punctul de referință și evaluarea pierderilor",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Psychology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "aversiune față de pierdere",
+      "punct de referință",
+      "încadrare"
+    ],
+    "set_nr": 61,
+    "stare": "ok",
+    "raspuns_brut": "Punctul de referință și evaluarea pierderilor\n\nÎn multe situații de alegere, oamenii reacționează mai puternic la posibilitatea de a pierde un bun decât la șansa de a obține un câștig de aceeași mărime. Această asimetrie este descrisă prin aversiune față de pierdere și apare în cercetări despre judecată și luarea deciziilor. Ea nu implică faptul că orice pierdere este resimțită la fel, ci că evaluarea depinde de felul în care rezultatul este raportat la o situație de referință.\n\nPunctul de referință este nivelul față de care o persoană clasifică un rezultat drept câștig sau pierdere. El poate fi starea curentă, o așteptare sau un rezultat considerat normal. Dacă un venit scade după o perioadă de stabilitate, schimbarea poate fi evaluată altfel decât aceeași sumă pierdută dintr-un câștig neașteptat. Referința se poate modifica odată cu experiența și comparațiile sociale, astfel încât preferințele observate nu sunt întotdeauna constante în timp.\n\nÎncadrarea descrie modul în care sunt prezentate opțiunile. O alegere formulată în termeni de păstrare a unei sume poate provoca o reacție diferită de una formulată ca evitare a unei pierderi, chiar dacă rezultatele posibile sunt echivalente. În experimente, asemenea efecte sugerează că judecata nu depinde doar de valoarea finală, ci și de limbaj, probabilități și atenția acordată unui rezultat. Totuși, diferența de răspuns poate reflecta și neînțelegerea informației ori preferințe pentru risc.\n\nModelele teoretice încearcă să explice de ce variațiile față de referință sunt ponderate diferit și de ce pierderile pot cântări mai mult decât câștigurile. Aceste modele oferă instrumente pentru analizarea comportamentului, dar aplicarea lor la decizii reale cere prudență. O alegere financiară sau medicală include constrângeri, informație incompletă și consecințe care se desfășoară în timp, elemente care nu sunt reproduse integral de o sarcină simplificată.\n\nContextul social și instituțional poate influența punctul de referință. O politică descrisă ca reducere a unui beneficiu existent poate genera altă reacție decât una prezentată ca modificare a unui nivel anticipat, deși impactul material poate fi asemănător. Analiza trebuie să distingă efectul încadrării de distribuția reală a costurilor. De asemenea, diferențele individuale, experiența și gradul de încredere în sursa informației pot schimba răspunsurile, fără ca direcția efectului să fie universală.\n\nLiteratura de specialitate tratează aversiunea față de pierdere ca pe o tendință empirică, nu ca pe o regulă infailibilă despre fiecare persoană și fiecare alegere. Rezultatele depind de metodă, de miza deciziei și de felul în care este construită comparația. Înțelegerea punctului de referință și a încadrării poate explica unele schimbări de preferință, dar nu justifică presupuneri simple despre motivații. O descriere completă examinează atât prezentarea opțiunilor, cât și resursele, riscurile și scopurile relevante pentru cei care decid. O altă dificultate este că oamenii nu compară întotdeauna rezultate izolate, ci pachete de consecințe care se petrec în momente diferite. O pierdere imediată și sigură poate primi o pondere diferită de un câștig viitor, chiar dacă valoarea așteptată este apropiată. În evaluarea unei politici sau a unei oferte, transparența asupra probabilităților și a orizontului temporal poate sprijini comparația. Totuși, simpla prezentare numerică nu garantează că toți participanții înțeleg aceleași implicații. Această variație sugerează să fie analizat și cadrul comparației. Contextul rămâne esențial aici."
+  }
+}

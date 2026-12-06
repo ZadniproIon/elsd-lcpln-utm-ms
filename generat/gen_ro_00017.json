@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00017",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / History\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum completează mărturiile orale documentele administrative despre migrație\n- terminologie de integrat firesc: istorie orală, memorie colectivă, triangulare\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 513,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Cum completează mărturiile orale documentele administrative despre migrație",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "History"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "istorie orală",
+      "memorie colectivă",
+      "triangulare"
+    ],
+    "set_nr": 17,
+    "stare": "ok",
+    "raspuns_brut": "Cum completează mărturiile orale documentele administrative despre migrație\n\nDocumentele administrative descriu migrația prin categorii, cifre și formulare. Ele arată câte persoane au plecat, în ce perioadă și cu ce statut oficial, dar rareori spun cum a fost trăită plecarea. Mărturiile orale completează această imagine prin experiențe personale, amintiri și interpretări. Istoria orală nu înlocuiește arhiva, ci o nuanțează. Ea readuce în prim-plan subiectivitatea celor care au trăit evenimentele, cu limitele și bogăția ei. Totodată, aduce în discuție experiențe pe care statistica le netezește. Prin urmare, istoria orală nu completează doar datele, ci și sensul lor.\n\nMemoria colectivă joacă un rol important în felul în care migrația este povestită. Familia, comunitatea locală și grupurile de emigranți transmit versiuni comune despre motive, dificultăți și reușite. Aceste versiuni pot consolida identitatea grupului, dar pot și simplifica trecutul. Unele episoade sunt repetate până devin aproape formule, în timp ce altele sunt uitate sau evitate. Istoricul care lucrează cu mărturii trebuie să distingă între experiența individuală și narațiunea colectivă care o încadrează. Uneori, tăcerea este la fel de semnificativă ca povestea. Această memorie selectivă este ea însăși un obiect de studiu.\n\nTriangularea este metoda prin care diferite tipuri de surse sunt comparate pentru a întări concluziile. Un document administrativ poate indica o dată oficială de plecare, în timp ce mărturia orală dezvăluie pregătirile și tensiunile dinaintea ei. Când sursele se contrazic, contradicția nu este neapărat o eroare: ea poate arăta diferențe între percepții, interese sau momente ale povestirii. Compararea sistematică ajută la formularea unor interpretări mai prudente și mai nuanțate. Contradicțiile pot fi mai instructive decât acordul. Prin urmare, triangularea nu elimină incertitudinea, ci o face explicită.\n\nInterviul de istorie orală are propriile constrângeri. Memoria se modifică în timp, iar interlocutorul influențează felul în care povestea este spusă. Întrebările pot deschide sau închide anumite teme, iar relația de încredere contează. De asemenea, transcrierea și editarea introduc decizii care pot schimba sensul. Studiile de specialitate recomandă păstrarea înregistrării originale și documentarea contextului intervievării, pentru ca cititorul să poată evalua materialul. Consimțământul și anonimatul trebuie tratate cu grijă. În acest sens, etica cercetării este parte a metodei, nu un adaos.\n\nMărturiile orale aduc în discuție și aspecte pe care documentele le omit. Ele pot arăta costul emoțional al despărțirii, reorganizarea gospodăriei rămase acasă sau felul în care copiii au înțeles plecarea părinților. Aceste detalii nu apar în statistici, dar sunt esențiale pentru o istorie socială completă. În același timp, ele nu pot fi generalizate automat. O singură poveste nu reprezintă o comunitate întreagă, iar selecția martorilor influențează rezultatul. Aceste detalii dau profunzime unei istorii altfel abstracte.\n\nÎn final, valoarea mărturiilor orale depinde de modul în care sunt integrate cu alte surse. Folosite singure, ele pot produce o imagine fragmentară sau prea personală. Folosite alături de documente administrative, ele deschid o perspectivă mai bogată asupra migrației. Istoria orală nu oferă certitudini absolute, dar oferă întrebări mai bune. Literatura de specialitate subliniază că triangularea și reflecția asupra metodei sunt condiții ale unei interpretări responsabile. Rămâne un spațiu de incertitudine, tocmai pentru că trecutul trăit nu poate fi reconstituit complet. Prin urmare, mărturiile trebuie citite alături de contextul lor de producere."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00064",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum se schimbă perspectiva narativă prin discursul indirect liber\n- terminologie de integrat firesc: discurs indirect liber, focalizare, voce narativă\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 512,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Vocea narativă în discursul indirect liber",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "discurs indirect liber",
+      "focalizare",
+      "voce narativă"
+    ],
+    "set_nr": 64,
+    "stare": "ok",
+    "raspuns_brut": "Vocea narativă în discursul indirect liber\n\nDiscursul indirect liber redă gândurile sau vorbirea unui personaj printr-o formă gramaticală asociată narațiunii, fără un verb introductiv și fără marcarea explicită a citatului. Cititorul întâlnește astfel o voce care poate aparține simultan naratorului și personajului. Procedeul modifică perspectiva narativă, deoarece distanța dintre relatare și conștiința reprezentată devine mobilă și uneori intenționat ambiguă.\n\nÎntr-o relatare directă, cuvintele personajului sunt de obicei delimitate prin semne grafice și păstrează persoana și timpul propriei enunțări. În vorbirea indirectă, naratorul reformulează conținutul și adaptează pronumele sau timpul verbal. Discursul indirect liber combină indicii ale ambelor forme: narațiunea poate continua la persoana a treia, în timp ce expresiile evaluative, interogațiile sau exclamațiile sugerează limbajul interior al personajului.\n\nFocalizarea descrie perspectiva prin care sunt selectate și limitate informațiile. Când narațiunea se apropie de experiența unui personaj, cititorul poate percepe lumea prin așteptările și vocabularul acestuia, deși gramatical vocea narativă pare să rămână exterioară. Această apropiere nu oferă acces transparent la conștiință. Ea poate păstra ironia, contradicțiile și limitările personajului, iar cititorul trebuie să decidă dacă o afirmație este susținută de narator, de personaj sau de tensiunea dintre ei.\n\nSemnele procedeului diferă între limbi și epoci. Timpul verbal, deixisul și formele de adresare pot indica apartenența unei expresii, însă convențiile nu funcționează identic în fiecare operă. Punctuația poate întări sau slăbi delimitarea vocilor, dar nu reprezintă singura probă. Analiza filologică urmărește grupuri de indicii și relația lor cu scena narativă, evitând clasificarea mecanică a fiecărei fraze fără context.\n\nPrin această tehnică, proza poate trece rapid între relatarea unui eveniment și reacția subiectivă față de el. Ritmul se accelerează când gândurile sunt integrate în fraza narativă, iar schimbarea de voce poate crea apropiere sau distanță critică. Într-o scenă, formularea poate reproduce convingerea personajului, dar contextul mai larg o poate contrazice. Efectul depinde de organizarea textului, de recurența procedeului și de modul în care cititorul identifică sursa evaluărilor.\n\nStudiile de naratologie și stilistică descriu discursul indirect liber ca pe o zonă de interferență între voce și perspectivă, deși terminologia variază. Pentru interpretarea unei opere, identificarea procedeului este un început, nu un rezultat complet. Sunt necesare comparația cu alte moduri de redare a vorbirii și observarea schimbărilor de focalizare de-a lungul textului. În traducere, păstrarea ambiguității poate cere alegeri sintactice și punctuaționale atente. Astfel, analiza arată nu doar cine pare să vorbească, ci și cum textul distribuie responsabilitatea pentru sens. Uneori, o singură propoziție conține indicii concurente: sintaxa o integrează în relatare, dar lexicul păstrează intensitatea unei reacții personale. Cititorul poate interpreta această apropiere ca empatie, ironie sau limitare a cunoașterii naratorului, în funcție de context. Analiza ține seama de ceea ce precedă și urmează pasajului, precum și de felul în care personajul este caracterizat în alte scene. Astfel, incertitudinea privind sursa vocii devine un efect organizat al textului, nu o neclaritate întâmplătoare. În cazul traducerilor, echivalența nu se obține doar prin păstrarea timpului verbal, ci și prin ritm și marcarea discursului interior. Un vocabular colocvial poate apropia vocea de personaj, dar efectul depinde de convențiile prozei analizate. În acest fel, interpretarea se sprijină pe relații textuale, nu pe o etichetă izolată."
+  }
+}

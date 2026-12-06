@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00076",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Sociology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum se construiesc norme de interacțiune în spațiile de lucru partajate\n- terminologie de integrat firesc: muncă flexibilă, normă socială, spațiu de lucru partajat\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 512,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Normele interacțiunii în spațiile de lucru partajate",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Sociology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "muncă flexibilă",
+      "normă socială",
+      "spațiu de lucru partajat"
+    ],
+    "set_nr": 76,
+    "stare": "ok",
+    "raspuns_brut": "Normele interacțiunii în spațiile de lucru partajate\n\nUn spațiu de lucru partajat reunește persoane care pot aparține unor organizații diferite și care nu împart neapărat aceleași sarcini. Apropierea fizică face totuși ca alegerile fiecăreia să influențeze condițiile de muncă ale celorlalte. În acest cadru, muncă flexibilă nu înseamnă absența regulilor, ci posibilitatea de a negocia utilizarea unui loc comun. Normele de interacțiune apar din relația dintre nevoia de concentrare, disponibilitatea pentru schimburi și resursele limitate, precum sălile, mesele sau echipamentele. Ele stabilesc așteptări despre comportament chiar și în lipsa unei autorități ierarhice comune.\n\nO normă socială se poate forma prin repetarea unor soluții considerate acceptabile de participanți. De exemplu, folosirea unei încăperi separate pentru convorbiri indică faptul că liniștea din zona comună este apreciată. Când ceilalți preiau practica și reacționează la încălcarea ei, gestul individual poate deveni așteptare colectivă. Procesul nu este însă automat: aceleași comportamente pot reflecta preferințe personale sau constrângeri temporare. Pentru a identifica o normă, este relevantă și percepția participanților că o anumită conduită este potrivită în contextul respectiv.\n\nAdministratorii pot contribui prin reguli afișate, delimitarea zonelor și organizarea accesului la resurse. Totuși, instrucțiunile formale nu anticipează toate situațiile întâlnite în viața cotidiană a spațiului. Participanții interpretează regulile și stabilesc convenții suplimentare despre rezervări, discuții spontane sau păstrarea obiectelor personale. Un anunț despre durata unei întâlniri poate reduce incertitudinea, dar eficiența lui depinde de posibilitatea reală de a găsi alternative. Amenajarea și conduita se influențează reciproc, deoarece configurația încăperilor face unele practici mai ușoare decât altele.\n\nRelațiile dintre utilizatori influențează felul în care sunt abordate tensiunile. Persoanele care se cunosc își pot formula direct solicitările, în timp ce necunoscuții pot ezita să atragă atenția asupra zgomotului. În același timp, familiaritatea nu garantează echitate: membrii mai vechi sau grupurile numeroase pot defini tacit ceea ce este acceptabil. Consultarea utilizatorilor și explicarea modului de soluționare a reclamațiilor pot face regulile mai previzibile. Pentru persoanele nou-venite, semnalele clare despre practicile obișnuite reduc riscul interpretărilor greșite.\n\nLiteratura de specialitate despre munca flexibilă și organizarea spațiului examinează atât cooperarea spontană, cât și costurile întreruperilor. Un schimb informal poate facilita circulația cunoștințelor, dar nu orice proximitate produce colaborare. Disponibilitatea pentru conversație diferă după profesie, termenul unei sarcini și sensibilitatea informațiilor discutate. De aceea, evaluarea unui spațiu trebuie să distingă între posibilitatea contactului și dorința efectivă de interacțiune. Observațiile de moment sunt utile, însă pot omite comportamentele celor care evită spațiul tocmai din cauza condițiilor existente.\n\nNormele rămân negociabile deoarece componența comunității și activitățile desfășurate se schimbă. O regulă potrivită pentru un grup restrâns poate deveni insuficientă când crește numărul utilizatorilor sau apar alte tipuri de muncă. Revizuirea periodică permite compararea intențiilor cu efectele asupra diferitelor persoane și adaptarea procedurilor. Stabilitatea nu presupune rigiditate, ci existența unor așteptări suficient de clare pentru coordonare și a unor căi prin care acestea pot fi contestate. Astfel, conviețuirea profesională depinde atât de reguli explicite, cât și de ajustările cotidiene dintre participanți."
+  }
+}

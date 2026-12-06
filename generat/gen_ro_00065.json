@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00065",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Pharmacology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Rolul legării de proteinele plasmatice în distribuția medicamentelor\n- terminologie de integrat firesc: proteină plasmatică, fracție liberă, distribuție\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 355,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Legarea de proteinele plasmatice și distribuția",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Pharmacology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "proteină plasmatică",
+      "fracție liberă",
+      "distribuție"
+    ],
+    "set_nr": 65,
+    "stare": "ok",
+    "raspuns_brut": "Legarea de proteinele plasmatice și distribuția\n\nÎn plasmă, unele medicamente se leagă reversibil de proteine, iar altele circulă în fracție liberă. Această asociere influențează distribuția, deoarece moleculele legate nu traversează imediat membranele și nu sunt disponibile în aceeași măsură pentru interacțiunea cu țesuturile sau țintele farmacologice. Raportul dintre forme poate varia odată cu concentrația medicamentului și cu proprietățile substanței.\n\nAlbumina și alte proteine plasmatice pot lega molecule cu caracteristici chimice diferite. Legarea nu este neapărat fixă: medicamentele sau metaboliții pot concura pentru situsuri, iar modificarea concentrației unei proteine poate schimba proporția liberă. Totuși, o creștere tranzitorie a fracției libere nu înseamnă automat o creștere echivalentă și persistentă a efectului, fiindcă distribuția și eliminarea pot răspunde la schimbare.\n\nÎn farmacocinetică, fracția liberă este relevantă pentru interpretarea concentrației măsurate, dar valorile totale și libere răspund unor întrebări diferite. Măsurarea formei totale poate fi suficientă în unele contexte, în timp ce situațiile cu legare modificată pot cere o evaluare mai nuanțată. Semnificația depinde de medicament, de proprietățile sale și de legătura dintre expunere și răspuns. Prin urmare, rezultatele de laborator nu se interpretează izolat de contextul clinic.\n\nLiteratura de specialitate integrează legarea de proteine în analiza distribuției, metabolizării și eliminării. Interacțiunile și variațiile fiziologice pot modifica echilibrul, însă relevanța lor clinică nu este aceeași pentru toate substanțele. Înțelegerea mecanismului explică de ce concentrația plasmatică nu descrie întotdeauna direct cantitatea disponibilă la locul de acțiune. Concluziile trebuie raportate la datele specifice medicamentului, fără extrapolări generale dintr-un singur parametru. Unele medicamente au o legare importantă, în timp ce altele rămân într-o proporție mai mare libere, iar aceste diferențe pot influența volumul aparent de distribuție. La atingerea echilibrului, moleculele se pot desprinde din complex și pot trece în țesuturi, astfel că asocierea este reversibilă, nu o blocare permanentă. Condițiile care schimbă proteinele plasmatice, inclusiv unele stări fiziologice sau patologice, pot modifica raportul dintre forme. Interpretarea clinică ține cont și de cât de repede se restabilește echilibrul după schimbarea concentrației. Nu se poate deduce automat un efect advers numai din procentul de legare, deoarece răspunsul depinde de întregul parcurs farmacologic. Pentru anumite substanțe, monitorizarea concentrației poate fi utilă, dar măsurarea și pragurile de interpretare sunt specifice fiecărui caz."
+  }
+}

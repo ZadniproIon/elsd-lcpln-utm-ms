@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00081",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Pharmacology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum poate funcția renală să influențeze eliminarea medicamentelor\n- terminologie de integrat firesc: eliminare renală, clearance, excreție\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 410,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Funcția renală și eliminarea medicamentelor",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Pharmacology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "eliminare renală",
+      "clearance",
+      "excreție"
+    ],
+    "set_nr": 81,
+    "stare": "ok",
+    "raspuns_brut": "Funcția renală și eliminarea medicamentelor\n\nRinichii participă la îndepărtarea din organism a numeroase medicamente și a produșilor rezultați din transformarea lor. Eliminarea renală depinde de proprietățile substanței și de procesele prin care aceasta trece din sânge în urină. Filtrarea la nivelul glomerulilor privește în principal fracția liberă, în timp ce transportul tubular poate secreta activ anumite substanțe. O parte din cantitatea filtrată sau secretată poate fi reabsorbită. Contribuția relativă a acestor procese diferă între medicamente, astfel încât aceeași modificare a funcției renale nu are întotdeauna același efect asupra tuturor tratamentelor.\n\nClearance-ul renal exprimă volumul de plasmă din care o substanță este îndepărtată prin rinichi într-o unitate de timp. El constituie o măsură convențională a capacității de eliminare, nu volumul de urină produs. Când filtrarea scade, eliminarea substanțelor care depind în mare măsură de acest proces poate încetini. Concentrația lor poate crește dacă administrarea continuă în aceleași condiții. Relația este influențată și de secreție, reabsorbție, legarea de proteine și alte căi de eliminare, motiv pentru care aprecierea trebuie făcută pentru fiecare substanță.\n\nExcreția urinară poate include atât medicamentul nemodificat, cât și metaboliții săi. Unii metaboliți păstrează activitate farmacologică sau pot contribui la reacții nedorite atunci când se acumulează. Reducerea funcției renale poate afecta și echilibrul dintre aceste forme, chiar dacă medicamentul inițial este transformat în principal în alt organ. Proprietățile urinei și interacțiunile la nivelul transportorilor pot modifica, la rândul lor, eliminarea unor substanțe. Importanța clinică a acestor mecanisme variază și nu poate fi dedusă numai din denumirea căii de excreție.\n\nÎn evaluarea tratamentului, profesioniștii utilizează estimări ale funcției renale împreună cu informații despre pacient și despre medicament. În funcție de situație, poate fi necesară modificarea dozei sau a intervalului dintre administrări, precum și monitorizarea efectelor. Estimările sunt însă aproximative și pot fi mai greu de interpretat când funcția renală se schimbă rapid sau când caracteristicile persoanei influențează markerii folosiți. Deciziile depind de indicație, de riscul acumulării și de alternativele disponibile; o valoare izolată nu înlocuiește evaluarea clinică.\n\nLiteratura de specialitate descrie relația dintre farmacocinetică și funcția renală ca pe o interacțiune între procese fiziologice și proprietăți specifice fiecărui medicament. Monitorizarea permite confruntarea așteptărilor cu răspunsul observat și adaptarea îngrijirii când apar modificări. Interpretarea cere prudență mai ales în prezența mai multor afecțiuni sau tratamente concomitente. Prin urmare, funcția renală este un reper important pentru utilizarea medicamentelor, dar efectele sale trebuie analizate în contextul întregului parcurs al substanței în organism."
+  }
+}

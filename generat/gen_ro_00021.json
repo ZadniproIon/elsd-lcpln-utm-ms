@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00021",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Political Sciences\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum schimbă descentralizarea raporturile dintre instituțiile locale și cele centrale\n- terminologie de integrat firesc: descentralizare, autonomie locală, responsabilitate publică\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 412,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Cum schimbă descentralizarea raporturile dintre instituțiile locale și cele centrale",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Political Sciences"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "descentralizare",
+      "autonomie locală",
+      "responsabilitate publică"
+    ],
+    "set_nr": 21,
+    "stare": "ok",
+    "raspuns_brut": "Cum schimbă descentralizarea raporturile dintre instituțiile locale și cele centrale\n\nDescentralizarea presupune transferul de competențe și resurse de la nivelul central către autoritățile locale. Ea nu este doar o reformă administrativă, ci o redefinire a raporturilor de putere. Instituțiile locale câștigă autonomie în decizii, dar și responsabilitate pentru rezultate. În același timp, centrul păstrează instrumente de coordonare, control și finanțare. Echilibrul dintre aceste două niveluri determină felul în care funcționează serviciile publice. Procesul redistribuie și autoritatea, nu doar sarcinile. Prin urmare, descentralizarea este un proces politic, nu doar un exercițiu tehnic.\n\nAutonomia locală înseamnă capacitatea de a decide în limitele legii, nu independență completă. Autoritățile locale pot stabili priorități, pot organiza servicii și pot gestiona bugete, dar rămân supuse regulilor naționale. O autonomie reală cere resurse financiare suficiente și competențe clare. Dacă responsabilitățile sunt transferate fără mijloacele necesare, descentralizarea devine o povară. Dacă resursele sunt păstrate la centru, deciziile locale rămân formale. Fără resurse, autonomia rămâne o promisiune. Această dependență de resurse face ca autonomia să varieze mult între localități.\n\nResponsabilitatea publică leagă autonomia de rezultate. Autoritățile locale trebuie să explice cum cheltuiesc banii și ce efect au deciziile lor. Mecanismele de control pot fi interne, prin audit și evaluare, sau externe, prin alegeri și dezbatere publică. O responsabilitate bine construită nu blochează inițiativa, ci o face verificabilă. În lipsa ei, autonomia poate degenera în arbitrariu, iar cetățenii pierd încrederea în instituții. Transparența întărește această responsabilitate. Prin urmare, controlul trebuie să fie proporțional și să nu blocheze decizia locală.\n\nRaporturile dintre local și central se tensionează atunci când competențele se suprapun. Două instituții pot revendica aceeași decizie sau se pot pasa reciproc pentru un serviciu nefuncțional. Clarificarea atribuțiilor și a fluxurilor financiare reduce aceste conflicte. De asemenea, cooperarea interinstituțională contează pentru proiectele mari, care depășesc capacitățile unei singure localități. Studiile de specialitate arată că descentralizarea funcționează mai bine când există reguli stabile și mecanisme de arbitraj. Cooperarea poate compensa lipsa de capacitate. În acest sens, claritatea competențelor reduce conflictele și îmbunătățește serviciile.\n\nDescentralizarea are efecte diferite în funcție de context. Localitățile mari dispun de resurse și expertiză, în timp ce localitățile mici depind de sprijin extern. O reformă uniformă poate adânci aceste decalaje dacă nu ține cont de capacitățile existente. Literatura de specialitate subliniază importanța evaluării continue și a ajustărilor. În final, succesul depinde de combinația dintre autonomie, resurse și responsabilitate. Certitudinea este limitată, pentru că rezultatele se văd abia după mai mulți ani. Evaluarea onestă a rezultatelor rămâne esențială. Această diversitate cere soluții diferențiate, nu o rețetă unică pentru toate cazurile."
+  }
+}

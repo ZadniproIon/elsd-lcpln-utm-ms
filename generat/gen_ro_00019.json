@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00019",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Sociology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum se redistribuie munca de îngrijire în gospodăriile multigeneraționale\n- terminologie de integrat firesc: solidaritate intergenerațională, muncă de îngrijire, gospodărie\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 514,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Redistribuirea muncii de îngrijire în gospodăriile multigeneraționale",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Sociology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "solidaritate intergenerațională",
+      "muncă de îngrijire",
+      "gospodărie"
+    ],
+    "set_nr": 19,
+    "stare": "ok",
+    "raspuns_brut": "Redistribuirea muncii de îngrijire în gospodăriile multigeneraționale\n\nGospodăria multigenerațională reunește sub același acoperiș persoane de vârste diferite, cu nevoi și resurse diferite. În acest cadru, munca de îngrijire se distribuie printr-o combinație de obiceiuri, negocieri și constrângeri. Îngrijirea copiilor, a vârstnicilor și a persoanelor bolnave nu este doar o sarcină privată, ci o activitate care susține funcționarea întregii gospodării. Felul în care este împărțită influențează relațiile dintre generații și șansele fiecăruia pe piața muncii. Distribuția depinde de vârstă, de sănătate și de venituri. Prin urmare, gospodăria este un loc de cooperare, dar și de negociere.\n\nSolidaritatea intergenerațională este adesea invocată pentru a explica sprijinul reciproc din astfel de gospodării. Bunicii îngrijesc nepoții, iar copiii adulți îi ajută pe părinții în vârstă. Acest schimb pare natural, dar presupune timp, energie și uneori renunțări. Persoanele care îngrijesc renunță la venituri, la carieră sau la timp liber. Solidaritatea nu înseamnă absența conflictului, ci capacitatea de a negocia responsabilități într-un cadru de obligații reciproce. Aceasta presupune și limite, nu doar disponibilitate. Aceste schimburi nu sunt întotdeauna echilibrate, chiar dacă par firești.\n\nDistribuția muncii de îngrijire este marcată de gen. Femeile realizează, în multe gospodării, cea mai mare parte a activităților de îngrijire, chiar și atunci când lucrează în afara casei. Această distribuire nu rezultă doar din preferințe individuale, ci din norme sociale și așteptări. Ea afectează veniturile, cariera și independența economică. Studiile de specialitate arată că inegalitatea din gospodărie se reflectă în inegalitatea de pe piața muncii și în riscul de sărăcie la bătrânețe. Diferențele se acumulează de-a lungul întregii vieți. Prin urmare, inegalitatea de gen din familie are efecte economice de durată.\n\nGospodăria funcționează ca o unitate de resurse, dar și ca un loc de tensiune. Deciziile despre cine lucrează, cine îngrijește și cine administrează banii nu sunt neutre. Ele depind de venituri, de sănătate și de puterea de negociere a fiecărui membru. Atunci când un membru are un venit stabil, vocea sa în decizii crește. Când îngrijirea este neremunerată, contribuția celui care o prestează devine invizibilă în contabilitatea familiei. Deciziile mici pot avea efecte mari în timp. În acest sens, vizibilitatea contribuției neremunerate este o primă condiție a echității.\n\nPoliticile publice pot influența această distribuție. Serviciile de îngrijire accesibile, concediile parentale flexibile și programele de sprijin pentru vârstnici reduc povara asupra gospodăriilor. În lipsa lor, familiile apelează la soluții informale, care pot accentua inegalitățile. De asemenea, recunoașterea muncii de îngrijire în sistemele de protecție socială contează pentru drepturile persoanelor care o prestează. Literatura de specialitate subliniază că sprijinul public nu înlocuiește solidaritatea familială, dar o poate face mai echitabilă. Serviciile publice pot completa efortul familiei. Această recunoaștere poate reduce dependența și poate sprijini autonomia.\n\nRedistribuirea muncii de îngrijire rămâne un proces deschis. Normele se schimbă lent, iar rezultatele depind de contextul economic și cultural. În unele gospodării apare o împărțire mai echilibrată, în altele responsabilitățile se concentrează asupra unei singure persoane. Cercetările viitoare ar putea urmări modul în care crizele, migrația și îmbătrânirea populației modifică aceste aranjamente. Certitudinea lipsește, dar întrebarea rămâne importantă: cine poartă costul îngrijirii și cum este recunoscut acest cost. Prin urmare, politicile de îngrijire trebuie gândite împreună cu familiile."
+  }
+}

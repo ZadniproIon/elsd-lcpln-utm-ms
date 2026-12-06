@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00080",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum este reprodusă oralitatea în dialogul literar\n- terminologie de integrat firesc: oralitate, transcriere stilizată, dialog\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 340,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Oralitatea în dialogul literar",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "oralitate",
+      "transcriere stilizată",
+      "dialog"
+    ],
+    "set_nr": 80,
+    "stare": "ok",
+    "raspuns_brut": "Oralitatea în dialogul literar\n\nDialogul literar poate crea impresia unei conversații vii fără a reproduce integral vorbirea spontană. Autorul selectează și organizează trăsături asociate comunicării orale, astfel încât replicile să contribuie la construcția personajelor și la desfășurarea acțiunii. Oralitatea este, în acest sens, un efect al textului și nu o garanție că intervențiile corespund unei conversații înregistrate. Ritmul replicilor, reluările și ezitările pot sugera interacțiunea directă, dar fiecare apare într-o structură narativă pregătită pentru lectură. Convențiile genului influențează cât de multă spontaneitate poate fi sugerată fără a îngreuna înțelegerea.\n\nO transcriere stilizată poate reda întreruperi, enunțuri incomplete, formule de adresare sau particularități lexicale. Aceste mijloace nu au aceeași funcție în toate textele: o pauză poate indica ezitare, opoziție sau o schimbare a relației dintre interlocutori. Semnele de punctuație și intervențiile naratorului oferă indicii suplimentare despre ritm și intenție. Repetiția poate sugera insistență ori dificultatea formulării, dar poate avea și un rol compozițional. Sensul unui procedeu se stabilește prin relația lui cu situația, cu celelalte replici și cu perspectiva narativă.\n\nReprezentarea diferențelor sociale sau regionale prin limbaj necesită o selecție atentă. Particularitățile lexicale și sintactice pot individualiza o voce și pot indica apartenența la o comunitate, însă acumularea lor riscă să transforme personajul într-o caricatură. Alternanța dintre registre poate arăta adaptarea la interlocutor sau la împrejurări, fără a fixa identitatea vorbitorului într-o singură trăsătură. În plus, replicile capătă sens prin ceea ce personajele omit, evită sau lasă să fie înțeles. Tăcerea și intervențiile indirecte sunt, astfel, parte a organizării dialogului.\n\nLiteratura de specialitate tratează oralitatea literară ca pe o construcție mediată de scriere, istorie și convenții estetice. Compararea dialogurilor cu practici de vorbire poate clarifica sursele efectului de autenticitate, dar asemănarea nu înseamnă identitate. Un text poate crea o voce convingătoare prin câteva indicii recurente, chiar dacă elimină numeroase întreruperi obișnuite în conversație. Interpretarea depinde și de cititor, ale cărui așteptări despre limbă și personaje se pot schimba. Dialogul literar organizează astfel semne ale vorbirii pentru a produce sens, ritm și relații între voci."
+  }
+}

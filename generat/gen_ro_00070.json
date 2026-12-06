@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00070",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Psychology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 510–620 de cuvinte în 6 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum ajută feedbackul specific la corectarea unei mișcări învățate\n- terminologie de integrat firesc: învățare motorie, feedback, corectarea erorii\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 536,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Feedbackul în învățarea motorie",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Psychology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "510–620",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "învățare motorie",
+      "feedback",
+      "corectarea erorii"
+    ],
+    "set_nr": 70,
+    "stare": "ok",
+    "raspuns_brut": "Feedbackul în învățarea motorie\n\nÎnvățarea motorie implică dobândirea și stabilizarea unor mișcări prin practică, observație și ajustarea acțiunii în raport cu scopul. Feedbackul oferă informații despre rezultat sau despre felul în care a fost executată mișcarea. Când este specific, el poate indica ce componentă s-a abătut de la țintă, facilitând corectarea erorii. Efectul depinde însă de momentul furnizării, de dificultatea sarcinii și de experiența persoanei.\n\nFeedbackul intrinsec provine din simțurile și consecințele percepute ale mișcării, în timp ce feedbackul suplimentar este oferit de o altă sursă, precum un antrenor, un instrument sau o înregistrare. Informația suplimentară poate clarifica aspecte greu de sesizat, dar dacă este prea frecventă poate reduce atenția acordată propriilor senzații. Practicantul poate ajunge să aștepte evaluarea externă în loc să compare independent intenția cu rezultatul.\n\nSpecificitatea face feedbackul mai util atunci când precizează o caracteristică observabilă și oferă o direcție de ajustare. O apreciere generală de tipul „mai bine” conține mai puține indicii decât identificarea momentului în care traiectoria s-a schimbat. Totuși, prea multe detalii pot încărca memoria de lucru și pot întrerupe continuitatea practicii. Selectarea unei singure componente prioritare poate păstra atenția concentrată, mai ales în etapele inițiale ale învățării.\n\nCorectarea erorii nu înseamnă eliminarea oricărei variații. Unele diferențe între repetări sunt necesare pentru adaptarea mișcării la poziție, obiecte sau condiții schimbătoare. Dacă feedbackul insistă numai pe precizie imediată, poate încuraja o strategie rigidă, care funcționează în condiții stabile, dar se transferă mai greu. Evaluarea trebuie să urmărească și păstrarea deprinderii după întreruperea feedbackului, precum și adaptarea la sarcini apropiate.\n\nMomentul feedbackului poate influența procesarea. O indicație imediată ajută la legarea senzației de rezultat, dar uneori o scurtă întârziere permite persoanei să-și formuleze propria evaluare. Alternarea feedbackului extern cu autoestimarea poate sprijini dezvoltarea autonomiei. Preferințele și răspunsul la instrucțiuni diferă, astfel încât aceeași metodă nu este potrivită pentru fiecare cursant. Literatura de specialitate discută aceste diferențe în raport cu nivelul deprinderii și natura sarcinii.\n\nÎn contexte de reabilitare, sport sau activități cotidiene, feedbackul trebuie adaptat scopurilor funcționale și capacităților persoanei. Măsurarea unei mișcări nu surprinde automat încrederea, oboseala sau confortul, factori care afectează practica. O abordare atentă combină observația obiectivă cu discuția despre dificultățile resimțite, apoi ajustează frecvența și forma mesajelor. Prin această integrare, învățarea motorie poate progresa fără a transforma corectarea erorii într-o succesiune de comenzi care împiedică inițiativa. Practica distribuită în timp poate susține retenția mai bine decât acumularea repetărilor într-o singură sesiune, deși ritmul potrivit depinde de sarcină și de persoană. Variarea controlată a condițiilor poate pregăti transferul, dar schimbările prea mari pot împiedica formarea unei reprezentări stabile. Evaluarea trebuie să distingă performanța din timpul exercițiului de învățarea durabilă, care se observă după o pauză sau într-o situație nouă. Această distincție este centrală în cercetarea învățării motorii, deoarece îmbunătățirea imediată nu dovedește singură păstrarea deprinderii. Feedbackul poate viza rezultatul mișcării sau forma ei, iar alegerea depinde de obiectivul urmărit. În unele activități, o măsurare obiectivă ajută la precizie; în altele, senzația de control și siguranță este la fel de relevantă. Persoana poate fi încurajată să descrie ce a simțit, apoi să compare relatarea cu observația externă. Acest schimb sprijină formarea unei strategii de autoevaluare și oferă specialistului informații despre cum este înțeleasă sarcina. Astfel, corectarea devine colaborativă, nu doar o intervenție din exterior."
+  }
+}

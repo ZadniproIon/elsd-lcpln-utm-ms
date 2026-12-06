@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00020",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Psychology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum se formează obiceiuri legate de locul în care se desfășoară o activitate\n- terminologie de integrat firesc: automatizare, indiciu contextual, rutină\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 346,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Cum se formează obiceiurile legate de locul activității",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Psychology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "automatizare",
+      "indiciu contextual",
+      "rutină"
+    ],
+    "set_nr": 20,
+    "stare": "ok",
+    "raspuns_brut": "Cum se formează obiceiurile legate de locul activității\n\nObiceiurile se formează prin repetarea unei acțiuni în același context, până când ea devine automată. Locul în care se desfășoară activitatea joacă un rol important în acest proces. Un indiciu contextual, precum masa de lucru, cana de cafea sau intrarea în sală, poate declanșa comportamentul fără efort conștient. Cu timpul, acțiunea se automatizează și cere mai puțină voință. Tocmai de aceea, schimbarea mediului poate perturba un obicei deja format. Mediul poate fi folosit deliberat pentru a sprijini obiceiurile dorite. Prin urmare, locul nu este doar un decor, ci un declanșator al comportamentului.\n\nAutomatizarea nu înseamnă că acțiunea devine perfectă, ci că se execută cu mai puțină atenție deliberată. Persoana poate face gestul fără să-și propună explicit, mai ales când indiciul este stabil. Rutina se consolidează prin repetiție și prin recompense mici, care pot fi interne sau externe. Dacă recompensa dispare, obiceiul poate slăbi. De asemenea, întreruperile frecvente împiedică formarea automatismului, pentru că acțiunea trebuie reluată de fiecare dată cu efort. Această repetiție reduce efortul, dar poate și rigidiza acțiunea.\n\nIndiciul contextual leagă intenția de momentul potrivit. El poate fi un loc, o oră, o persoană sau un obiect. Când indiciul este clar și constant, creierul învață să asocieze situația cu acțiunea. În schimb, indiciile contradictorii sau schimbătoare fac asocierea mai dificilă. Un mediu dedicat unei singure activități favorizează concentrarea, iar un spațiu folosit pentru multe scopuri poate încetini formarea obiceiului. Studiile de specialitate subliniază că stabilitatea contextului contează mai mult decât durata repetării. Prin urmare, schimbarea indiciilor este o strategie utilă pentru a învăța ceva nou.\n\nÎnțelegerea acestor mecanisme are aplicații practice. Cine vrea să citească zilnic poate alege un loc anume și o oră fixă, iar cine vrea să reducă timpul petrecut pe telefon poate schimba indiciile care declanșează verificarea. Schimbarea locului de lucru sau a rutinei de dimineață poate ajuta la formarea unor comportamente noi. Totuși, efectele nu sunt garantate: factorii emoționali, oboseala și mediul social influențează rezultatul. Literatura de specialitate recomandă prudență în generalizarea soluțiilor, pentru că fiecare context are particularitățile lui. În acest sens, mediul și rutina trebuie privite împreună, nu separat."
+  }
+}

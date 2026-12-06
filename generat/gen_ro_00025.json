@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00025",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Geography\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum influențează rețeaua de transport accesul la servicii în localitățile mici\n- terminologie de integrat firesc: conectivitate, accesibilitate teritorială, transport public\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 411,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Rețeaua de transport și accesul la servicii în localitățile mici",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Geography"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "conectivitate",
+      "accesibilitate teritorială",
+      "transport public"
+    ],
+    "set_nr": 25,
+    "stare": "ok",
+    "raspuns_brut": "Rețeaua de transport și accesul la servicii în localitățile mici\n\nÎn localitățile mici, accesul la servicii depinde în mare măsură de rețeaua de transport. Școala, spitalul, biroul de evidență sau piața pot fi la câțiva kilometri distanță, iar fără o legătură regulată aceste destinații devin greu accesibile. Conectivitatea nu înseamnă doar existența unui drum, ci și posibilitatea reală de a-l folosi. Orarul, costul și frecvența mijloacelor de transport contează la fel de mult ca distanța. Un orar potrivit valorează mai mult decât numărul de rute. Prin urmare, distanța singură nu explică accesul.\n\nAccesibilitatea teritorială descrie ușurința cu care oamenii ajung la activități și servicii. Ea se măsoară prin timp, cost și efort, nu doar prin kilometri. O localitate aflată aproape de un oraș, dar fără transport public, poate fi mai izolată decât una mai îndepărtată, dar bine conectată. Pentru persoanele fără automobil, vârstnici sau tineri, transportul public este adesea singura opțiune. De aceea, lipsa lui afectează direct șansele de educație, muncă și sănătate. Grupurile vulnerabile resimt cel mai puternic lipsa legăturilor. Această perspectivă pune accent pe experiența călătorului.\n\nTransportul public în localitățile mici se confruntă cu dificultăți economice. Numărul redus de călători face ca rutele să fie puțin profitabile, iar operatorii reduc frecvența sau renunță la unele legături. Subvențiile și contractele de serviciu public pot menține aceste rute, dar necesită decizii politice și resurse. Alternativa unor servicii la cerere sau a transportului partajat este discutată în literatura de specialitate, însă rezultatele depind de organizare și de acceptarea socială. Prin urmare, soluțiile trebuie adaptate specificului local.\n\nConectivitatea influențează și dezvoltarea locală. O localitate bine legată atrage mai ușor investiții, păstrează tinerii și permite accesul la piețe mai mari. În schimb, izolarea accentuează declinul economic și îmbătrânirea populației. Totuși, transportul singur nu rezolvă problemele: lipsa locurilor de muncă sau a serviciilor de calitate limitează efectele. Studiile de specialitate subliniază că politicile de transport trebuie corelate cu planificarea teritorială și cu dezvoltarea economică. În acest sens, transportul este o condiție, nu o garanție a dezvoltării.\n\nÎn final, rețeaua de transport este o condiție a accesului la servicii, nu un scop în sine. O legătură bună reduce izolarea, dar trebuie să fie stabilă, accesibilă ca preț și adaptată nevoilor locuitorilor. Deciziile privind rutele și orarele ar trebui să pornească de la date despre deplasările reale, nu doar de la cererea exprimată. Literatura de specialitate arată că succesul depinde de cooperarea dintre autorități, operatori și comunitate. Incertitudinea rămâne acolo unde resursele sunt limitate și prioritățile se schimbă. Această abordare cere date solide și dialog cu comunitatea."
+  }
+}

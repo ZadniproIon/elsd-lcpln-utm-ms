@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00093",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Geography\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum poate fi observată fragmentarea habitatelor pe hărți\n- terminologie de integrat firesc: fragmentare, coridor ecologic, conectivitate\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 410,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Observarea fragmentării habitatelor pe hărți",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Geography"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "fragmentare",
+      "coridor ecologic",
+      "conectivitate"
+    ],
+    "set_nr": 93,
+    "stare": "ok",
+    "raspuns_brut": "Observarea fragmentării habitatelor pe hărți\n\nFragmentarea habitatelor poate fi analizată prin reprezentarea spațială a suprafețelor potrivite pentru organisme și a elementelor care le separă. O hartă poate arăta reducerea continuității unei zone naturale și apariția unor porțiuni distincte în interiorul unui peisaj transformat. Interpretarea depinde de specia studiată, deoarece ceea ce constituie o barieră pentru un organism poate fi traversabil pentru altul. Tipul vegetației, drumurile și utilizarea terenurilor oferă indicii, dar nu descriu singure comportamentul tuturor speciilor. Alegerea scării și a perioadei de observație influențează ceea ce devine vizibil.\n\nDelimitarea habitatelor pornește adesea de la imagini de teledetecție, hărți de utilizare a terenurilor și observații din teren. Clasificarea transformă informații variate în categorii comparabile, dar poate confunda suprafețe cu aspect asemănător și funcții ecologice diferite. Rezoluția determină dimensiunea elementelor care pot fi identificate: fâșiile înguste sau micile zone de habitat pot lipsi dintr-o hartă generală. Verificarea pe teren și documentarea incertitudinii ajută la interpretarea rezultatului. Schimbările dintre hărți trebuie comparate numai după examinarea diferențelor dintre metode și date.\n\nIndicatorii spațiali pot descrie mărimea peticelor, distanța dintre ele și proporția marginilor. Ei oferă o sinteză utilă, însă valorile nu au aceeași semnificație pentru toate organismele. O margine poate expune unele specii la condiții nefavorabile și poate crea oportunități pentru altele. De asemenea, pierderea suprafeței totale și împărțirea suprafeței rămase sunt procese legate, dar distincte. Analiza separată a acestor componente ajută la formularea unor întrebări clare despre schimbările observate și despre cauzele posibile.\n\nUn coridor ecologic este o zonă care poate facilita deplasarea sau schimbul dintre habitate. Conectivitatea nu se reduce însă la existența unei legături vizibile pe hartă: utilizarea coridorului depinde de specie, calitatea mediului și prezența obstacolelor. Modelele pot estima trasee posibile pe baza unor costuri de deplasare atribuite diferitelor suprafețe. Aceste costuri sunt ipoteze care trebuie confruntate, când este posibil, cu observații despre mișcarea organismelor. O legătură aparent continuă poate fi insuficientă dacă este degradată sau întreruptă sezonier.\n\nLiteratura de specialitate combină analiza cartografică cu date ecologice pentru a evalua consecințele fragmentării. Hărțile succesive pot indica schimbări și pot sprijini stabilirea priorităților de conservare, dar nu demonstrează singure efectele asupra populațiilor. Interpretarea cere cunoașterea istoriei peisajului și a cerințelor speciilor relevante. Conectivitatea poate fi îmbunătățită prin măsuri diferite, a căror eficiență trebuie urmărită în timp. Harta este astfel un instrument de formulare și verificare a ipotezelor, nu un substitut pentru evaluarea ecologică."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00001",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Sociology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum susțin relațiile dintre vecini inițiativele comune la nivel de cartier\n- terminologie de integrat firesc: capital social, reciprocitate, participare civică\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 387,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Relațiile dintre vecini și inițiativele comune la nivel de cartier",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Sociology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "capital social",
+      "reciprocitate",
+      "participare civică"
+    ],
+    "set_nr": 1,
+    "stare": "ok",
+    "raspuns_brut": "Relațiile dintre vecini și inițiativele comune la nivel de cartier\n\nRelațiile dintre vecini nu sunt doar o chestiune de politețe cotidiană. Ele formează o rețea prin care circulă informații, ajutor și încredere, iar această rețea poate susține sau frâna inițiativele comune. Când oamenii se cunosc și se salută zilnic, se creează un fond de capital social care reduce costul organizării. O campanie de curățenie, o petiție pentru un loc de joacă sau o strângere de fonduri pentru reparația scării pornesc mai ușor acolo unde vecinii au deja obiceiul de a vorbi între ei. Capital social nu înseamnă doar numărul cunoștințelor, ci și încrederea că ceilalți vor răspunde.\n\nReciprocitatea este mecanismul care ține aceste relații în funcțiune. Ajutorul dat nu se calculează imediat, dar se reține, iar așteptarea reîntoarcerii îl face pe fiecare mai dispus să participe. În practică, vecinii care și-au împrumutat unelte sau au îngrijit plantele altcuiva în concediu ajung mai ușor să se implice în proiecte de cartier. Totuși, reciprocitatea poate exclude pe cei noi veniți sau pe cei mai retrași, care nu au avut ocazia să construiască astfel de schimburi. De aceea, inițiativele durabile combină ajutorul informal cu reguli deschise, astfel încât participarea să nu depindă exclusiv de vechimea pe scară.\n\nParticiparea civică la nivel de cartier se sprijină pe aceste relații, dar nu se reduce la ele. Oamenii se implică atunci când văd că efortul lor contează și când autoritățile locale răspund. Întâlnirile periodice, grupurile de mesagerie și ședințele asociației de locatari pot transforma conversațiile de la scara blocului în decizii concrete. Studiile de specialitate arată însă că implicarea este inegală: cei cu timp liber, educație și resurse materiale participă mai des, în timp ce persoanele vârstnice, familiile tinere sau locuitorii recent mutați rămân adesea în afara rețelelor utile. Fără o atenție la aceste diferențe, inițiativele comune reproduc inegalitățile existente.\n\nRelația dintre vecini și inițiativele de cartier depinde, așadar, de context. În cartierele stabile, cu locuitori vechi și spații comune bine întreținute, cooperarea apare mai firesc. În zonele cu populație fluctuantă, capitalul social se reface greu, iar proiectele colective cer mai mult efort de organizare. Literatura de specialitate subliniază că încrederea se construiește prin experiențe repetate de colaborare reușită, nu prin apeluri izolate. O politică locală atentă ar putea sprijini aceste experiențe prin spații de întâlnire, informare clară și proceduri simple, astfel încât participarea civică să devină o practică obișnuită, nu o excepție."
+  }
+}

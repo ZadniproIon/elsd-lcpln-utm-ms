@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00054",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philosophy\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Ce diferențiază judecățile despre fapte de judecățile de valoare\n- terminologie de integrat firesc: fapt, valoare, normativitate\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 416,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Fapte, valori și normativitate",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philosophy"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "fapt",
+      "valoare",
+      "normativitate"
+    ],
+    "set_nr": 54,
+    "stare": "ok",
+    "raspuns_brut": "Fapte, valori și normativitate\n\nAfirmația că o ședință a început la ora nouă descrie un eveniment, pe când afirmația că întârzierea a fost nedreaptă evaluează acel eveniment. Distincția dintre fapt și valoare pare intuitivă, dar devine mai dificilă când descrierile includ selecție, concepte contestate sau consecințe sociale. Filosofia analizează ce fel de justificare cere fiecare judecată și dacă descrierea și evaluarea pot fi separate complet.\n\nJudecățile factuale pretind, în mod obișnuit, că spun cum stau lucrurile și pot fi confruntate cu observații, documente ori inferențe. Asta nu înseamnă că orice fapt este ușor de verificat sau că măsurarea este neutră. Alegerea unității de analiză și a termenilor influențează ce devine vizibil. Totuși, o afirmație factuală poate fi revizuită când apar dovezi contrare, iar discuția se referă la adecvarea ei față de realitate.\n\nJudecățile de valoare exprimă o evaluare prin raportare la criterii precum dreptatea, utilitatea sau frumusețea. Ele pot avea o componentă normativă: nu doar afirmă că un lucru este apreciat, ci sugerează că există motive pentru a-l aproba sau respinge. Dezacordul nu le transformă automat în preferințe arbitrare. Participanții pot argumenta despre consecvența unui principiu, despre efectele unei reguli ori despre felul în care sunt distribuite avantajele și costurile.\n\nGranița dintre cele două categorii nu este întotdeauna netă. Termeni precum „echitabil”, „sănătos” sau „eficient” pot combina observații descriptive cu standarde de evaluare. A spune că o măsură este eficientă cere să se precizeze scopul urmărit și criteriul de succes; a o numi echitabilă presupune o concepție despre distribuție sau procedură. Clarificarea acestor presupuneri ajută la distingerea unei dispute despre dovezi de una despre valori, chiar dacă ambele apar în aceeași conversație.\n\nLiteratura de specialitate discută dacă faptele și valorile sunt separabile în principiu, dar analiza practică nu trebuie să depindă de o soluție unică a acestei controverse. În evaluarea unei politici, de exemplu, se pot examina separat datele despre rezultate și motivele pentru care anumite rezultate sunt considerate dezirabile. Separarea este metodologică, nu o garanție că domeniile nu se influențează. O argumentare atentă arată ce se constată, ce se presupune și ce normativitate susține concluzia. Această distincție permite formularea unor întrebări mai precise. Dacă două persoane acceptă aceleași date, dar ajung la concluzii diferite, dezacordul lor poate privi criteriul de evaluare sau prioritatea acordată unor valori. Dacă ele nu acceptă descrierea faptelor, atunci discuția cere mai întâi clarificarea surselor, a metodelor și a limitelor măsurării. În ambele cazuri, argumentele devin mai ușor de examinat atunci când premisele nu rămân implicite. În acest sens, dezbaterea conceptuală sprijină analiza argumentelor publice."
+  }
+}

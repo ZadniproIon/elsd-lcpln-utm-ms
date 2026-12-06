@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00013",
+  "model": "DeepSeek V4.1 Flash Free",
+  "interfață": "OpenCode",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Philosophy\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Ce înseamnă să răspunzi moral pentru consecințe pe care nu le-ai urmărit\n- terminologie de integrat firesc: responsabilitate, intenție, previzibilitate\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 419,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Responsabilitatea morală pentru consecințe neintenționate",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Philosophy"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "responsabilitate",
+      "intenție",
+      "previzibilitate"
+    ],
+    "set_nr": 13,
+    "stare": "ok",
+    "raspuns_brut": "Responsabilitatea morală pentru consecințe neintenționate\n\nResponsabilitatea morală este de obicei legată de intenție: suntem considerați responsabili pentru ceea ce am urmărit să facem. Însă acțiunile au adesea consecințe pe care nu le-am prevăzut sau nu le-am dorit. Se pune atunci întrebarea dacă purtăm răspundere și pentru aceste efecte. Răspunsul nu este simplu, pentru că depinde de ceea ce era rezonabil să anticipăm. Filosofia morală distinge între consecințele intenționate, cele previzibile și cele cu totul imprevizibile. Prin urmare, întrebarea nu este doar ce am vrut, ci și ce puteam să prevedem.\n\nPrevizibilitatea joacă un rol central în atribuirea responsabilității. Dacă o persoană putea să prevadă efectul acțiunii sale, i se poate cere să răspundă pentru el, chiar dacă nu l-a urmărit. Un șofer care ignoră starea drumului poate provoca un accident fără intenție, dar cu neglijență. În schimb, cine acționează cu grijă rezonabilă și totuși produce un efect nedorit se află într-o poziție morală diferită. Standardul de previzibilitate nu este însă același în toate contextele. Această distincție permite o evaluare mai nuanțată a vinovăției și a neglijenței.\n\nIntenția nu epuizează, așadar, analiza responsabilității. Putem vorbi despre responsabilitate retrospectivă, pentru fapte deja petrecute, și despre responsabilitate prospectivă, pentru a preveni efecte viitoare. De asemenea, responsabilitatea poate fi individuală sau colectivă, mai ales când acțiunea rezultă din decizii împărțite între mai multe persoane. Un comitet care aprobă un proiect riscant nu poate invoca simpla diviziune a sarcinilor pentru a evita orice răspundere. Distribuirea responsabilității cere criterii clare și justificabile. Prin urmare, responsabilitatea colectivă cere mecanisme de justificare și de control.\n\nLimitele cunoașterii introduc o doză de incertitudine. Nimeni nu poate anticipa toate consecințele unei acțiuni, iar cerința de a prevedea absolut totul ar face acțiunea imposibilă. De aceea, responsabilitatea se raportează la informația disponibilă și la efortul rezonabil de a o obține. Cine ignoră deliberat informații accesibile se expune unei critici mai puternice decât cine a acționat cu diligență. Literatura de specialitate subliniază că evaluarea morală trebuie să țină cont de aceste diferențe. În acest sens, ignoranța poate fi invocată, dar nu oricând și nu fără limite.\n\nÎn practică, întrebarea despre consecințele neintenționate cere echilibru. A atribui responsabilitate pentru orice efect ar fi nedrept, iar a o exclude complet ar slăbi obligația de grijă. O soluție rezonabilă leagă responsabilitatea de previzibilitate, de intenție și de posibilitatea reală de a acționa altfel. Rămâne un spațiu de interpretare acolo unde dovezile sunt incomplete. Tocmai de aceea, discuția morală trebuie să fie transparentă în privința criteriilor folosite, nu doar în privința concluziei. Această abordare nu oferă certitudini, dar evită extremele."
+  }
+}

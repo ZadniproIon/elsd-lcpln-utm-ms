@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00072",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Pharmacology\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: De ce un medicament are o denumire comună internațională și una comercială\n- terminologie de integrat firesc: denumire comună internațională, denumire comercială, substanță activă\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 410,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Denumirea comună și denumirea comercială a medicamentelor",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Pharmacology"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "denumire comună internațională",
+      "denumire comercială",
+      "substanță activă"
+    ],
+    "set_nr": 72,
+    "stare": "ok",
+    "raspuns_brut": "Denumirea comună și denumirea comercială a medicamentelor\n\nUn medicament poate fi cunoscut printr-o denumire comună internațională, care identifică substanța activă, și printr-o denumire comercială asociată unui produs sau unei prezentări de pe piață. Cele două nume îndeplinesc funcții diferite. Denumirea comună facilitează comunicarea între profesioniști și compararea informațiilor despre farmacologie, în timp ce marca ajută la identificarea unui produs în contextul comercial și al autorizării sale.\n\nSubstanța activă este componenta responsabilă pentru efectul farmacologic, dar produsul conține și excipienți și poate avea o formă farmaceutică specifică. Prin urmare, denumirea comună nu descrie toate caracteristicile unei prezentări. Comprimatele, soluțiile sau formele cu eliberare modificată pot conține aceeași substanță, dar diferă prin administrare și comportament. Verificarea produsului concret cere consultarea concentrației, formei și instrucțiunilor, nu doar recunoașterea numelui.\n\nDenumirea comercială poate varia între producători și piețe, în timp ce numele comun rămâne reperul pentru substanță. Această distincție este importantă pentru evitarea confuziei când un pacient întâlnește un nume diferit pentru un medicament cu aceeași substanță activă. În același timp, nu trebuie presupus că toate produsele cu aceeași substanță sunt identice în orice privință. Excipienții, concentrațiile autorizate și forma de eliberare pot necesita verificare.\n\nÎn prescriere și farmacovigilență, folosirea consecventă a denumirii comune poate sprijini trasabilitatea și analiza efectelor. Pentru pacient, numele comercial poate fi cel mai familiar, astfel încât comunicarea clară poate menționa ambele denumiri. Literatura de specialitate tratează nomenclatura ca pe o infrastructură a siguranței și a schimbului de informații, dar interpretarea rămâne dependentă de produs și de jurisdicție. Etichetele și documentele oficiale oferă detalii necesare pentru a distinge substanța de prezentarea comercială.\n\nÎnțelegerea celor două tipuri de denumire susține o comunicare mai exactă între pacient, farmacist și prescriptor. Dacă se schimbă marca, identificarea substanței active ajută la verificarea continuității tratamentului, dar orice substituire trebuie evaluată potrivit regulilor aplicabile și particularităților produsului. Denumirea comună internațională nu reprezintă o recomandare terapeutică, iar marca nu garantează prin ea însăși superioritatea clinică. Ambele nume sunt utile atunci când sunt folosite pentru ceea ce identifică efectiv. Denumirea comună este de regulă construită pentru a fi distinctă și recognoscibilă la nivel internațional, ceea ce reduce ambiguitatea între limbi. Denumirea comercială poate avea cerințe de protecție juridică și poate fi promovată de titularul autorizației. În documentarea unei reacții adverse, consemnarea produsului exact poate fi importantă pentru trasabilitate, mai ales când există prezentări multiple. În comunicarea de rutină, folosirea ambelor denumiri permite conectarea experienței pacientului cu informația farmacologică despre substanță. Sistemele de nomenclatură se actualizează, iar formele acceptate trebuie verificate în documente oficiale curente. relevante."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00078",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Political Sciences\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum se negociază formarea unei coaliții după alegeri\n- terminologie de integrat firesc: coaliție, acord de guvernare, majoritate parlamentară\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 412,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Negocierea formării unei coaliții după alegeri",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Political Sciences"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "coaliție",
+      "acord de guvernare",
+      "majoritate parlamentară"
+    ],
+    "set_nr": 78,
+    "stare": "ok",
+    "raspuns_brut": "Negocierea formării unei coaliții după alegeri\n\nDupă alegeri, distribuirea mandatelor poate face necesară cooperarea mai multor partide pentru susținerea guvernului. O coaliție este rezultatul unei înțelegeri politice între actori care urmăresc atât obiective comune, cât și interese distincte. Negocierile sunt influențate de numărul mandatelor, de regulile constituționale și de relațiile anterioare dintre partide. O majoritate parlamentară oferă, în principiu, baza pentru adoptarea deciziilor, dar simpla însumare a mandatelor nu garantează o colaborare stabilă. Contează și disponibilitatea partenerilor de a accepta compromisuri și de a le explica propriilor alegători.\n\nPrima etapă constă adesea în identificarea combinațiilor posibile și în evaluarea distanțelor dintre programele politice. Partidele compară prioritățile economice, sociale și instituționale, dar și costurile asocierii cu eventualii parteneri. O apropiere programatică poate facilita înțelegerea, fără a elimina concurența pentru vizibilitate sau pentru funcții. În unele contexte, experiența colaborării anterioare sporește încrederea; în altele, conflictele acumulate fac dificilă reluarea negocierilor. Alternativele disponibile fiecărui participant influențează puterea sa de negociere.\n\nUn acord de guvernare poate transforma intențiile generale în obiective, proceduri și responsabilități mai precise. Documentul poate identifica măsuri prioritare, mecanisme de consultare și modalități de soluționare a dezacordurilor. Gradul de detaliere implică un compromis: formulările ample permit flexibilitate, dar pot ascunde interpretări incompatibile. Angajamentele foarte precise oferă repere de evaluare, însă pot deveni dificil de respectat când apar evenimente neprevăzute. Negociatorii trebuie să țină seama atât de coerența programului, cât și de resursele instituționale necesare aplicării lui.\n\nRepartizarea portofoliilor și a altor responsabilități este legată de controlul asupra punerii în aplicare a politicilor. Numărul mandatelor poate servi drept reper, dar competența persoanelor propuse, importanța domeniilor și cerințele legale influențează rezultatul. Partenerii pot institui întâlniri regulate sau proceduri de informare reciprocă pentru a reduce surprizele. Aceste mecanisme nu elimină neîncrederea, însă oferă canale prin care divergențele pot fi tratate înainte de a afecta sprijinul parlamentar. Transparența acordurilor facilitează și evaluarea publică a promisiunilor.\n\nLiteratura de specialitate analizează formarea coalițiilor prin raportare la instituții, programe și stimulentele actorilor. Niciun criteriu izolat nu explică toate rezultatele: o combinație suficientă numeric poate fi respinsă politic, iar o înțelegere inițial solidă se poate modifica în timp. Stabilitatea depinde de capacitatea partenerilor de a gestiona schimbările și de a menține sprijinul legislativ. Negocierea nu se încheie odată cu instalarea guvernului, ci continuă prin coordonarea deciziilor și adaptarea angajamentelor la condițiile concrete."
+  }
+}

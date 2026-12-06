@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00057",
+  "model": "GPT-6 Luna",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / Medicine\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 410–500 de cuvinte în 5 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Accesibilitatea consultațiilor pentru pacienții cu dizabilități senzoriale\n- terminologie de integrat firesc: accesibilitate, adaptarea comunicării, bariere senzoriale\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "—",
+  "cuvinte obținute (fără titlu)": 423,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Accesibilitatea comunicării în consultațiile medicale",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "Medicine"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "410–500",
+    "ajustari_lungime": 0,
+    "entitati_denumite": [],
+    "termeni": [
+      "accesibilitate",
+      "adaptarea comunicării",
+      "bariere senzoriale"
+    ],
+    "set_nr": 57,
+    "stare": "ok",
+    "raspuns_brut": "Accesibilitatea comunicării în consultațiile medicale\n\nConsultația medicală presupune schimbul de informații despre simptome, antecedente și opțiuni de îngrijire. Pentru pacienții cu dizabilități senzoriale, acest schimb poate fi îngreunat de bariere care țin de spațiu, tehnologie sau modul de comunicare. Accesibilitatea nu se rezumă la intrarea în clădire: ea include posibilitatea de a înțelege informația clinică, de a pune întrebări și de a participa la decizii.\n\nO persoană cu hipoacuzie poate întâmpina dificultăți dacă discuția are loc într-un spațiu zgomotos sau dacă personalul vorbește fără să fie vizibil. Iluminarea, poziționarea interlocutorilor și folosirea unui limbaj clar pot reduce unele bariere. Interpretarea în limbajul semnelor ori mijloacele de comunicare scrisă pot fi necesare în funcție de preferințele pacientului. Aceste adaptări trebuie discutate direct, fiindcă nevoile diferă și nu pot fi deduse sigur doar dintr-un diagnostic.\n\nPentru pacienții cu deficiențe de vedere, materialele tipărite cu caractere mici sau interfețele digitale incompatibile cu cititoarele de ecran limitează accesul la instrucțiuni și rezultate. Formatele accesibile, descrierea verbală a informațiilor vizuale și organizarea previzibilă a consultației pot sprijini autonomia. În același timp, profesioniștii trebuie să păstreze confidențialitatea și să se adreseze pacientului, nu exclusiv însoțitorului. Adaptarea comunicării este parte a relației clinice și ajută la obținerea unui istoric relevant.\n\nBarierele senzoriale pot afecta și evaluarea, mai ales când o procedură se bazează pe observarea unor reacții sau pe instrucțiuni rapide. Clarificarea pașilor, verificarea înțelegerii și acordarea unui timp suficient reduc riscul ca o dificultate de comunicare să fie interpretată drept lipsă de cooperare. Totuși, nu există un set unic de soluții potrivit tuturor. Abordarea centrată pe pacient presupune întrebări despre forma preferată de comunicare și ajustări realizate cu acordul acestuia.\n\nLiteratura din domeniul accesibilității și al îngrijirii centrate pe pacient arată importanța adaptării mediului, a formării personalului și a participării persoanelor cu dizabilități la proiectarea serviciilor. Evaluarea unei consultații nu ar trebui să măsoare doar timpul sau prezența, ci și dacă informația a fost accesibilă și decizia a fost înțeleasă. Datele locale pot identifica obstacole recurente, deși nu explică întotdeauna experiența individuală. Înlăturarea barierelor susține calitatea îngrijirii și exercitarea autonomiei în condiții demne. Informarea anticipată despre aceste opțiuni poate reduce anxietatea și poate permite programarea unor resurse adecvate, cum ar fi un interpret calificat. În situațiile în care aparatele auditive sau alte dispozitive sunt folosite, personalul poate verifica dacă mediul și ritmul conversației permit folosirea lor eficientă. O simplă întrebare adresată pacientului despre ce funcționează pentru el oferă adesea informații mai exacte decât presupunerile bazate pe categorie. Aceste măsuri contribuie la o consultație în care istoricul și consimțământul sunt comunicate în condiții mai bune."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id_fisier": "gen_ro_00083",
+  "model": "GPT-6.1 Terra",
+  "interfață": "Codex",
+  "data": "2026-12-05",
+  "versiune prompt": "v2-local",
+  "căutare web": "oprită",
+  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / History\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum a schimbat introducerea iluminatului public viața nocturnă a orașelor\n- terminologie de integrat firesc: iluminat public, infrastructură urbană, viață nocturnă\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "regenerări": 0,
+  "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
+  "cuvinte obținute (fără titlu)": 341,
+  "observații": "Generare în lot. De citit de către autorul lotului.",
+  "detalii_generare": {
+    "proiect": "CoRoLa",
+    "varianta": "română din Republica Moldova",
+    "titlu": "Iluminatul public și transformarea vieții nocturne urbane",
+    "triplet": {
+      "DocumentTextStyle": "Scientific",
+      "DocumentTextDomain": "Science",
+      "DocumentTextSubDomain": "History"
+    },
+    "tip_document": "Other",
+    "cuvinte_cerute": "340–420",
+    "ajustari_lungime": 1,
+    "entitati_denumite": [],
+    "termeni": [
+      "iluminat public",
+      "infrastructură urbană",
+      "viață nocturnă"
+    ],
+    "set_nr": 83,
+    "stare": "ok",
+    "raspuns_brut": "Iluminatul public și transformarea vieții nocturne urbane\n\nIntroducerea iluminatului public a schimbat condițiile de utilizare a străzilor după lăsarea întunericului. Prin extinderea vizibilității, infrastructura urbană a putut susține deplasări, activități comerciale și forme de socializare în intervale anterior limitate de lumină. Transformarea nu a fost uniformă: amenajările au apărut treptat și au deservit diferit cartierele, în funcție de resurse și de prioritățile administrației. Experiența locuitorilor a depins de traseele folosite, de costurile accesului și de alte condiții ale orașului. Lumina a devenit astfel o componentă a organizării spațiului, nu o explicație suficientă pentru toate schimbările nocturne.\n\nSistemele de iluminare presupuneau instalare, alimentare, întreținere și supraveghere. Extinderea lor necesita decizii privind amplasarea lămpilor și distribuirea cheltuielilor, iar defecțiunile puteau limita continuitatea serviciului. Zonele comerciale și arterele circulate puteau primi atenție înaintea străzilor periferice. Diferențele de acoperire influențau posibilitățile de deplasare și percepția siguranței, fără a elimina riscurile. Dezvoltarea iluminatului se lega de alte lucrări publice și de capacitatea instituțiilor de a gestiona resurse tehnice și financiare.\n\nViața nocturnă a căpătat forme noi pe măsură ce unele activități au putut continua sau începe mai târziu. Localurile, spectacolele și comerțul au oferit ocazii de întâlnire, dar participarea depindea de venit, ocupație și norme sociale. Pentru lucrători, prelungirea activității putea însemna atât oportunități, cât și program mai dificil. Iluminarea a făcut unele spații mai vizibile și pentru autorități, facilitând supravegherea, dar și schimbând relația dintre prezența publică și intimitate. Efectele trebuie cercetate în raport cu practicile și instituțiile fiecărei localități.\n\nLiteratura de specialitate utilizează documente administrative, presa și alte surse pentru a reconstitui aceste procese. Fiecare sursă surprinde doar o parte a experienței: planurile arată intenții, iar relatările pot privilegia anumite grupuri sau evenimente. Compararea lor ajută la distingerea instalării formale de funcționarea efectivă și de folosirea spațiilor. Modificările tehnice nu au produs singure un model unic de viață urbană; ele au interacționat cu transportul, munca și reglementarea. Istoria iluminatului arată astfel cum o rețea materială poate modifica posibilitățile cotidiene în mod inegal."
+  }
+}
