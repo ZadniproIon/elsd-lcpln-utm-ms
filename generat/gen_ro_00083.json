@@ -5,7 +5,7 @@
   "data": "2026-12-05",
   "versiune prompt": "v2-local",
   "căutare web": "oprită",
-  "prompt": "Scrie în limba română din Republica Moldova. Folosește registrul scris standard și terminologia de specialitate firească pentru subiect. Produci exclusiv textul cerut. Scrie cu diacritice, fără preambul, fără comentarii despre text, fără formatare Markdown și fără a prelua enunțuri din alte texte.\n\nRedactează un articol complet de sinteză.\n\nCadru\n- stil / domeniu / subdomeniu: Scientific / Science / History\n- tip de text: Other\n- locul și anul publicării: nespecificate\n\nFormă\n- corpul articolului: 340–420 de cuvinte în 4 paragrafe\n- fraze de lungime variată, în general 15–25 de cuvinte\n- persoana a III-a, timp verbal dominant: prezent\n\nConținut\n- temă: Cum a schimbat introducerea iluminatului public viața nocturnă a orașelor\n- terminologie de integrat firesc: iluminat public, infrastructură urbană, viață nocturnă\n\nConstrângeri de gen\n- susține ideile prin explicații și relații între concepte\n- marchează incertitudinea acolo unde concluziile depind de context sau de dovezi\n- include o referire generală la literatura de specialitate relevantă, fără bibliografie\n- evită tonul didactic, impresiile personale, afirmațiile repetitive și datele, studiile sau citatele inventate\n- nu căuta pe internet\n\nScrie un titlu pe primul rând, o linie goală și articolul. Separă paragrafele prin câte o linie goală. Lungimea cerută exclude titlul. Livrează doar titlul și articolul.",
+  "prompt": "Ești un autor care scrie în limba română vorbită în Moldova. Produci exclusiv textul cerut. Fără preambul, fără comentarii despre text, fără formatare Markdown, fără a prelua enunțuri din alte texte la care ai acces + adauga titlu fiecarui text generat\n\nRedactează un text de tip text.\n\nCadru:\n\n- tip de text: Other\n\n- domeniu: Science / History\n\n- apărut în: sursă nespecificată, an nespecificat\n\nFormă:\n\n- aproximativ 400 de cuvinte, în 4 paragrafe\n\n- fraze de circa 21 de cuvinte, cu variație moderată\n\n- persoana III, timp verbal dominant: prezent\n\nConținut:\n\n- textul se referă la: Cum a schimbat introducerea iluminatului public viața nocturnă a orașelor\n\n- elemente care apar în text: nespecificate\n\n- terminologie: iluminat public, infrastructură urbană, viață nocturnă\n\nConstrângeri de gen:\n\n- folosește marcatori de atenuare epistemică (datele sugerează, se pare că, rezultatele indică) acolo unde afirmațiile nu sunt certe\n\n- include cel puțin o referire la literatura anterioară, în forma uzuală a domeniului\n\n- fără listă de referințe la final\n\n- fără ton didactic sau de popularizare\n\nScrie doar textul, începând cu prima lui frază.",
   "regenerări": 0,
   "intervenții": "Completare manuală a primului paragraf pentru respectarea lungimii.",
   "cuvinte obținute (fără titlu)": 341,
@@ -20,7 +20,7 @@
       "DocumentTextSubDomain": "History"
     },
     "tip_document": "Other",
-    "cuvinte_cerute": "340–420",
+    "cuvinte_cerute": "400",
     "ajustari_lungime": 1,
     "entitati_denumite": [],
     "termeni": [
